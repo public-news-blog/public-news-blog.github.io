@@ -1,0 +1,26 @@
+name: Watchdog (restart posting chain)
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Restart the chain if it has stopped
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          ACTIVE=$(gh run list --workflow news-poster.yml --limit 30 --json status --jq '[.[] | select(.status != "completed")] | length')
+          echo "active poster runs: ${ACTIVE}"
+          if [ "${ACTIVE}" = "0" ]; then
+            echo "Chain was not running. Starting it again."
+            gh workflow run news-poster.yml --ref "${{ github.ref_name }}" -f chain=true -f delay_minutes=60
+          fi
