@@ -1,0 +1,28 @@
+{
+  "site_name": "News Detail Explain",
+  "tagline": "Latest News, Key Facts and Analysis",
+  "description": "Latest news explained clearly: key facts, background and answers to the questions readers ask, on world affairs, politics, business, technology, science, health, sports and more.",
+  "site_url": "https://YOUR-USERNAME.github.io/YOUR-REPO",
+  "custom_domain": "",
+  "language": "en",
+  "authors": ["News Detail Explain Staff"],
+  "author_type": "Organization",
+  "contact_email": "contact@example.com",
+  "twitter": "",
+  "theme_color": "#204ecf",
+  "categories": ["World News", "Political", "Business", "Technology", "Science", "Health", "Education", "Movie", "Sports", "Finance", "Economy", "Banking", "Markets", "Crypto", "Environment", "Travel", "Lifestyle", "Automotive", "Fact Check"],
+  "ad_map": {
+    "header": 1,
+    "below_title": 2,
+    "sidebar_top": 3,
+    "sidebar_bottom": 4,
+    "end_of_article": 5,
+    "footer": 6,
+    "in_feed": 7,
+    "sticky_bottom": 8,
+    "in_article": [9, 10, 11, 12, 13, 14]
+  },
+  "show_ad_placeholders": false,
+  "allow_ai_crawlers": true,
+  "indexnow_key": ""
+}
