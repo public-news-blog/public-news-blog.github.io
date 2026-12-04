@@ -1,5 +1,5 @@
 name: News poster (auto chain)
-run-name: News poster (chain=${{ github.event.inputs.chain || 'true' }}, wait=${{ github.event.inputs.delay_minutes || '30' }}m)
+run-name: News poster (chain=${{ github.event.inputs.chain || 'true' }}, wait=${{ github.event.inputs.delay_minutes || '15' }}m)
 
 on:
   workflow_dispatch:
@@ -14,7 +14,7 @@ on:
       delay_minutes:
         description: "Minutes to wait after each post (a random 0-50% extra is added)"
         type: string
-        default: "60"
+        default: "15"
 
 permissions:
   contents: write
@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 150
     env:
       OLLAMA_MODEL: qwen2.5:3b
-      DELAY_MINUTES: ${{ github.event.inputs.delay_minutes || '60' }}
+      DELAY_MINUTES: ${{ github.event.inputs.delay_minutes || '15' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -88,7 +88,7 @@ jobs:
         if: steps.run.outputs.next == 'true' && github.event.inputs.chain != 'false'
         run: |
           MIN="${DELAY_MINUTES//[^0-9]/}"
-          MIN="${MIN:-60}"
+          MIN="${MIN:-15}"
           EXTRA=$((RANDOM % (MIN / 2 + 1)))
           TOTAL=$((MIN + EXTRA))
           echo "Waiting ${TOTAL} minutes before the next post..."
