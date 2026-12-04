@@ -1,0 +1,102 @@
+name: News poster (auto chain)
+run-name: News poster (chain=${{ github.event.inputs.chain || 'true' }}, wait=${{ github.event.inputs.delay_minutes || '30' }}m)
+
+on:
+  workflow_dispatch:
+    inputs:
+      chain:
+        description: "Keep posting automatically after each post? (false = only one post)"
+        type: choice
+        default: "true"
+        options:
+          - "true"
+          - "false"
+      delay_minutes:
+        description: "Minutes to wait after each post (a random 0-50% extra is added)"
+        type: string
+        default: "60"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: news-poster
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      OLLAMA_MODEL: qwen2.5:3b
+      DELAY_MINUTES: ${{ github.event.inputs.delay_minutes || '60' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python packages
+        run: pip install feedparser requests beautifulsoup4 lxml pillow
+
+      - name: Cache AI model
+        uses: actions/cache@v4
+        with:
+          path: ~/ollama-models
+          key: ollama-${{ env.OLLAMA_MODEL }}
+
+      - name: Start local AI (Ollama)
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+          mkdir -p ~/ollama-models
+          OLLAMA_MODELS=$HOME/ollama-models OLLAMA_NUM_PARALLEL=1 nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 40); do curl -s localhost:11434/api/tags >/dev/null && break; sleep 1; done
+          ollama pull "$OLLAMA_MODEL"
+
+      - name: Create one post
+        id: run
+        run: python main.py
+
+      - name: Save post and state
+        id: save
+        if: always()
+        run: |
+          mkdir -p posts assets/img
+          [ -f state.json ] || echo '{}' > state.json
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add state.json posts assets/img
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "new post"
+            git pull --rebase -q
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish site
+        if: steps.save.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref ${{ github.ref_name }}
+
+      - name: Wait before next post
+        if: steps.run.outputs.next == 'true' && github.event.inputs.chain != 'false'
+        run: |
+          MIN="${DELAY_MINUTES//[^0-9]/}"
+          MIN="${MIN:-60}"
+          EXTRA=$((RANDOM % (MIN / 2 + 1)))
+          TOTAL=$((MIN + EXTRA))
+          echo "Waiting ${TOTAL} minutes before the next post..."
+          echo "Next post starts at about $(date -u -d "+${TOTAL} minutes" '+%Y-%m-%d %H:%M UTC')" >> "$GITHUB_STEP_SUMMARY"
+          sleep $((TOTAL * 60))
+
+      - name: Trigger next run
+        if: steps.run.outputs.next == 'true' && github.event.inputs.chain != 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run news-poster.yml --ref ${{ github.ref_name }} -f chain=true -f delay_minutes="${DELAY_MINUTES}"
