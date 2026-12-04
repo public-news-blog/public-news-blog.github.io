@@ -43,4 +43,4 @@ def make(name, size, text, fsize):
 initials = "".join(w[0] for w in NAME.split()[:2]).upper() or "N"
 make("favicon.png", (128, 128), initials, 72)
 make("og-default.png", (1200, 630), NAME, 84)
-make("logo.png", (600, 120), NAME, 56)
+make("logo.png", (256, 256), initials, 130)
