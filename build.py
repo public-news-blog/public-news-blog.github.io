@@ -7,8 +7,6 @@ from urllib.parse import quote, urlparse
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "public")
 cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
-SITE = cfg["site_url"].rstrip("/")
-BASE = urlparse(SITE).path.rstrip("/")
 NAME = cfg["site_name"]
 esc = html.escape
 NOW = datetime.now(timezone.utc)
@@ -39,6 +37,25 @@ def slots_html(kind):
 
 INDEXNOW_KEY = (RAW.get("INDEXNOW_KEY") or cfg.get("indexnow_key") or "").strip()
 AD_MAP = cfg.get("ad_map", {})
+
+
+def detect_site_url():
+    """Use SITE_URL / config.json if it is a real address; otherwise work it out from the GitHub repository."""
+    u = (RAW.get("SITE_URL") or cfg.get("site_url") or "").strip().rstrip("/")
+    if u and "YOUR-" not in u.upper():
+        return u
+    if cfg.get("custom_domain"):
+        return "https://" + cfg["custom_domain"].strip()
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if "/" in repo:
+        owner, name = repo.split("/", 1)
+        host = f"{owner.lower()}.github.io"
+        return f"https://{host}" if name.lower() == host else f"https://{host}/{name}"
+    return "http://localhost:8000"
+
+
+SITE = detect_site_url()
+BASE = urlparse(SITE).path.rstrip("/")
 
 
 def dt(s):
@@ -156,7 +173,7 @@ def sticky():
 def logo_html():
     if os.path.exists(os.path.join(ROOT, "assets", "logo.png")):
         return f'<img src="{href("assets/logo.png")}" alt="{esc(NAME)} logo" height="44">'
-    return f'<span class="logo-text">{esc(NAME)}</span>'
+    return ""
 
 
 def card(p, eager=False):
