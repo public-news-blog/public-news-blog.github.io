@@ -2,7 +2,7 @@ name: Watchdog (restart posting chain)
 
 on:
   schedule:
-    - cron: "23 */3 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,5 +22,5 @@ jobs:
           echo "active poster runs: ${ACTIVE}"
           if [ "${ACTIVE}" = "0" ]; then
             echo "Chain was not running. Starting it again."
-            gh workflow run news-poster.yml --ref "${{ github.ref_name }}" -f chain=true -f delay_minutes=60
+            gh workflow run news-poster.yml --ref "${{ github.ref_name }}" -f chain=true -f delay_minutes=15
           fi
