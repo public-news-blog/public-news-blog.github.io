@@ -25,6 +25,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Create logo, favicon and share image if they are missing
+        run: |
+          pip install pillow
+          python make_assets.py
       - name: Build site (AD_1.., META_1.., HEAD_1.., FOOT_1.. are read from Secrets and Variables)
         run: python build.py
         env:
