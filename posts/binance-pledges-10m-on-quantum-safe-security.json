@@ -1,0 +1,43 @@
+{
+ "title": "Binance Pledges $10M on Quantum-Safe Security",
+ "slug": "binance-pledges-10m-on-quantum-safe-security",
+ "date": "2026-12-08T11:52:29+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "NewsBTC reports Binance commits funds to quantum-safe measures, aiming to secure crypto against quantum computing threats.",
+ "image": "assets/img/binance-pledges-10m-on-quantum-safe-security.webp",
+ "image_alt": "Binance Pledges $10M on Quantum-Safe Security",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "Bitcoin Magazine",
+ "tags": [],
+ "keywords": [],
+ "summary_heading": "Quick Take",
+ "summary": "<p>Binance invests $10 million in quantum-safe security solutions, pledging continued efforts. This follows their migration of hundreds of thousands of BTC to SegWit addresses, reducing the risk of exposure to quantum computing threats. Industry leaders debate next steps for broader protection against emerging cybersecurity challenges.</p>",
+ "faq": [
+  {
+   "q": "What specific actions will Binance take next to ensure quantum security?",
+   "a": "After moving over 340,000 BTC into fresh SegWit addresses and committing $10 million to industry preparation, Binance pledged to continue implementing quantum-safe measures. They may expand their migration efforts to other crypto assets or enhance existing safeguards."
+  },
+  {
+   "q": "How are other cryptocurrency exchanges responding to the need for quantum security?",
+   "a": "Other exchanges have also been taking steps towards quantum safety. For instance, Galaxy Research reported that it has completed eight-address migrations by Dec 6 and is upgrading custody to quantum-safe formats. Binance's commitment of $10 million suggests other platforms might follow suit, investing in research or providing additional security funding to protect against emerging threats from AI and quantum computing."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum"
+  },
+  {
+   "name": "Decrypt",
+   "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+  },
+  {
+   "name": "NewsBTC",
+   "url": "https://www.newsbtc.com/bitcoin-news/binance-bitcoin-quantum-risk/"
+  }
+ ],
+ "words": 357,
+ "body": "<p>Binance has moved over $15 billion worth of BTC into eight new SegWit addresses, helping cut Galaxy Research's count of quantum-exposed bitcoin below 7 million coins and underlining the industry's urgent need for quantum-safe custody solutions | <strong>Quantum-Safe Bitcoin | Industry Security | Binance Cold Wallets</strong>.</p><h2>Quantum-Safe Bitcoin Migration Overview</h2><p>Quantum-Safe Bitcoin Migration is like a defensive maneuver in sports: Just as a team might switch formations or strategies based on what they see coming at them, Binance must adapt its cold wallet strategy to stay ahead of the ever-evolving cybersecurity challenges. The most exposed form of bitcoin, old pay-to-public-key outputs, began migrating from wallets dormant since 2009 last week as part of a broader move by Binance.</p><h2>What Happens Next?</h2><h3>What specific actions will Binance take next to ensure quantum security?</h3><p>After moving over 340,000 BTC into fresh SegWit addresses and committing $10 million to industry preparation, <strong>Binance</strong> pledged to continue implementing quantum-safe measures. They may expand their migration efforts to other crypto assets or enhance existing safeguards.</p><h3>How are other cryptocurrency exchanges responding to the need for quantum security?</h3><p>Other exchanges have also been taking steps towards quantum safety. For instance, <strong>Galaxy Research</strong> reported that it has completed eight-address migrations by Dec 6 and is upgrading custody to quantum-safe formats. Binance's commitment of $10 million suggests other platforms might follow suit, investing in research or providing additional security funding to protect against emerging threats from AI and quantum computing.</p><h2>Disagreements</h2><p>Binance has moved hundreds of thousands of Bitcoin into new cold wallets to reduce quantum risk, but the network still needs a permanent security solution.</p><p>However, not all experts agree on what exactly should be done next. Some argue for more investment in research and development of new cryptographic methods, while others believe existing cold wallet storage is enough until a broader solution is found.</p><p>For instance, one official from Galaxy Research told <strong>NewsBTC</strong> that moving Bitcoin into new SegWit addresses helped reduce the count of quantum-exposed BTC by their estimates. This suggests Binance's commitment of $10 million plays a crucial role in funding ongoing research and security enhancements to protect against quantum threats. Yet, industry leaders may continue to debate which path forward is best.</p>"
+}
