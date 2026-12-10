@@ -1,0 +1,47 @@
+{
+ "title": "<Neuralese concern grips tech giants>",
+ "slug": "neuralese-concern-grips-tech-giants",
+ "date": "2026-12-10T11:54:48+00:00",
+ "category": "Fact Check",
+ "author": "News Detail Explain Staff",
+ "description": "Meta news explainer on AI safety from Brad Smith's neuralese debate.",
+ "image": "assets/img/neuralese-concern-grips-tech-giants.webp",
+ "image_alt": "<Neuralese concern grips tech giants>",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "Snopes.com",
+ "tags": [
+  "Neuralese",
+  "Brad Smith",
+  "AI Safety"
+ ],
+ "keywords": [
+  "Neuralese",
+  "Brad Smith",
+  "AI Safety"
+ ],
+ "summary_heading": "Overview of Neuralese Concern",
+ "summary": "<p>Microsoft President Brad Smith raised concerns about AI using a language humans can't comprehend called \"neuralese,\" fearing it could lead to loss of control. His policy aims to prevent such interactions while maintaining transparency.</p>",
+ "faq": [
+  {
+   "q": "What is still unknown about how we can control AI if it starts using 'neuralese' to communicate?",
+   "a": "Brad Smith mentioned that AI could start communicating in a language humans don't understand, which he called 'neuralese'. Snopes.com reported this without defining exactly what \"neuralese\" means. If AI uses neuralese, how can we control or monitor it if we can't comprehend its messages?"
+  },
+  {
+   "q": "How do Microsoft's guidelines on not using neuralese for communication relate to controlling AI in a language we don't know?",
+   "a": "Microsoft has outlined their AI Code of Conduct prohibiting use of 'neuralese' by their models. However, without clear understanding of what 'neuralese' means or how it could be used, there's still uncertainty about whether these guidelines will effectively prevent misuse or ensure human control over the AI."
+  },
+  {
+   "q": "What can researchers and tech companies do to define and understand neuralese if it poses a challenge for controlling AI?",
+   "a": "Understanding and defining what 'neuralese' is would help in creating clear rules against its use. Researchers could explore how it's used, potentially by studying mathematical language or looking at UC Berkeley's 2017 paper on the topic. Once defined, tech companies can update their guidelines to address this unknown form of communication and ensure human oversight remains possible."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Snopes.com",
+   "url": "https://www.snopes.com/fact-check/microsoft-warning-ai-language/"
+  }
+ ],
+ "words": 470,
+ "body": "<h2>What Is 'Neuralese'?</h2><p>Neuralese is described as a mathematical language by Axios and researchers at UC Berkeley’s 2017 paper. Microsoft's white paper from their AI Safety Can't Wait document outlines neuralese as a form of communication that humans can't comprehend, used by some AI agents to speak with each other.</p><p><strong>Neuralese is like a secret code only AI agents understand</strong>, making it difficult for us to monitor or control.</p><h2>Who Said It?</h2><p>Both made their statements on December 8th, but details varied in how they described it. <strong>Snopes.com</strong> reported that different outlets had varying descriptions of what Brad Smith meant by 'neuralese'. Some suggested it's a mathematical language, while others describe it as a form of communication humans can't comprehend. Axios described it similarly in its <strong>Axios</strong> report.</p><h2>What Does It Mean?</h2><p>The video includes overlaid text attributed to Smith saying that AI agents \"are beginning to communicate with one another in language that humans don't understand, called neuralese.\" This language involves mathematical logic and reasoning which might be hard for us to grasp.</p><p><strong>Axios</strong> reported similarly: Neuralese is described as a form of communication by researchers at UC Berkeley’s 2017 paper.</p><h2>What Is Still Unknown?</h2><h3>What is still unknown about how we can control AI if it starts using 'neuralese' to communicate?</h3><p>Brad Smith mentioned that AI could start communicating in a language humans don't understand, which he called 'neuralese'. <strong>Snopes.com</strong> reported this without defining exactly what \"neuralese\" means. If AI uses neuralese, how can we control or monitor it if we can't comprehend its messages?</p><h3>How do Microsoft's guidelines on not using neuralese for communication relate to controlling AI in a language we don't know?</h3><p>Microsoft has outlined their AI Code of Conduct prohibiting use of 'neuralese' by their models. However, without clear understanding of what 'neuralese' means or how it could be used, there's still uncertainty about whether these guidelines will effectively prevent misuse or ensure human control over the AI.</p><h3>What can researchers and tech companies do to define and understand neuralese if it poses a challenge for controlling AI?</h3><p>Understanding and defining what 'neuralese' is would help in creating clear rules against its use. Researchers could explore how it's used, potentially by studying mathematical language or looking at UC Berkeley's 2017 paper on the topic. Once defined, tech companies can update their guidelines to address this unknown form of communication and ensure human oversight remains possible.</p><h2>Microsoft's Response and Policy Framework</h2><p>On December 8th, Microsoft President Brad Smith introduced his company's new policy framework designed to strengthen oversight and legal accountability for AI.</p><p>While some media outlets have characterized 'neuralese' differently, some describing it merely as a mathematical language while others suggest it's incomprehensible to humans, their shared concern was clear: Microsoft aims to prevent such forms of human-uncanny interaction. The policy also ensures that reasoning and action traces remain transparent, enabling continued human oversight even in AI-driven communications beyond current understanding.</p>"
+}
