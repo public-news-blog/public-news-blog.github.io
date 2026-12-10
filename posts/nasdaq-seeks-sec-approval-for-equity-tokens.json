@@ -1,0 +1,47 @@
+{
+ "title": "Nasdaq Seeks SEC Approval for Equity Tokens",
+ "slug": "nasdaq-seeks-sec-approval-for-equity-tokens",
+ "date": "2026-12-10T18:16:43+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Nasdaq aims to launch new tokenized equity trading system, seeking regulatory green light.",
+ "image": "assets/img/nasdaq-seeks-sec-approval-for-equity-tokens.webp",
+ "image_alt": "Nasdaq Seeks SEC Approval for Equity Tokens",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "Bitcoin Magazine",
+ "tags": [
+  "Nasdaq",
+  "Equity Tokens",
+  "Regulatory Approval"
+ ],
+ "keywords": [
+  "Nasdaq",
+  "Equity Tokens",
+  "Regulatory Approval"
+ ],
+ "summary_heading": "Q&A on Nasdaq's New Token System",
+ "summary": "<p>Nasdaq plans to debut a new trading venue for tokenized equities by Q2 2027, requiring SEC approval. The system will allow companies to control how their shares are tokenized without compromising shareholder rights. Regulatory hurdles remain as much is still unknown about potential risks and safeguards needed for this new market.</p>",
+ "faq": [
+  {
+   "q": "What specific regulatory steps are required to launch Latitude ATS?",
+   "a": "The equity token design, announced on March 9 by Nasdaq with a partnership from Payward, includes principles that shouldn't change as markets evolve. Nasdaq plans to launch Latitude ATS in Q2 2027, which is an issuer-sponsored tokenized equity called Nasdaq Equity Tokens (NETs). This new trading venue aims to link regulated markets with blockchain networks."
+  },
+  {
+   "q": "What are the key features of the LATITUDE system that need approval?",
+   "a": "Nasdaq introduced Latitude ATS as a strategy to allow issuers to tokenize their own securities directly, bypassing traditional intermediaries and consolidating the tokenization process. To be ready for trading, Latitude ATS needs regulatory approval. What specific steps are necessary for this launch and how will it proceed with such approval?"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading"
+  },
+  {
+   "name": "Cointelegraph.com News",
+   "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  }
+ ],
+ "words": 493,
+ "body": "<p>Nasdaq, Equity Tokens, Regulatory Approval, Nasdaq plans to launch Latitude ATS, a new trading venue for tokenized equities set for Q2 2027, with regulatory approval from the SEC as a key component of its strategy.</p><h2>What is Latitude ATS?</h2><p>Latitude ATS is launching as an issuer-sponsored tokenized equity called Nasdaq Equity Tokens (NETs), set to be traded through a planned collaboration with BNY and Payward, the parent company of crypto exchange Kraken. <strong>Key features</strong> include same-day settlement for these tokens, allowing companies to control how their shares are tokenized without compromising shareholder rights.</p><p>It differs from other trading venues by enabling public companies to maintain full sovereignty over whether and how they choose to tokenize their equity holdings. Unlike traditional public markets, Latitude ATS combines innovative tokenization with the familiar elements of traditional securities exchanges, ensuring that investors get access to the latest financial tools while keeping control of their investment decisions.</p><h2>Why did Nasdaq introduce Latitude ATS?</h2><p>Nasdaq and BNY Mellon have shown that tokenization can work without alienating traditional market participants. For Nasdaq, equity tokens are a natural extension of what they already believe, issuers should be central to how public markets evolve. Latitude ATS is another step toward building always-on markets, where trading is continually active rather than in discrete sessions. It fits into this strategy by allowing issuers to tokenize their own securities directly, bypassing traditional intermediaries and consolidating the tokenization process within one venue.</p><h2>What happens next?</h2><h3>What specific regulatory steps are required to launch Latitude ATS?</h3><p>The equity token design, announced on March 9 by Nasdaq with a partnership from Payward, includes principles that shouldn't change as markets evolve. <strong>Nasdaq plans to launch Latitude ATS</strong> in Q2 2027, which is an issuer-sponsored tokenized equity called Nasdaq Equity Tokens (NETs). This new trading venue aims to link regulated markets with blockchain networks.</p><h3>What are the key features of the LATITUDE system that need approval?</h3><p><strong>Nasdaq introduced Latitude ATS</strong> as a strategy to allow issuers to tokenize their own securities directly, bypassing traditional intermediaries and consolidating the tokenization process. To be ready for trading, <strong>Latitude ATS</strong> needs regulatory approval. What specific steps are necessary for this launch and how will it proceed with such approval?</p><h2>What is still unknown about this development?</h2><p>Nine days after SEC approval, much remains unclear about how Nasdaq’s tokenized equities will operate and what potential risks they may pose to market stability. While the Securities and Exchange Commission (SEC) has given the green light for certain stocks and ETFs to trade in a tokenized format on its platform, with settlements occurring on the following business day via the Depository Trust Company (DTC), there are still significant unanswered questions about how these tokens will be managed.</p><p>For instance, will investors receive physical certificates or just digital tokens for their stakes in NETs? What safeguards can be put in place to ensure fair trading practices and protect against fraud? And most importantly, what happens if a major security issue arises that could compromise the integrity of this new market?</p>"
+}
