@@ -9,7 +9,7 @@
   "author_type": "Organization",
   "contact_email": "contact@example.com",
   "twitter": "",
-  "theme_color": "#204ecf",
+  "theme_color": "#0b2a5b",
   "categories": ["World News", "Political", "Business", "Technology", "Science", "Health", "Education", "Movie", "Sports", "Finance", "Economy", "Banking", "Markets", "Crypto", "Environment", "Travel", "Lifestyle", "Automotive", "Fact Check"],
   "ad_map": {
     "header": 1,
@@ -20,9 +20,11 @@
     "footer": 6,
     "in_feed": 7,
     "sticky_bottom": 8,
-    "in_article": [9, 10, 11, 12, 13, 14]
+    "in_article": []
   },
   "show_ad_placeholders": false,
   "allow_ai_crawlers": true,
-  "indexnow_key": ""
+  "indexnow_key": "",
+  "logo_main": "",
+  "logo_sub": ""
 }
