@@ -1,5 +1,5 @@
-name: News poster (auto chain)
-run-name: News poster (chain=${{ github.event.inputs.chain || 'true' }}, wait=${{ github.event.inputs.delay_minutes || '15' }}m)
+name: News poster (never stops)
+run-name: News poster (chain=${{ github.event.inputs.chain || 'true' }}, wait=${{ github.event.inputs.delay_minutes || '5' }}m)
 
 on:
   workflow_dispatch:
@@ -14,7 +14,7 @@ on:
       delay_minutes:
         description: "Minutes to wait after each post (a random 0-50% extra is added)"
         type: string
-        default: "15"
+        default: "5"
 
 permissions:
   contents: write
@@ -27,27 +27,33 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 120
     env:
       OLLAMA_MODEL: qwen2.5:3b
-      DELAY_MINUTES: ${{ github.event.inputs.delay_minutes || '15' }}
+      DELAY_MINUTES: ${{ github.event.inputs.delay_minutes || '5' }}
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
+        continue-on-error: true
         with:
           python-version: "3.12"
 
       - name: Install Python packages
+        continue-on-error: true
         run: pip install feedparser requests beautifulsoup4 lxml pillow
 
       - name: Cache AI model
+        continue-on-error: true
         uses: actions/cache@v4
         with:
           path: ~/ollama-models
           key: ollama-${{ env.OLLAMA_MODEL }}
 
       - name: Start local AI (Ollama)
+        continue-on-error: true
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
           sudo systemctl stop ollama || true
@@ -56,8 +62,9 @@ jobs:
           for i in $(seq 1 40); do curl -s localhost:11434/api/tags >/dev/null && break; sleep 1; done
           ollama pull "$OLLAMA_MODEL"
 
-      - name: Create one post
+      - name: Create one post (a failure here never stops the chain)
         id: run
+        continue-on-error: true
         run: python main.py
 
       - name: Save post and state
@@ -73,30 +80,28 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "new post"
-            git pull --rebase -q
-            git push
+            for i in 1 2 3 4; do
+              git pull --rebase -q && git push && break
+              sleep 5
+            done
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Publish site
-        if: steps.save.outputs.changed == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
+        if: always() && steps.save.outputs.changed == 'true'
         run: gh workflow run deploy.yml --ref ${{ github.ref_name }}
 
       - name: Wait before next post
-        if: steps.run.outputs.next == 'true' && github.event.inputs.chain != 'false'
+        if: always() && github.event.inputs.chain != 'false'
         run: |
           MIN="${DELAY_MINUTES//[^0-9]/}"
-          MIN="${MIN:-15}"
+          MIN="${MIN:-5}"
           EXTRA=$((RANDOM % (MIN / 2 + 1)))
           TOTAL=$((MIN + EXTRA))
           echo "Waiting ${TOTAL} minutes before the next post..."
           echo "Next post starts at about $(date -u -d "+${TOTAL} minutes" '+%Y-%m-%d %H:%M UTC')" >> "$GITHUB_STEP_SUMMARY"
           sleep $((TOTAL * 60))
 
-      - name: Trigger next run
-        if: steps.run.outputs.next == 'true' && github.event.inputs.chain != 'false'
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Start the next run
+        if: always() && github.event.inputs.chain != 'false'
         run: gh workflow run news-poster.yml --ref ${{ github.ref_name }} -f chain=true -f delay_minutes="${DELAY_MINUTES}"
