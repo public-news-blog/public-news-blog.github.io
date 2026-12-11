@@ -1,0 +1,43 @@
+{
+ "title": "U.S. Banks Share Data Without User Consent",
+ "slug": "u-s-banks-share-data-without-user-consent",
+ "date": "2026-12-11T08:13:33+00:00",
+ "category": "Lifestyle",
+ "author": "News Detail Explain Staff",
+ "description": "Discover how eight banks mishandle your financial data, raising privacy concerns.",
+ "image": "assets/img/u-s-banks-share-data-without-user-consent.webp",
+ "image_alt": "U.S. Banks Share Data Without User Consent",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "Lifehacker",
+ "tags": [
+  "Data Privacy in Banking",
+  "Online Banking",
+  "Third-Party Advertisers",
+  "Financial Institutions",
+  "Developer Tools"
+ ],
+ "keywords": [
+  "Data Privacy in Banking",
+  "Online Banking",
+  "Third-Party Advertisers",
+  "Financial Institutions",
+  "Developer Tools"
+ ],
+ "summary_heading": "Key Findings",
+ "summary": "<p>Lifehacker exposed sensitive data sharing between U.S. banks without user consent, sparking debate on privacy issues in banking. Researchers found leaks to third-party services like Reddit and X. Users should inspect their browser traffic for suspicious activity.</p>",
+ "faq": [
+  {
+   "q": "How many other financial institutions might be affected by this data sharing practice?",
+   "a": "While the study found sensitive data sharing across eight U.S. banks, there's debate about whether all these were involved or if more institutions are also at risk. A: More comprehensive analysis might help uncover how widespread this practice is and where it occurs, giving users a clearer idea of their privacy risks when using online banking apps."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lifehacker",
+   "url": "https://lifehacker.com/tech/your-banks-might-be-sending-your-social-security-numberto-advertisers?utm_medium=RSS"
+  }
+ ],
+ "words": 393,
+ "body": "<p>Lifehacker found sensitive data sharing between online banking applications and third parties across eight U.S. banks, including Northwest Bank and First Citizens-owned CIT Bank, without user consent, raising concerns about Data Privacy in Banking.</p><h2>Focus on the Findings</h2><p>But when Melurna researchers Sam Jadali and Subham Chatterjee tracked their browser traffic while filling out online forms with eight U.S. banks, they found data flowing to Reddit, X, and various third-party advertisers as it was being typed. Open developer tools with Ctrl+Shift+I on Windows or Cmd+Option+I on a Mac, then navigate to the Network tab.</p><p>On Dec. 3, Jadali and Chatterjee shared findings from a study they’d been conducting over the past two months. While outlets agree on the findings, there's debate about whether all eight banks were indeed involved and if the leak was fully resolved.</p><h2>Timeline of the Study</h2><p>WHEN: Melurna researchers shared findings about the data leaks with other outlets, including Lifehacker.</p><p>While disagreements persist on whether all eight banks were involved or if the leak was fully resolved, <strong>Melurna researchers</strong> have shared their findings.</p><h2>How to Protect Yourself</h2><p>Running such checks can help you protect your sensitive data when using online banking apps. To do this, most browsers allow you to inspect websites and see how they handle your traffic.</p><p>On some sites like <strong>C9</strong>, this might reveal that third-party services are being accessed without explicit user consent. Similarly, many developers set up their apps to detect these kinds of unauthorized interactions and block them.</p><p>Once you identify suspicious activity, change your login credentials or contact the bank directly. They may provide additional security measures or guide you through updating your app to prevent data leaks in the future.</p><h2>The Broader Issue</h2><p>This issue extends beyond these eight institutions; it highlights a broader concern about user privacy in the digital age. Users should be aware that such practices can compromise their financial information. Some may argue for more comprehensive analysis to better understand the full scope of these data sharing practices.</p><h2>What Is Still Unknown?</h2><h3>How many other financial institutions might be affected by this data sharing practice?</h3><p>While the study found sensitive data sharing across eight U.S. banks, there's debate about whether all these were involved or if more institutions are also at risk. A: More comprehensive analysis might help uncover how widespread this practice is and where it occurs, giving users a clearer idea of their privacy risks when using online banking apps.</p>"
+}
