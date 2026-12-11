@@ -1,0 +1,51 @@
+{
+ "title": "Coinbase Plans Wallet Upgrades & Security by Dec 14",
+ "slug": "coinbase-plans-wallet-upgrades-security-by-dec-14",
+ "date": "2026-12-11T04:21:04+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "News explainer on Coinbase's wallet upgrades for Litecoin, Dogecoin, and single-use keys.",
+ "image": "assets/img/coinbase-plans-wallet-upgrades-security-by-dec-14.webp",
+ "image_alt": "Coinbase Plans Wallet Upgrades & Security by Dec 14",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Wallet Upgrades & Security",
+  "Coinbase",
+  "Litecoin",
+  "Dogecoin",
+  "Single-use Keys"
+ ],
+ "keywords": [
+  "Wallet Upgrades & Security",
+  "Coinbase",
+  "Litecoin",
+  "Dogecoin",
+  "Single-use Keys"
+ ],
+ "summary_heading": "Wallet Protection Update",
+ "summary": "<p>Coinbase begins upgrading wallets for Litecoin and Dogecoin on December 14 to enhance security. By using single-use keys, funds are safer as each transaction uses a unique key pair, reducing exposure times. Full asset protection by 2027 is the goal, though specific dates vary between exchanges.</p>",
+ "faq": [
+  {
+   "q": "What does using single-use keys actually mean for my assets?",
+   "a": "Using single-use keys means that each time you move cryptocurrency to a new address, you create a unique key pair specifically for that transaction. This keeps your funds safer because an attacker would need both the private and public keys to access the coins, which are generated once per transfer."
+  },
+  {
+   "q": "How does this reduce exposure times?",
+   "a": "By using single-use keys, each asset move happens on its own temporary address rather than staying on a longer-term address. This reduces the window during which your funds could be at risk if someone manages to compromise those addresses before you realize they were compromised."
+  },
+  {
+   "q": "What is the significance of moving assets to single-use keys?\nQ: How does this timeline compare to other exchanges aiming for full asset protection by 2027?",
+   "a": "While both Coinbase and other exchanges aim for similar goals of full asset protection by 2027, the specific dates and methods vary widely between platforms."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/"
+  }
+ ],
+ "words": 448,
+ "body": "<p>On December 14, Coinbase is expected to start upgrading wallets for Litecoin and Dogecoin, part of a larger initiative targeting 85% protection by the end of February, as the exchange prepares to begin rotating more non-staked Ethereum and USDC on January 6. Wallet Upgrades &amp; Security</p><h2>Focus on Wallet Upgrades &amp; Security</h2><p>Coinbase is planning to introduce wallet upgrades and enhanced security measures to protect user assets, aligning with industry timelines set by exchanges aiming for full protection by 2027. For Litecoin and Dogecoin wallets, Coinbase plans to start these enhancements in December 14, targeting 85% asset protection.</p><p>Single-use keys are another measure being rolled out by the company, reducing exposure times by eliminating funds tied to exposed keys. These secure methods will be available by the end of February.</p><p>While both exchanges aspired towards comprehensive security measures by 2027, Coinbase is moving at a slightly quicker pace, aiming for these protections sooner than others. The implementation timeline and specific upgrades are tailored based on internal assessments of current vulnerabilities and technological advancements within the industry landscape.</p><h2>Timeline</h2><p>The goal is to have full asset protection by 2027 as planned by Coinbase and other exchanges. However, specific dates for wallet upgrades remain unclear given varying assessments and timelines across platforms.</p><p>On December 14th, Coinbase will begin upgrading wallets for Litecoin and Dogecoin as part of a broader initiative aiming for 85% coverage. By the end of 2027, the exchange aims to reach full coverage as per their statement.</p><p>While some suggest full coverage by 2027 is feasible due to potential advancements in decentralized technology, others like Gino Matos from CryptoSlate believe it depends on internal upgrades and whether clients choose to opt-out.</p><h2>What is the significance of moving assets to single-use keys?</h2><h3>What does using single-use keys actually mean for my assets?</h3><p>Using single-use keys means that each time you move cryptocurrency to a new address, you create a unique key pair specifically for that transaction. This keeps your funds safer because an attacker would need both the private and public keys to access the coins, which are generated once per transfer.</p><h3>How does this reduce exposure times?</h3><p>By using single-use keys, each asset move happens on its own temporary address rather than staying on a longer-term address. This reduces the window during which your funds could be at risk if someone manages to compromise those addresses before you realize they were compromised.</p><h2>What is the timeline for broader protection and full coverage?</h2><h3>What is the significance of moving assets to single-use keys?\nQ: How does this timeline compare to other exchanges aiming for full asset protection by 2027?</h3><p>While both Coinbase and other exchanges aim for similar goals of full asset protection by 2027, the specific dates and methods vary widely between platforms.</p>"
+}
