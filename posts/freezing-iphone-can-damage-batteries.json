@@ -1,0 +1,36 @@
+{
+ "title": "Freezing iPhone Can Damage Batteries",
+ "slug": "freezing-iphone-can-damage-batteries",
+ "date": "2026-12-13T14:46:02+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "How freezing your iPhone can harm its battery and how to store it safely.",
+ "image": "assets/img/freezing-iphone-can-damage-batteries.webp",
+ "image_alt": "Freezing iPhone Can Damage Batteries",
+ "image_width": 1200,
+ "image_height": 674,
+ "image_credit": "Engadget - Technology News & Expert Reviews",
+ "tags": [
+  "Freezing iPhone",
+  "Battery Health",
+  "Charging Temperatures",
+  "Apple Guidelines"
+ ],
+ "keywords": [
+  "Freezing iPhone",
+  "Battery Health",
+  "Charging Temperatures",
+  "Apple Guidelines"
+ ],
+ "summary_heading": "Safety Tips for Your Phone",
+ "summary": "<p>Freezing an iPhone below 32°F (0°C) causes lithium plating in the battery cells, potentially leading to permanent damage.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "Engadget - Technology News & Expert Reviews",
+   "url": "https://www.engadget.com/2338777/iphone-too-cold-more-fragile-than-you-think/"
+  }
+ ],
+ "words": 500,
+ "body": "<p>Freezing and Charging iPhone: A study by Stanford's SLAC National Accelerator Laboratory found that storing cathodes below freezing can cause them to crack, losing up to 5 percent more capacity after just 100 charges compared to warmer temperatures. <strong>According to Apple</strong>, the operating floor for iPhones is an ambient temperature of 32 degrees Fahrenheit.</p><h2>Storage Temperatures and Capacity Loss</h2><p>For perspective, iPhone 15 models and later are designed to retain 80 percent of their original capacity at 1,000 complete cycles in ideal conditions.</p><p>Storage temperatures and capacity loss aren't as straightforward as charging temperatures. That works out  to a loss of 2 percent per 100 charges, so any extra wear matters even at these ideal conditions.</p><h2>Charging at Extreme Cold</h2><p>Despite what those \"I froze my iPhone for X days\" YouTube videos may have you think, your iPhone isn't actually OK in freezing-cold temperatures. Engadget has reported that charging a lithium-ion battery below 32 degrees Fahrenheit can cause lithium plating within its cells, which isn't only bad for the battery's health but also might trigger a \"Charging On Hold\" notification if you attempt to charge at such cold temperatures.</p><p>This advice underscores that extreme cold during charging can cause significant damage and isn't a safe practice.</p><p><strong>Charging On Hold:</strong> This notification indicates your iPhone has paused its charge cycle due to unsafe conditions, which could mean it's too cold for optimal performance. Engadget mentions this as an early sign of potential harm, suggesting you need to warm up the device before attempting to charge again.</p><h2>Temperature Variations and Battery Health</h2><p>Condensation forms when moist air meets a cold surface, which is why Apple advises against exposing your iPhone to dramatic changes in temperature or humidity.</p><p>Storing batteries at extreme cold can lead to permanent damage and capacity loss over time.</p><h2>What We Know</h2><p>The Stanford study found that storing cathodes below freezing can cause irreversible damage to lithium-ion batteries, potentially shortening their lifespan.</p><p>Engadget notes there's some debate about the exact impact of extremely cold temperatures on iPhones, but many experts still advise against freezing or exposing devices to extreme conditions. Apple’s guidelines suggest avoiding immersion in water or exposure to temperatures below 32°F (0°C) to prevent internal condensation and potential damage.</p><h2>What We Don’t Know</h2><p>Engadget notes that there's limited research on how long-term exposure to extreme cold temperatures affects iPhone batteries, particularly when stored at such low points over time. Some sources suggest that battery performance might degrade more significantly if iPhones are kept below freezing for extended periods. Official Apple guidelines recommend avoiding sub-zero temps and moisture exposure to prevent internal damage but don't provide specifics on cumulative effects or the exact temperature range beyond what is known to cause immediate issues.</p><p>While it's generally understood that freezing an iPhone can lead to condensation inside, which could result in shorts or permanent hardware failures, the impact of prolonged storage at very low temperatures has been less studied. This area remains a mystery for many as research continues, aiming to understand how consistent exposure influences battery health and overall device longevity over extended periods.</p>"
+}
