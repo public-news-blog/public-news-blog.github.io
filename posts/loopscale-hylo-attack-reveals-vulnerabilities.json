@@ -1,0 +1,38 @@
+{
+ "title": "Loopscale Hylo Attack Reveals Vulnerabilities",
+ "slug": "loopscale-hylo-attack-reveals-vulnerabilities",
+ "date": "2026-12-13T15:52:03+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Loopscale's hyUSD token plunge highlights attack, lessons on robust collateralization.",
+ "image": "assets/img/loopscale-hylo-attack-reveals-vulnerabilities.webp",
+ "image_alt": "Loopscale Hylo Attack Reveals Vulnerabilities",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Loopscale Hylo Attack",
+  "Collateral Practices",
+  "Token Valuation",
+  "Market Disruption",
+  "Quick Response"
+ ],
+ "keywords": [
+  "Loopscale Hylo Attack",
+  "Collateral Practices",
+  "Token Valuation",
+  "Market Disruption",
+  "Quick Response"
+ ],
+ "summary_heading": "Attack Insights",
+ "summary": "<p>Attacks underscore need for robust collateralization and swift response mechanisms.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/"
+  }
+ ],
+ "words": 364,
+ "body": "<p>At 23:39 UTC, Loopscale reported all its vaults were operating normally after a sudden drop in the value of the hyUSD token from about 12.66 million to just over 2.89 million at 02:25 UTC on December 12, <strong>Loopscale Hylo Attack</strong>.</p><h2>Background and Initial Attack Timeline</h2><p>On September 17, 2026, Loopscale added Exponent’s Hylo markets to its list of eligible collateral positions for Vaults. This move made it easier for users to use assets from Hylo in their Loopscale protocols.</p><p>The cause was never definitively established, but rumors suggested it might have been due to an unexpected attack on Hylo.</p><p>The extent of losses and how quickly Hylo responded are still under investigation. It’s akin to a bank experiencing a massive withdrawal rush during business hours, widespread disruption, yet the potential for swift recovery if measures were taken proactively.</p><h2>Response and Recovery Efforts</h2><p>C3 noted that at 16:10 UTC on Dec. 12, Hylo had paused while engineers worked on fixing issues following an investigation update.</p><p><strong>Bitquery’s reconstruction put the attack at 22:16 UTC and Hylo’s emergency pause at 22:29 UTC,</strong> highlighting how quickly they were able to respond.</p><h2>Market Impact Analysis</h2><p>C4 reported that at 01:15 UTC on December 12, one trade fetched $0.31 for each hyUSD during the incident, amid thin trading volumes and a sharp drop in market confidence. <strong>Bitquery’s reconstruction provided</strong> new details about the attack's impact:</p><ul><li>Bars share a zero baseline as of Dec. 11 at 22:16 and 22:17 UTC.</li><li>Traders observed that hyUSD dropped significantly, with one trade fetching $0.31 instead of its usual value.</li><li>At 23:39 UTC on December 12, Loopscale confirmed all vaults were operating normally despite the token’s initial drop.</li></ul><p>Losses and response times are still being thoroughly examined by multiple sources.</p><h2>Lessons Learned from the Attack</h2><p>During the minute-long disruption caused by the sudden drop in hyUSD value, the Earn Pool's balance plummeted from about 12.66 million hyUSD to just 2.89 million.</p><p>These figures underscore how even minor shifts in token valuation can have substantial impacts on protocol operations and highlight the necessity of having adequate collateralization and swift response mechanisms. The incident also underscores the need for continuous monitoring, quick adjustments, and further refinements in both technology and governance practices to ensure financial systems remain resilient against such unpredictable market movements.</p>"
+}
