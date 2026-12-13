@@ -1,0 +1,35 @@
+{
+ "title": "Taproot Security Alert Hits Nano S Plus Users",
+ "slug": "taproot-security-alert-hits-nano-s-plus-users",
+ "date": "2026-12-13T18:27:25+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Update your Ledger app now to protect against potential security breaches.",
+ "image": "assets/img/taproot-security-alert-hits-nano-s-plus-users.webp",
+ "image_alt": "Taproot Security Alert Hits Nano S Plus Users",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "Bitcoin Magazine",
+ "tags": [],
+ "keywords": [],
+ "summary_heading": "Quick Guide",
+ "summary": "<p>Ledger warns users with older versions of their Bitcoin app on Nano S Plus devices could expose keys to Taproot funds, prompting an immediate update. Updating software and following Ledger’s guidelines are essential for security against new vulnerabilities.</p>",
+ "faq": [
+  {
+   "q": "What is BIP-340 and how does it impact Taproot security?",
+   "a": "BIP-340 is a proposal to enhance Bitcoin's scripting language to support Taproot, an upgrade that makes transactions more efficient. Its significance lies in ensuring that new features like Taproot are secure and not susceptible to old vulnerabilities."
+  },
+  {
+   "q": "Why do older versions of the Ledger app with Nano S Plus pose risk?",
+   "a": "Older versions of the Ledger app on Nano S Plus devices could expose keys used for securing Taproot funds, as warned by a developer. Keeping software updated is crucial because it helps prevent such security breaches and ensures protection against new exploits like those found by Galaxy Research."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+  }
+ ],
+ "words": 511,
+ "body": "<p>A developer at Ledger warned that users with older versions of their Bitcoin app might have exposed keys to Taproot funds on Nano S Plus hardware wallets, prompting them to update immediately and move their assets safely. Taproot Security | Nano S Plus | Hardware Wallets</p><h2>Focus on Security for Nano S Plus Users</h2><p>Security for wallets is like securing one's home: ensuring the main entrance is locked, but also considering backup plans if something goes wrong. Just as you'd not only lock your front door but also consider moving belongings to a safe place in case of theft, <strong>Ledger advises users</strong> to protect their hardware wallet’s private keys.</p><p>Specific steps for Nano S Plus users are outlined by Ledger: Ensure the software on your device is up-to-date and that it has enabled Taproot security. This means using the nonce method recommended by BIP-340 instead of relying solely on the TRNG, which can be compromised. By switching to BIP-340, you enhance the security of your funds.</p><p>Another precaution involves backing up your device regularly or creating a cold wallet with a separate physical storage for important keys if possible. Ledger suggests doing this in case the hardware wallet itself gets lost, damaged, or is subject to a security breach. It’s crucial to keep these backups safe and secure in another location outside of your primary digital environment.</p><p><strong>Galaxy also found instances</strong> where Taproot addresses were emptied between December 1st and 10th. Users with older versions of Ledger’s Bitcoin app might have exposed keys, necessitating an update to ensure security. These findings stress the importance not only of using the latest version of the software but also following all recommended guidelines by Ledger for added protection against potential vulnerabilities in your Taproot funds.</p><h2>Galaxy's Findings on Taproot Exploits</h2><p>Galaxy Research found that about 1,200 BTC, or roughly 0.006% of supply, could be at risk if users with older versions of Ledger's Bitcoin app sent funds from Taproot addresses. The research suggests that these outdated wallets might leave exposed keys to a significant number of Taproot transactions. This finding underscores the need for all Nano S Plus users, as well as others using similar devices, to keep their software up-to-date and follow all recommended security guidelines provided by Ledger.</p><p><strong>Galaxy Research chart counts 1,211 BTC in 51,855 Taproot addresses that had signed 55 or more inputs before Nov. 12</strong>, indicating a substantial exposure of funds from wallets with potentially outdated software.</p><h2>What is BIP-340 and its significance?</h2><h3>What is BIP-340 and how does it impact Taproot security?</h3><p>BIP-340 is a proposal to enhance Bitcoin's scripting language to support Taproot, an upgrade that makes transactions more efficient. Its significance lies in ensuring that new features like Taproot are secure and not susceptible to old vulnerabilities.</p><h3>Why do older versions of the Ledger app with Nano S Plus pose risk?</h3><p>Older versions of the Ledger app on Nano S Plus devices could expose keys used for securing Taproot funds, as warned by a developer. Keeping software updated is crucial because it helps prevent such security breaches and ensures protection against new exploits like those found by Galaxy Research.</p>"
+}
