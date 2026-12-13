@@ -1,0 +1,34 @@
+{
+ "title": "<Ledger Warns of Taproot Risks Affecting Wallet Users>",
+ "slug": "ledger-warns-of-taproot-risks-affecting-wallet-users",
+ "date": "2026-12-13T02:22:56+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Ledger alerts users about risks from outdated apps, impacting Bitcoin wallet security.",
+ "image": "assets/img/ledger-warns-of-taproot-risks-affecting-wallet-users.webp",
+ "image_alt": "<Ledger Warns of Taproot Risks Affecting Wallet Users>",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Taproot",
+  "Ledger Security",
+  "Ordinals"
+ ],
+ "keywords": [
+  "Taproot",
+  "Ledger Security",
+  "Ordinals"
+ ],
+ "summary_heading": "Overview",
+ "summary": "<p>Ledger warns that using older versions of its Bitcoin app can expose users to risks with Taproot and Ordinals features, potentially losing digital assets. Users need to update their devices to ensure optimal security.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/"
+  }
+ ],
+ "words": 438,
+ "body": "<p>An affected user using a Nano S Plus reported losing 150 inscriptions in one sweep of a wallet secured by a Ledger Nano S Plus, highlighting concerns about Ledger’s Taproot warning and its impact on Bitcoin wallet users, especially those who rely on Ordinals for their digital art collections.</p><h2>What is Taproot?</h2><p>Taproot is an update to the Bitcoin protocol that makes transactions more complex and secure. Uffie , a collector using Ledger’s app Xverse, had their address upgraded to a Taproot-enabled one.</p><p><strong>Experts debate whether users can safely trust older apps like Xverse without losing assets by updating their Taproot addresses manually or automatically,</strong> raising concerns about security and stability in wallets. This issue highlights the complexity of such protocol updates for Bitcoin users, who may need assistance from wallet developers to protect their funds correctly.</p><h2>Why Did Ledger Issue a Warning?</h2><p>Ledger warned users who had used older versions of its Bitcoin app about potential risks to their Taproot funds and Ordinals, which are new features added with this protocol upgrade. This included advising affected Stax, Flex, Nano Gen5, Nano X, and Nano S Plus users to update the Bitcoin app to version 2.6.0 before moving their Taproot funds.</p><p>Ledger also advised anyone who sent bitcoins from a Taproot address using a Ledger Bitcoin app version older than 2.6.0 to treat the entire Taproot account as potentially at risk. On Dec. 11, Ledger named seven more apps, Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar, that it had also patched to address this issue.</p><p>Experts continue to debate whether users can trust older apps to correctly update their Taproot addresses without losing assets.</p><h2>What Happens Next?</h2><p>For Ledger users using older versions of their Bitcoin apps, it's critical to update their devices as per instructions, ensuring they have the latest version installed for optimal security.</p><p>Ledger Support also warned that Nano S users holding Ordinals or inscriptions on a Taproot address risk losing these assets if not moved first to a new seed in a compatible wallet. This highlights the need for careful monitoring of destinations and potential risks. Users should verify all destination addresses on their device screen to avoid errors, particularly when dealing with complex features like Taproot and Ordis.</p><h2>Differences in Outlets' Views</h2><p>C8 [CryptoSlate] In a wider investigation, Bitquery traced 2.03 BTC that left 422 heavily reused Taproot addresses after Ledger’s warning. This raises questions about potential systemic risks associated with outdated software.</p><p>There's no clear consensus yet among outlets on whether users can trust older apps to update their Taproot addresses without losing assets. Experts debate the full extent of risks and solutions available, adding to the confusion faced by Bitcoin wallet users.</p>"
+}
