@@ -1,0 +1,47 @@
+{
+ "title": "Xbox Series X GPU Performance Falters Compared to AMD",
+ "slug": "xbox-series-x-gpu-performance-falters-compared-to-amd",
+ "date": "2026-12-13T03:52:31+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "Dive into the GPU performance comparison between Xbox Series X and AMD, focusing on ray tracing settings.",
+ "image": "assets/img/xbox-series-x-gpu-performance-falters-compared-to-amd.webp",
+ "image_alt": "Xbox Series X GPU Performance Falters Compared to AMD",
+ "image_width": 1200,
+ "image_height": 674,
+ "image_credit": "Engadget - Technology News & Expert Reviews",
+ "tags": [
+  "Xbox Series X",
+  "AMD GPUs",
+  "GPU Performance Comparison"
+ ],
+ "keywords": [
+  "Xbox Series X",
+  "AMD GPUs",
+  "GPU Performance Comparison"
+ ],
+ "summary_heading": "Key Findings",
+ "summary": "<p>The Xbox Series X boasts 12 TFLOPS of GPU power but falls short by 3% compared to AMD's latest cards in TechPowerUp tests. Further investigation is needed for optimal performance across various settings and resolutions.</p>",
+ "faq": [
+  {
+   "q": "How does the Xbox Series X's GPU stack up against AMD's latest cards across different settings and resolutions?",
+   "a": "The Xbox Series X boasts 12 TFLOPS of GPU performance, but TechPowerUp testing shows it lags behind some AMD offerings. This comparison is complex, especially when considering ray tracing effects at various settings."
+  },
+  {
+   "q": "What impact do different rendering modes have on the Xbox Series X’s GPU compared to NVIDIA GPUs?",
+   "a": "There are reports that the Xbox Series X uses a similar RDNA 2 architecture as the Radeon RX 6700 XT from AMD. Understanding how this impacts performance across different ray tracing settings and resolutions is still an open question."
+  },
+  {
+   "q": "Do recent findings indicate any significant differences in long-term performance between AMD GPUs and NVIDIA's offerings?",
+   "a": "Although most data points align, some discrepancies remain regarding how specific configurations of cards perform over time."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Engadget - Technology News & Expert Reviews",
+   "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/"
+  }
+ ],
+ "words": 600,
+ "body": "<p>The Xbox Series X boasts 12 TFLOPS of GPU performance on Microsoft's spec sheet, but TechPowerUp testing reveals it falls short of AMD’s latest offering like the 3060 Ti by just 3 percent. <strong>GPU Performance Comparison</strong> remains an area for further investigation as to how these differences play out across varying settings and resolutions.</p><h2>Understanding the Basics of NVIDIA and AMD GPUs</h2><p>On March 16, 2020, Microsoft demonstrated that Gears 5 could run on the Xbox Series X with just a two-week porting effort, showing off the new console's potential performance compared to AMD graphics cards like the RTX 2060 Super.</p><p>A year later, when Forza Horizon 5 launched, Digital Foundry highlighted how relatively easy it was for developers to match or outperform the Xbox Series X with lower-end RTX 2060 Super setups. This suggests that even at a competitive level, the Xbox Series X's GPU is strong enough to handle modern games without needing high-end graphics cards.</p><p><strong>Although most of these data points align</strong>, discrepancies still exist, particularly regarding how the console performs under various ray tracing settings and resolutions. For instance, when running at native 4K in Watch Dogs: Legion with lower settings, the Xbox Series X managed around 32 fps, while an RTX 2060 Super achieved 32 fps at that resolution too.</p><p>This indicates a close call between both platforms. Further investigation is needed to pinpoint exactly where and how these GPUs might differ under different conditions.</p><h2>Ray Tracing and Performance Hitches</h2><p>In 2020, Digital Foundry tested Watch Dogs: Legion and found that an RTX 2060 Super outperformed the Series X when ray-traced reflections were enabled. This highlights significant differences in performance between GPUs from different manufacturers.</p><p>NVIDIA's Ampere-generation GPUs improved by doubling the number of 32-bit calculations per clock for their processing blocks, which is why the RTX 3060 Ti boasts a higher TFLOPS rating compared to the RTX 2080 Super.</p><p>TechSpot also observed that the RTX 5050 and RTX 5060 GPUs struggled with Multi Frame Generation in more demanding games because they could only handle so much memory at once, leading to frame times breaking down under certain settings and resolutions.</p><p>Although most data points align, some discrepancies remain, particularly regarding the Xbox Series X's GPU performance across various ray tracing settings and resolutions.</p><h2>Comparison of Newer Cards</h2><p>AMD's Radeon RX 6700 XT uses the same RDNA 2 architecture as the Xbox Series X and is currently ranked about 7 percent faster at 1080p than an RTX 3060 Ti, according to Engadget. In October 2026, a $420 cheapest RTX 5050 was found to be selling for more than twice its listed price of $250, while the $300 RTX 5060 was most recently listed at $450.</p><p>For example, how does the Xbox Series X's GPU compare across different ray tracing settings and resolutions? This area still requires further investigation to provide a clearer picture.</p><h2>Unanswered Questions</h2><h3>How does the Xbox Series X's GPU stack up against AMD's latest cards across different settings and resolutions?</h3><p>The Xbox Series X boasts 12 TFLOPS of GPU performance, but TechPowerUp testing shows it lags behind some AMD offerings. This comparison is complex, especially when considering ray tracing effects at various settings.</p><h3>What impact do different rendering modes have on the Xbox Series X’s GPU compared to NVIDIA GPUs?</h3><p>There are reports that the Xbox Series X uses a similar RDNA 2 architecture as the Radeon RX 6700 XT from AMD. Understanding how this impacts performance across different ray tracing settings and resolutions is still an open question.</p><h3>Do recent findings indicate any significant differences in long-term performance between AMD GPUs and NVIDIA's offerings?</h3><p>Although most data points align, some discrepancies remain regarding how specific configurations of cards perform over time.</p>"
+}
