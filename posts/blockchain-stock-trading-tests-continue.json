@@ -1,0 +1,49 @@
+{
+ "title": "Blockchain Stock Trading Tests Continue",
+ "slug": "blockchain-stock-trading-tests-continue",
+ "date": "2026-12-13T07:16:04+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "News Explainer on blockchain stock trading tests by financial firms.",
+ "image": "assets/img/blockchain-stock-trading-tests-continue.webp",
+ "image_alt": "Blockchain Stock Trading Tests Continue",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Blockchain Stock Trading",
+  "Tokenized Exchanges",
+  "Best-Execution Duties",
+  "Regulatory Oversight"
+ ],
+ "keywords": [
+  "Blockchain Stock Trading",
+  "Tokenized Exchanges",
+  "Best-Execution Duties",
+  "Regulatory Oversight"
+ ],
+ "summary_heading": "Quick Take: Initial Test Results",
+ "summary": "<p>Two financial companies tested blockchain stock trading with $2,500 trades, revealing ongoing uncertainty about broker-dealers' duties and regulatory frameworks. While initial tests were successful, the lack of standardized rules for tokenized exchanges highlights areas needing further development by industry bodies.</p>",
+ "faq": [
+  {
+   "q": "How are best-execution duties affected when trades go through tokenized exchanges like TSV Exchange Network?",
+   "a": "According to Peter Ryan from SIFMA, broker-dealers have a duty to maintain best execution for covered customer orders even when routing them through such platforms. This suggests they must ensure the most favorable terms and prices possible."
+  },
+  {
+   "q": "What happens if broker-dealers don’t fulfill their best-execution duties in these tokenized exchanges?",
+   "a": "The TSV Exchange Network, which was tested by two financial companies with just two trades totaling less than three days post-launch, highlights a potential area for scrutiny. Financial regulators are likely to need specific guidelines as the landscape shifts with blockchain stock trading."
+  },
+  {
+   "q": "Are there any specific expectations for broker-dealers when using a software-run blockchain system like OKXICE?",
+   "a": "While SIFMA expects broker-dealers to uphold their best-execution duties, there’s currently no standardized rule or regulation governing transactions through tokenized exchanges. This raises the question of what might become the standard moving forward as these systems continue to grow and evolve."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/"
+  }
+ ],
+ "words": 422,
+ "body": "<p>On Dec. 4, two financial companies executed trades worth $2,500 inside a digital pool on the Canton Network, a software-run blockchain system. This followed earlier tests in November where shares of Nasdaq-listed Canton Strategic Holdings were traded directly between parties without conventional brokers. <strong>Blockchain Stock Trading</strong> is a rapidly evolving practice as firms seek new ways to execute trades efficiently and securely.</p><h2>Focus on Blockchain Stock Trading</h2><p>One exchange offering this kind of trading is OKXICE, a 24-hour tokenized stock exchange launched by crypto exchange OKX and Intercontinental Exchange (ICE), the corporate parent of the New York Stock Exchange. Alongside the $2,500 purchase on Dec. 4, TSV LLC's public data feed valued the entire Canton stock pool, paired with dollar-pegged token USDCx, at roughly $10,047.</p><p>While SIFMA expects broker-dealers to maintain their best-execution duties in these blockchain exchanges, there are no standardized rules or regulations governing such transactions yet. Financial regulators and industry bodies may need to develop specific guidelines for tokenized stock trading environments.</p><h2>How does broker-dealers' best-execution duties apply in this tokenized exchange?</h2><h3>How are best-execution duties affected when trades go through tokenized exchanges like TSV Exchange Network?</h3><p>According to Peter Ryan from SIFMA, broker-dealers have a duty to maintain best execution for covered customer orders even when routing them through such platforms. This suggests they must ensure the most favorable terms and prices possible.</p><h3>What happens if broker-dealers don’t fulfill their best-execution duties in these tokenized exchanges?</h3><p>The TSV Exchange Network, which was tested by two financial companies with just two trades totaling less than three days post-launch, highlights a potential area for scrutiny. Financial regulators are likely to need specific guidelines as the landscape shifts with blockchain stock trading.</p><h3>Are there any specific expectations for broker-dealers when using a software-run blockchain system like OKXICE?</h3><p>While SIFMA expects broker-dealers to uphold their best-execution duties, there’s currently no standardized rule or regulation governing transactions through tokenized exchanges. This raises the question of what might become the standard moving forward as these systems continue to grow and evolve.</p><h2>What remains unclear about this initial test?</h2><p>While the Dec. 4 transactions between financial firms were successful and executed on the Canton Network as a digital pool by OKXICE, there are still unknowns about how such tokenized stock trades will function in real-time markets. Specifically, regulators have yet to establish standardized rules for these exchanges.</p><p><strong>For example</strong>, broker-dealers' best-execution duties remain unclear: SIFMA suggests they should continue to be maintained, but no unified guidelines exist at present. Financial industry bodies might need to develop specific protocols for this form of trading to ensure fairness and compliance.</p>"
+}
