@@ -1,0 +1,49 @@
+{
+ "title": "Ledger OS Bug Update Strengthens Bitcoin Security",
+ "slug": "ledger-os-bug-update-strengthens-bitcoin-security",
+ "date": "2026-12-15T15:04:18+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Ledger fixes Taproot vulnerability, updates all Nano devices",
+ "image": "assets/img/ledger-os-bug-update-strengthens-bitcoin-security.webp",
+ "image_alt": "Ledger OS Bug Update Strengthens Bitcoin Security",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "Bitcoin Magazine",
+ "tags": [
+  "Ledger OS Bug",
+  "Bitcoin",
+  "Nano",
+  "security update"
+ ],
+ "keywords": [
+  "Ledger OS Bug",
+  "Bitcoin",
+  "Nano",
+  "security update"
+ ],
+ "summary_heading": "Quick Fix for Ledger Users",
+ "summary": "<p>Ledger updated its software to protect against a security flaw affecting many devices. The new version makes digital signatures less predictable, reducing risk of private key recovery from Taproot addresses. Users should move funds immediately to ensure safety.</p>",
+ "faq": [
+  {
+   "q": "How should users with Taproot addresses who sent Bitcoin using older Ledger apps proceed?",
+   "a": "If you’ve transferred Bitcoin from a Taproot address on your device that uses an app version earlier than 2.6.0, you need to treat all transactions within that account as potentially at risk and consider moving your funds."
+  },
+  {
+   "q": "What is the best course of action for affected users given this Ledger update?",
+   "a": "Users should move their Bitcoin from Taproot addresses using older versions of the Ledger app immediately. This ensures they don't fall prey to any security vulnerabilities related to private key recovery through digital signature flaws in Taproot."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw"
+  },
+  {
+   "name": "Cointelegraph.com News",
+   "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  }
+ ],
+ "words": 388,
+ "body": "<p>The latest version of Ledger OS fixed the problem that let attackers recover private keys from Bitcoin Taproot signatures, but it didn't fix the <strong>Ledger OS Bug</strong>, which reached beyond Bitcoin and affected a range of devices including Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar.</p><h2>What Is a Random-Number Function?</h2><p>Imagine a password generator that always produces the same sequence; hackers could crack it by testing all possibilities.</p><p>Original Nano S owners should update to version 2.1.0 and move funds to a Native SegWit (bc1q) account. Owners of Ordinals, Inscriptions or Runes should first move those assets to a new 24-word recovery phrase with an Ordinals-aware wallet, then move the remaining bitcoin. Ledger called this step \"crucial\" to avoid losing them.</p><p>The full extent of affected devices and users isn't yet fully known, <strong>as reported by Bitcoin Magazine</strong>.</p><h2>Who is Affected by the Ledger OS Bug?</h2><p>Known versions affected include 1.11.2 for Stax, 1.7.2 for Flex and Nano Gen5, 2.8.2 for Nano X, and <strong>1.7.2 for the Nano S Plus</strong>. Bitcoin Magazine reported that the updated OS also includes updated apps on all devices at 11:55 a.m.</p><h2>How Does the Ledger Update Fix the Problem?</h2><p>Ledger said its new version, shipped on Nov. 12, switches to synthetic nonces built from both the private key and transaction details instead of a random-number function, which made signatures more unpredictable. Nonces are essentially random numbers used in digital signatures; if they're predictable or predictable patterns emerge, attackers can predict signatures too.</p><p>By checking each signature before sending it, Ledger ensures no such predictable patterns can be exploited to recover private keys. This new update strengthens security by making it harder for attackers to gain access to users' Bitcoin wallets through digital signature vulnerabilities.</p><h2>What Happens Next for Users with Taproot Addresses?</h2><h3>How should users with Taproot addresses who sent Bitcoin using older Ledger apps proceed?</h3><p>If you’ve transferred Bitcoin from a Taproot address on your device that uses an app version earlier than 2.6.0, you need to treat all transactions within that account as potentially at risk and consider moving your funds.</p><h3>What is the best course of action for affected users given this Ledger update?</h3><p>Users should move their Bitcoin from Taproot addresses using older versions of the Ledger app immediately. This ensures they don't fall prey to any security vulnerabilities related to private key recovery through digital signature flaws in Taproot.</p>"
+}
