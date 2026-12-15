@@ -1,0 +1,45 @@
+{
+ "title": "Google Expands Gemini Assistant with OpenAI Models",
+ "slug": "google-expands-gemini-assistant-with-openai-models",
+ "date": "2026-12-15T02:44:08+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "How Google's new AI models integrate into Workspace apps for businesses.",
+ "image": "assets/img/google-expands-gemini-assistant-with-openai-models.webp",
+ "image_alt": "Google Expands Gemini Assistant with OpenAI Models",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Google",
+  "OpenAI",
+  "API Integration",
+  "Workspace"
+ ],
+ "keywords": [
+  "Google",
+  "OpenAI",
+  "API Integration",
+  "Workspace"
+ ],
+ "summary_heading": "Overview of Changes",
+ "summary": "<p>Google is expanding the Gemini Assistant in Workspace apps to include OpenAI models like Claude Opus 5.5 and Sonnet 5.5, offering more diverse data sources for AI training. However, details on when businesses can access these features remain unclear.</p>",
+ "faq": [
+  {
+   "q": "When will businesses be able to use these new AI models?",
+   "a": "It’s unclear whether Google will immediately enable all users or if there will be a gradual rollout as they test different configurations."
+  },
+  {
+   "q": "How do businesses sign up for access to these new features?",
+   "a": "The announcement didn't specify detailed steps for signing up, leaving potential users in the dark about what prerequisites might be needed."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/"
+  }
+ ],
+ "words": 446,
+ "body": "<p>Google is broadening access to its Gemini assistant for businesses, now allowing admins to choose between Google’s own AI models and those from companies like Anthropic and OpenAI, while details on when new customers will get these options continue to roll out across Workspace apps.</p><h2>Focus on the New Features of Google's Gemini Assistant for Businesses</h2><p>In December 9th announcement, Google announced that administrators could enable Claude Opus 5.5 and Claude Sonnet 5.5 alongside its own Gemini 4 models, with the OpenAI preview expanding over following weeks. <strong>C1</strong> According to CryptoSlate, this decision comes from Figure 10 of a Dec. 9 arXiv preprint by Haolang Zhao, Yunbo Long, and Alexandra Brintrup, providing more details about integration possibilities for third-party models within Google’s ecosystem.</p><p>Google also cites earlier announcements in May 2024 where OpenAI agreed to use the same API to incorporate Reddit content into products like ChatGPT, <strong>C3</strong> emphasizing a standardization approach that likely includes its Gemini AI. This move underscores Google's strategy of increasing interoperability and potentially expanding usage beyond just its own models, by integrating more diverse AI solutions for businesses' needs.</p><h2>What is the significance of these new AI models in the Gemini Assistant?</h2><p>In December 9th announcement, Google announced that administrators could enable Claude Opus 5.5 and Claude Sonnet 5.5 along with its own AI models to augment the Gemini Assistant for businesses.</p><p><strong>C8</strong> In February, Google said it had gained access to Reddit’s Data API, which supplied fresher, structured content. Now, this new feature offers businesses a chance to access not only fresh data but also more varied sources of information and insights through <strong>Claude</strong>, <strong>Opus 5.5</strong>, or <strong>Sonnet 5.5</strong> models.</p><p><strong>C9</strong> That cut 29.4% of the 327 recorded data and labor purchasing links in their panel of 15 leading developers, according to the preprint’s simulation. This expansion suggests that businesses could benefit from a richer pool of data input for training AI, enhancing both the accuracy and relevance of predictions made by these new models.</p><p>With Claude now available for business use, <strong>C10</strong> Google is adding another layer of value, sharing 18 direct data or labor suppliers shared by Google and OpenAI. This integration not only bolsters the Assistant’s ability to provide comprehensive insights but also underscores how businesses can benefit from a collaborative approach to AI development and deployment.</p><h2>What is still unknown about these integration plans?</h2><h3>When will businesses be able to use these new AI models?</h3><p>It’s unclear whether Google will immediately enable all users or if there will be a gradual rollout as they test different configurations.</p><h3>How do businesses sign up for access to these new features?</h3><p>The announcement didn't specify detailed steps for signing up, leaving potential users in the dark about what prerequisites might be needed.</p>"
+}
