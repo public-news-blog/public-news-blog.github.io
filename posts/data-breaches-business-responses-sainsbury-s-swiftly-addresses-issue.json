@@ -1,0 +1,38 @@
+{
+ "title": "Data Breaches, Business Responses: Sainsbury's Swiftly Addresses Issue",
+ "slug": "data-breaches-business-responses-sainsbury-s-swiftly-addresses-issue",
+ "date": "2026-12-15T19:24:18+00:00",
+ "category": "Business",
+ "author": "News Detail Explain Staff",
+ "description": "News Explainer Article on Sainsbury's Response to Data Breach, Comparing to AJ Bell's Experience.",
+ "image": "assets/img/data-breaches-business-responses-sainsbury-s-swiftly-addresses-issue.webp",
+ "image_alt": "Data Breaches, Business Responses: Sainsbury's Swiftly Addresses Issue",
+ "image_width": 976,
+ "image_height": 549,
+ "image_credit": "BBC News",
+ "tags": [
+  "Data Breaches",
+  "Business Responses",
+  "Sainsbury's",
+  "AJ Bell",
+  "Cybersecurity"
+ ],
+ "keywords": [
+  "Data Breaches",
+  "Business Responses",
+  "Sainsbury's",
+  "AJ Bell",
+  "Cybersecurity"
+ ],
+ "summary_heading": "Key Findings",
+ "summary": "<p>Sainsbury’s quickly contained a breach compromising their Food to Order service. AJ Bell also faced a cyber-attack but only affected party and event customers. Both companies urged vigilance against scams and committed to improved security measures.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "words": 373,
+ "body": "<p><strong>Data Breaches, Business Responses</strong>, Sainsbury's chief technology officer Mark Given issued an apology after their Food to Order service was compromised, saying data security is \"incredibly important\" to them. In response to customers' concerns, he reassured that orders had not been disrupted and they had acted quickly to contain the issue.</p><h2>Focus on Sainsbury’s Response</h2><p>The breach at Sainsbury's Food to Order service was swiftly contained and resolved by the company.</p><p>Lisa Barber, tech editor of consumer body Which?, emphasized the importance of remaining vigilant for affected customers who might have seen their details exposed. She recommended checking bank statements and credit files regularly for any unusual activity.</p><p>This incident comes after an unauthorised third party accessed client data at rival investment platform Hargreaves Lansdown last week, which led to a broader security alert from Which?. Sainsbury's maintained that only personal information related to their Food to Order service was compromised.</p><h2>How Other Businesses Responded</h2><p>C7 [BBC News] On Monday, investment platform AJ Bell confirmed it was targeted in a suspected cyber-attack, with the information of a \"small number\" of customers being compromised. Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website, which is used by a minority of its overall customer base looking to cater for parties and events.</p><p>While Sainsbury’s acted swiftly, other companies like AJ Bell noted it impacted just part of their user base. Their statement highlighted the importance of remaining vigilant and cautious when dealing with unexpected cyber threats.</p><h2>Uniqueness of the Breach</h2><p>On Monday, investment platform AJ Bell confirmed it was targeted in a suspected cyber-attack involving contact information for users who use the platform specifically for party and event catering needs.</p><p>Both Sainsbury's and AJ Bell urged customers to be on guard against out-of-the-blue communications from customer support or banks, which scammers often exploit in such situations.</p><h2>Lessons Learned and Future Plans</h2><p>Meanwhile, investment platform AJ Bell confirmed it was targeted in a suspected cyber-attack involving contact information theft, though more details about the extent are unclear.</p><p>Both companies emphasized learning from this incident to strengthen cybersecurity measures moving forward. Sainsbury's pledged continued efforts in securing customer data while AJ Bell committed to improving their Food to Order service with enhanced security protocols to prevent similar incidents.</p>"
+}
