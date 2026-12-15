@@ -1,0 +1,36 @@
+{
+ "title": "Staking Queue Booms Nearly 40x",
+ "slug": "staking-queue-booms-nearly-40x",
+ "date": "2026-12-15T20:42:03+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Ethereum staking queue surges from Nov. 30, hitting over $2B in Dec., raising liquidity concerns.",
+ "image": "assets/img/staking-queue-booms-nearly-40x.webp",
+ "image_alt": "Staking Queue Booms Nearly 40x",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Staking Queue Dynamics",
+  "Ethereum",
+  "Liquidity",
+  "Price Stability"
+ ],
+ "keywords": [
+  "Staking Queue Dynamics",
+  "Ethereum",
+  "Liquidity",
+  "Price Stability"
+ ],
+ "summary_heading": "Overview",
+ "summary": "<p>Staking exit requests surged nearly 40-fold since Nov. 30, with over $2 billion worth of ETH awaiting withdrawal by Dec. 9, highlighting potential market instability. A single multisignature wallet initiated 194 withdrawals totaling 193,509 stETH on Dec. 9, sparking debate on Ethereum's staking model and liquidity issues.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold/"
+  }
+ ],
+ "words": 382,
+ "body": "<p><strong>Staking Queue Dynamics</strong> has surged nearly 40-fold since Nov. 30, with approximately $2 billion in ETH awaiting withdrawal, as seen on Dec. 7 when the queue hit over 1 million ETH, following a steep price decline that began earlier. A single validator submitting an exit request faced a waiting period of just over 26 days, followed by another 5.7 days for the withdrawal process, per Validator Queue.</p><h2>The Rapid Surge in Exit Requests</h2><p>The Dec. 15, 2026 Validator Queue snapshot showed 1,446,795 ETH awaiting exit and 336,825 ETH awaiting entry. Data from Validator Queue indicates that on December 15, almost 1.45 million ETH was waiting to exit staking, which is more than four times the amount queued to enter.</p><p>This surge in requests from one multisignature wallet on December 9 also raised eyebrows, totaling 193,509 stETH withdrawals.</p><p><strong>The staking queue can be compared to a line at an amusement park where everyone wants to leave at once; understanding how long they have to wait and why could reveal valuable insights into the system's performance.</strong></p><h2>The Waiting Period and Recent Events</h2><p>Entropy Advisors reported that the transaction batch was Lido's largest withdrawal request from a single holder since May 2023. ETH was trading at $1,402.86 at press time, down approximately 23% over the past 30 days, raising concerns about additional liquidity returning to holders could intensify selling pressure.</p><p><strong>Data compiled by staking provider stakefish shows</strong> that Ethereum's staking exit queue held just 36,598 ETH on Nov. 30.</p><p><strong>The staking queue can be compared to a long line of customers waiting at a bank counter for their turn to withdraw money.</strong></p><h2>The Single Multisignature Wallet's Withdrawal</h2><p>The rapid increase in exit requests has led to a significant surge, with nearly $2 billion worth of ETH awaiting withdrawal as of Dec. 9, according to the <strong>Staking Queue Dynamics</strong>. This single multisignature wallet initiated 194 withdrawal requests totaling 193,509 stETH on that day, raising concerns about potential malicious activity or coordination among stakers.</p><h2>The Market Impact and Future Trends</h2><p>The recent surge in Ethereum staking withdrawals has raised concerns about potential price instability. Entropy Advisors reported that the Dec 15 snapshot showed nearly 2 billion ETH awaiting exit, significantly impacting liquidity.</p><p>While there's uncertainty about whether these events will lead to further price declines or stabilize the market, sources suggest they point towards broader issues in Ethereum’s staking model.</p>"
+}
