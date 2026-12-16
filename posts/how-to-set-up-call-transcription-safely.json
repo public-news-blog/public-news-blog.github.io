@@ -1,0 +1,45 @@
+{
+ "title": "How to Set Up Call Transcription Safely",
+ "slug": "how-to-set-up-call-transcription-safely",
+ "date": "2026-12-16T14:17:20+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "Guide on enabling call transcription for Samsung users with privacy tips.",
+ "image": "assets/img/how-to-set-up-call-transcription-safely.webp",
+ "image_alt": "How to Set Up Call Transcription Safely",
+ "image_width": 1200,
+ "image_height": 674,
+ "image_credit": "Engadget - Technology News & Expert Reviews",
+ "tags": [
+  "Call Transcription Setup & Privacy",
+  "Samsung Galaxy",
+  "One UI 7",
+  "data security"
+ ],
+ "keywords": [
+  "Call Transcription Setup & Privacy",
+  "Samsung Galaxy",
+  "One UI 7",
+  "data security"
+ ],
+ "summary_heading": "Quick Guide",
+ "summary": "<p>To set up call transcription safely, turn \"Process data only\" to keep transcriptions local. Clear cache and delete recordings manually to protect privacy.</p>",
+ "faq": [
+  {
+   "q": "Where does my call data go if I choose to keep it local?",
+   "a": "If you toggle on \"Process data only\" from Samsung's One UI 7 settings, your call transcriptions will stay on your phone rather than being stored in Samsung’s cloud."
+  },
+  {
+   "q": "How do I ensure my transcribed calls are securely deleted after use?",
+   "a": "To protect your privacy further, make sure to clear the cache and delete any transcribed call recordings manually from Settings > Phone & Messages > Clear Transcripts."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Engadget - Technology News & Expert Reviews",
+   "url": "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/"
+  }
+ ],
+ "words": 407,
+ "body": "<p>Head to the Phone app, click the three vertical dots (More options), then navigate via Settings &gt; Record calls &gt; Transcript assist &gt; Summarize transcripts to turn the feature on, ensuring your Samsung Galaxy device stays updated with the latest tech advancements and Call Transcription Setup &amp; Privacy settings.</p><h2>How to Set Up Call Transcription</h2><p>C3 [Engadget - Technology News &amp; Expert Reviews; single outlet] Minimizing how much of your information gets out there, and if you're a Samsung user, that starts with clamping down on one of One UI 7's many security features.</p><p>To ensure you’re protected, consider the risks and benefits of using this feature. If you decide to use call transcription, be mindful of how the data is handled and stored by your device. Remember, the more information transcribed can mean more insight into your private communications.</p><h2>What You Need to Know Before Setting Up</h2><p>To start using call transcription, simply toggle on \"Process data only\" to keep any transcribed data local rather than cloud-based. This way, your information stays securely on your device, not shared with external servers for further processing or training purposes.</p><p>However, there are still some nuances about the feature you should be aware of: Samsung has also made it clear that data processed through the cloud in conjunction with AI features could potentially be used for AI training and improvement. This means that even if you use this option to keep transcribed content local, other aspects of your usage might include sending information elsewhere.</p><p>It’s essential to understand where your data is going so you can control what gets seen or used in ways beyond just transcription.</p><h2>What Happens Next?</h2><h3>Where does my call data go if I choose to keep it local?</h3><p>If you toggle on \"Process data only\" from Samsung's One UI 7 settings, your call transcriptions will stay on your phone rather than being stored in Samsung’s cloud.</p><h3>How do I ensure my transcribed calls are securely deleted after use?</h3><p>To protect your privacy further, make sure to clear the cache and delete any transcribed call recordings manually from Settings &gt; Phone &amp; Messages &gt; Clear Transcripts.</p><h2>What is Not Yet Known?</h2><p>C3 [Engadget - Technology News &amp; Expert Reviews] has mentioned how much of your information gets out there with call transcription. This is a critical area where the rollout and potential implications are still unclear among different outlets.</p><p>Known disagreements across sources include specifics about how the feature might impact other features and potential future uses of transcribed data.</p>"
+}
