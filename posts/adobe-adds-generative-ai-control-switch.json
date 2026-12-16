@@ -1,0 +1,51 @@
+{
+ "title": "Adobe Adds Generative AI Control Switch",
+ "slug": "adobe-adds-generative-ai-control-switch",
+ "date": "2026-12-16T20:15:20+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "New feature lets users disable AI tools for better transparency.",
+ "image": "assets/img/adobe-adds-generative-ai-control-switch.webp",
+ "image_alt": "Adobe Adds Generative AI Control Switch",
+ "image_width": 1200,
+ "image_height": 633,
+ "image_credit": "The Verge",
+ "tags": [
+  "Adobe",
+  "Generative AI Control",
+  "Creative Cloud",
+  "Privacy",
+  "Transparency"
+ ],
+ "keywords": [
+  "Adobe",
+  "Generative AI Control",
+  "Creative Cloud",
+  "Privacy",
+  "Transparency"
+ ],
+ "summary_heading": "Overview",
+ "summary": "<p>Users can now turn off generative AI features in Adobe apps to increase control and privacy. This new setting aims to address concerns about hidden technology use.</p>",
+ "faq": [
+  {
+   "q": "What are the specific implications of turning off all generative AI features for photographers and other creatives who rely on these tools?",
+   "a": "Turning off all generative AI features could mean losing advanced tools like automatic corrections or creative effects that help improve photos or artworks quickly."
+  },
+  {
+   "q": "How will this change affect the overall user experience, and what steps does Adobe plan to take to ensure full transparency around how generative AI is used in their applications?",
+   "a": "Users might find it challenging to know exactly how much the features are being used. Adobe plans to provide detailed logs of when and how users access these tools, aiming for full transparency so users can make informed decisions about what they want on or off."
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Verge",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+  }
+ ],
+ "words": 446,
+ "body": "<p>Users will soon be able to disable Generative AI Control in their Creative Cloud apps, an option that has sparked both praise and concern among creatives seeking greater transparency and control over how technology is used in their work.</p><h2>What Is This New Generative AI Control?</h2><p>Adobe says it’ll be available for Illustrator and InDesign in January, followed by Premiere, After Effects, and more in the spring. This new control will allow users to disable features like Generative Fill, Generative Remove, and Generative Expand, and options for those features will be grayed out. <strong>Doing this will disable</strong> these features.</p><p>While several outlets have confirmed the details of this new feature, there's still some debate around whether or not all generative AI features should be turned off entirely. Some users may prefer to keep these tools available while others might opt for full transparency and control over their usage. If it truly fits, turning off the lights in a room can make it easier to see what's actually inside, just like turning off generative AI controls allows users to better understand how features are used within Adobe's Creative Cloud apps.</p><h2>Why Does This Control Matter?</h2><p>For example, the New York Times warned photographers that newer versions of Photoshop could flag editorial photographs as AI-generated because metadata might not make it clear which editing features are using generative AI.</p><p><strong>Adobe says its new setting will allow users greater control over how these technologies are applied,</strong> a feature aimed at addressing concerns from creatives who want more transparency around the use of artificial intelligence.</p><h2>What Is Still Unknown?</h2><h3>What are the specific implications of turning off all generative AI features for photographers and other creatives who rely on these tools?</h3><p>Turning off all generative AI features could mean losing advanced tools like automatic corrections or creative effects that help improve photos or artworks quickly.</p><h3>How will this change affect the overall user experience, and what steps does Adobe plan to take to ensure full transparency around how generative AI is used in their applications?</h3><p>Users might find it challenging to know exactly how much the features are being used. Adobe plans to provide detailed logs of when and how users access these tools, aiming for full transparency so users can make informed decisions about what they want on or off.</p><h2>Where Do We Go From Here?</h2><p>Where do we go from here? After Adobe gave users control over generative AI features with its latest update, the path forward remains unclear. While some welcome transparency and full control options, others prefer keeping all available tools for future use. This debate highlights how crucial it will be to distinguish authentic content from AI-generated fakes as online platforms continue to grapple with this new technology.</p>"
+}
