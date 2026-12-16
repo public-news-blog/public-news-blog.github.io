@@ -1,0 +1,42 @@
+{
+ "title": "<Network Upgrade 8 sets Zcash on quantum-resistant path>",
+ "slug": "network-upgrade-8-sets-zcash-on-quantum-resistant-path",
+ "date": "2026-12-16T00:10:51+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "<Zcash Network Upgrade 8 secures quantum-resistance for transparent payments, setting a crucial step towards post-quantum cryptography>",
+ "image": "assets/img/network-upgrade-8-sets-zcash-on-quantum-resistant-path.webp",
+ "image_alt": "<Network Upgrade 8 sets Zcash on quantum-resistant path>",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Network Upgrade 8",
+  "Quantum Resistance",
+  "Zcash",
+  "Cryptocurrency",
+  "Security"
+ ],
+ "keywords": [
+  "Network Upgrade 8",
+  "Quantum Resistance",
+  "Zcash",
+  "Cryptocurrency",
+  "Security"
+ ],
+ "summary_heading": "<In short>",
+ "summary": "<p>-Zcash activates Network Upgrade 8 at block 3,685,000 to enforce quantum-resistant signatures for transparent payments. -The move secures the network against future quantum threats and positions Zcash as a leader in post-quantum cryptography.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/"
+  },
+  {
+   "name": "Decrypt",
+   "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
+  }
+ ],
+ "words": 406,
+ "body": "<p>Network Upgrade 8, Quantum Resistance: Zcash's latest update introduces quantum-resistant signatures for transparent payments and begins transitioning its system to protect against future threats, setting a crucial step toward a post-quantum landscape in cryptocurrency privacy. This shift comes as stakeholders prepare for early December activation on mainnet block 3,685,000, paving the way for enhanced security in Zcash's network.</p><h2>FOCUS &lt;Network Upgrade 8&gt;</h2><p>The upgrade takes effect at block 3,685,000 and sets Zcash on track for quantum-resistant payments, a crucial shift that enhances security. This comes as stakeholders prepare for early December mainnet activation, with the Zcash Foundation estimating the process will begin around 03:22 UTC. The diagram follows legacy and post-quantum output types outlined in ZIP 273, providing a clear roadmap for the integration.</p><p>The exact timeline remains uncertain, though preparations are under way to ensure smooth transitions. Whether all stakeholders fully support this upgrade is also unknown, adding another layer of complexity to what could be a significant milestone for Zcash’s future landscape.</p><h2>HISTORY AND PREPARATION &lt;Timeline&gt;</h2><ol><li><strong>WHEN:</strong> Zcash released Network Upgrade 8 on Dec. 15, giving users time to prepare for its activation on Dec. 17.</li><li><strong>WHEN:</strong> The upgrade allows transparent address holders to move their coins to a new type of transparent payment that supports quantum-resistant signatures.</li><li><strong>WHEN:</strong> Whether all stakeholders will fully support this transition remains unknown, adding uncertainty to Zcash’s future as it moves towards quantum-resistance.</li></ol><h2>SPECIFIC CHANGES &lt;List&gt;</h2><p>Network Upgrade 8 introduces several significant changes, ensuring Zcash's shift towards quantum-resistant payments is both robust and proactive. - Network Upgrade 8 activates at block 3,685,000, setting a clear timeline for implementation. - When activated, it will enforce quantum-resistant signatures for transparent payments, enhancing overall security. - This move also cements Zcash as a leader in transitioning to post-quantum cryptography, influencing the landscape of privacy and security globally. - While the activation was set for Dec. 17, uncertainty remains regarding whether all stakeholders will fully support this transition.</p><h2>QUESTIONS TO CONSIDER &lt;QA&gt;</h2><p>The upgrade also closes Sapling, an older shielded pool, to new value from outside the pool. This move is seen as a significant step towards ensuring the smooth transition and widespread support for Network Upgrade 8's quantum-resistant payments. Officials from Zcash suggest that all stakeholders will likely need to adjust their processes and strategies in response, especially regarding transactions involving Sapling. Known disagreements or unknowns across the sources include how exactly this closure will affect existing users of Sapling and whether all parties will fully embrace the transition to quantum resistance.</p>"
+}
