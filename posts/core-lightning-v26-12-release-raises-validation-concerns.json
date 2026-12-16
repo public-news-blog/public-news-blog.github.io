@@ -1,0 +1,43 @@
+{
+ "title": "Core Lightning v26.12 release raises validation concerns",
+ "slug": "core-lightning-v26-12-release-raises-validation-concerns",
+ "date": "2026-12-16T12:40:06+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Update on new Core Lightning version includes Validating Lightning Signer, impacting Lightning Network security.",
+ "image": "assets/img/core-lightning-v26-12-release-raises-validation-concerns.webp",
+ "image_alt": "Core Lightning v26.12 release raises validation concerns",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Core Lightning",
+  "Validating Lightning Signer",
+  "v26.12 release"
+ ],
+ "keywords": [
+  "Core Lightning",
+  "Validating Lightning Signer",
+  "v26.12 release"
+ ],
+ "summary_heading": "Key Points",
+ "summary": "<p>Validating Lightning Signer (VLS) included in the Dec. 15 release enhances network validation but may introduce risks and compatibility issues with older nodes.</p>",
+ "faq": [
+  {
+   "q": "How does Validating Lightning Signer (VLS) work and what risks does it pose for users?",
+   "a": "Validating Lightning Signer (VLS) is an updated security feature included in the Dec. 15 maintenance release of Core Lightning. It works by validating transactions, which could lead to issues if not correctly implemented, potentially risking user funds or network stability."
+  },
+  {
+   "q": "Are there any potential conflicts with other Lightning Network software I should be aware of?",
+   "a": "These could arise from how VLS integrates with existing systems, affecting operations and security."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/core-lightning-urges-bitcoin-operators-to-upgrade-but-its-newest-release-comes-with-a-catch/"
+  }
+ ],
+ "words": 356,
+ "body": "<p>A new version of Core Lightning was released on December 15th, causing operators to consider their options for compatibility with <strong>v26.12 release</strong>, which modifies how data is stored and requires a validating Lightning signer to approve changes, as <strong>warned by CryptoSlate</strong>.</p><h2>What is Validating Lightning Signer (VLS)?</h2><p>The Dec. 15 maintenance release includes Validating Lightning Signer (VLS), which is an updated security feature designed to improve validation processes within the Bitcoin Lightning Network. VLS ensures that transactions are correctly formatted and verified on-the-fly, safeguarding against potential issues like invalid signatures or malformed messages. This becomes crucial as Core Lightning addresses vulnerabilities identified by developers after a series of security reports in September.</p><p>Previously mentioned was the release carrying the same fixes as v26.12, and those with older versions can upgrade to v26.06.11 if they opt for not using the upcoming September’s planned upgrade.</p><h2>How does this version of Core Lightning differ from previous releases?</h2><p>The most notable difference is the inclusion of Validating Lightning Signer (VLS), an updated security feature designed to enhance network and operator oversight. VLS checks each request against rules set by both the network and the user, ensuring transactions comply with established protocols.</p><p>Users who plan on continuing with development builds from master might need to be cautious about potential conflicts or incompatibilities this time around.</p><h2>What risks are associated with using this new version?</h2><h3>How does Validating Lightning Signer (VLS) work and what risks does it pose for users?</h3><p>Validating Lightning Signer (VLS) is an updated security feature included in the Dec. 15 maintenance release of Core Lightning. It works by validating transactions, which could lead to issues if not correctly implemented, potentially risking user funds or network stability.</p><h3>Are there any potential conflicts with other Lightning Network software I should be aware of?</h3><p>These could arise from how VLS integrates with existing systems, affecting operations and security.</p><h2>What else do we need to know about this release?</h2><p>A: For instance, some experts are concerned about potential performance impacts due to increased validation processes. Other concerns revolve around interoperability issues between the new version and older Lightning Network nodes. There’s also debate on whether VLS introduces additional vulnerabilities or merely enhances current security mechanisms.</p>"
+}
