@@ -1,0 +1,47 @@
+{
+ "title": "Kraken Adjusts Bitcoin Loan Thresholds Amid Volatility",
+ "slug": "kraken-adjusts-bitcoin-loan-thresholds-amid-volatility",
+ "date": "2026-12-16T03:15:30+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "News explainer on Kraken's new Onchain Borrow system, focusing on loan thresholds and customer protection during price drops.",
+ "image": "assets/img/kraken-adjusts-bitcoin-loan-thresholds-amid-volatility.webp",
+ "image_alt": "Kraken Adjusts Bitcoin Loan Thresholds Amid Volatility",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "cryptocurrency loans",
+  "price volatility",
+  "lending protocols"
+ ],
+ "keywords": [
+  "cryptocurrency loans",
+  "price volatility",
+  "lending protocols"
+ ],
+ "summary_heading": "Key Facts & Analysis",
+ "summary": "<p>Kraken adjusted its Bitcoin loan threshold to 84%, offering a 3.45% cushion from the current price drop, setting new standards for customer protection in volatile markets.</p>",
+ "faq": [
+  {
+   "q": "How would borrowers react if Bitcoin prices continue to drop significantly?",
+   "a": "If Bitcoin were to drop by another crucial percentage such as 8%, say from $45,515.04 down to $42,000 in a simulated scenario, the impact on Kraken’s Onchain Borrow system and its customers would be significant. With a hypothetical loan starting at an 84% LTV (Loan-to-Value), the threshold before reaching that level with Bitcoin priced at $43,946 per BTC as previously calculated, this drop would push borrowers close to their lending limit."
+  },
+  {
+   "q": "What adjustments might Kraken make to protect its customers in a price drop scenario?",
+   "a": "If Bitcoin continued to fall, say 8%, making it even more volatile and risky for borrowers, Kraken might need to adjust its system. For example, they could increase the loan threshold or implement more conservative lending policies to avoid defaulting on loans during such significant drops, protecting both customers and their own asset positions."
+  },
+  {
+   "q": "How would Kraken’s Onchain Borrow system handle repayments if Bitcoin prices dropped suddenly?",
+   "a": "If Bitcoin prices were to drop by 8%, causing a sudden decline in collateral values for borrowers using the Onchain Borrow system, it could lead to immediate repayment obligations. With BTC at $42,000, any loans that had been initially funded at a leverage of 84% would now need to be repaid because the collateral value fell below what was used as the basis for borrowing. This could trigger automatic repayments or stricter conditions on when and how borrowers can access their funds again until the market stabilizes."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/"
+  }
+ ],
+ "words": 459,
+ "body": "<p>With Bitcoin falling from $47,568.40 to $45,515.04 in a single day, the new Kraken loan system now has 3.45% cushion before reaching its threshold at 84%, <strong>Kraken Onchain Borrow | Bitcoin Loan Thresholds</strong>.</p><h2>Focus on Price Volatility and Thresholds</h2><p>At the Dec. 14 price, a hypothetical Kraken loan starting at 84% LTV would reach its threshold at roughly $43,946 per Bitcoin if debt and collateral units stayed constant.</p><p>C2 states that Kraken launched Onchain Borrow on Dec. 14, offering eligible Kraken Pro customers a method to borrow USDC against their Bitcoin. C3 reveals that the new service includes an 84% borrowing cap and an 87% liquidation threshold set by Tydro, the lending protocol on the Ink network providing USDC.</p><p>This is set by Tydro, which manages the lending protocol supplying USDC. Officials from both Coinbase and Kraken haven't yet provided specifics on how their respective services handle varying Bitcoin prices.</p><h2>Kraken vs. Coinbase Loan Systems</h2><p>However, a comparison between their loan systems reveals some specific details.</p><ul><li>Coinbase’s comparable loan uses an 86% threshold for its Wrapped Bitcoin collateral, <strong>as reported by CryptoSlate</strong>.</li><li>Coinbase also documents direct loan management and repayment on Morpho for borrowers who have already moved their Borrow Wallet out of Coinbase.</li></ul><h2>How Price Drops Affect Borrowing</h2><h3>How would borrowers react if Bitcoin prices continue to drop significantly?</h3><p>With a hypothetical loan starting at an 84% LTV (Loan-to-Value), the threshold before reaching that level with Bitcoin priced at $43,946 per BTC as previously calculated, this drop would push borrowers close to their lending limit.</p><h3>What adjustments might Kraken make to protect its customers in a price drop scenario?</h3><p>If Bitcoin continued to fall, say 8%, making it even more volatile and risky for borrowers, Kraken might need to adjust its system. For example, they could increase the loan threshold or implement more conservative lending policies to avoid defaulting on loans during such significant drops, protecting both customers and their own asset positions.</p><h3>How would Kraken’s Onchain Borrow system handle repayments if Bitcoin prices dropped suddenly?</h3><p>If Bitcoin prices were to drop by 8%, causing a sudden decline in collateral values for borrowers using the Onchain Borrow system, it could lead to immediate repayment obligations. This could trigger automatic repayments or stricter conditions on when and how borrowers can access their funds again until the market stabilizes.</p><h2>Understanding Uncertainty and Unconfirmed Details</h2><p>At Bitcoin's Dec. 14 price, a hypothetical Kraken loan starting at an 84% Loan-to-Value (LTV) would reach its threshold at roughly $43,946 per BTC, giving users just a 3.45% cushion before hitting it.</p><p>With such volatility, there are still uncertainties about how borrowers might react to significant price drops in Bitcoin. Would they choose automatic repayments? Or stricter conditions on access until markets stabilize?</p><p>The new system introduces more risk for Kraken's customers, especially with its lower buffer and the changing landscape of cryptocurrency loans.</p>"
+}
