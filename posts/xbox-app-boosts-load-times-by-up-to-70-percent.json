@@ -1,0 +1,38 @@
+{
+ "title": "Xbox App Boosts Load Times by Up to 70 Percent",
+ "slug": "xbox-app-boosts-load-times-by-up-to-70-percent",
+ "date": "2026-12-17T17:43:42+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "Microsoft's updated Xbox app uses Rust for faster, smoother gaming on Windows 11.",
+ "image": "assets/img/xbox-app-boosts-load-times-by-up-to-70-percent.webp",
+ "image_alt": "Xbox App Boosts Load Times by Up to 70 Percent",
+ "image_width": 1152,
+ "image_height": 648,
+ "image_credit": "Ars Technica",
+ "tags": [
+  "Xbox",
+  "Rust",
+  "Load Time",
+  "Gaming",
+  "Performance"
+ ],
+ "keywords": [
+  "Xbox",
+  "Rust",
+  "Load Time",
+  "Gaming",
+  "Performance"
+ ],
+ "summary_heading": "Key Findings",
+ "summary": "<p>Microsoft improved the Xbox app with a Rust rewrite, cutting initial load times by up to 60 percent and memory consumption by up to 70 percent. Users experienced smoother gameplay and better battery life. Further testing is needed to confirm if these improvements will be available across all systems.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+  }
+ ],
+ "words": 363,
+ "body": "<p><strong>Microsoft has pledged to improve the Xbox experience</strong>, promising faster and simpler gameplay; now they've introduced a Rust rewrite that claims to boost initial load times by up to 60 percent and cut memory consumption by up to 70 percent on Windows 11, <strong>building on earlier tests conducted with the desktop app only</strong>.</p><h2>What we know so far</h2><p>C3 tested the updated Xbox app and confirmed it runs smoother than before, with improved performance on the latest Rust build running on an Xbox Insider program device. C4’s log showed a 1.84-second load time for the same hardware, close to Microsoft’s promised 1.7 seconds.</p><p><strong>C5 revealed that despite changes in how the game loads, the new code still uses less memory overall compared to previous clients</strong>, which means players can save battery and avoid lagging issues.</p><h2>How it got here</h2><p>C6 shows that the Xbox app was updated to include Rust-based features and improvements. C7 explains how desktop interfaces are moving away from browser-based systems, hinting at a shift towards more native apps. C8 describes navigating through different sections of the new Xbox app.</p><p>This improvement suggests that the updates aren't only bringing faster performance but also enhancing user experience significantly, aligning with the company’s promise of simplifying gameplay and overall gaming experience.</p><p><strong>C5 revealed changes in how the game loads and the app responds</strong>, indicating a deeper integration and optimization across multiple functions within the Xbox platform, pushing towards a more seamless and efficient system.</p><h2>What happens next</h2><p>This means users could be getting faster, smoother gameplay with the new update. What’s still unclear is how widespread these improvements will be across different systems and if there are any potential downsides we haven’t heard about yet. We should keep an eye on reports from other Xbox owners to see what their experiences have been like since the update was released.</p><p><strong>We don't know for sure if this improvement is just in previews or if all versions of the app will benefit, </strong> and whether users might notice it only when they play certain games or across different systems. It’s important to monitor how the latest update affects a broader range of Xbox devices and game experiences before jumping into conclusions about its overall impact.</p>"
+}
