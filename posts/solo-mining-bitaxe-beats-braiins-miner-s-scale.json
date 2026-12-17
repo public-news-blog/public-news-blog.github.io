@@ -1,0 +1,47 @@
+{
+ "title": "Solo mining: Bitaxe beats Braiins Miner's scale",
+ "slug": "solo-mining-bitaxe-beats-braiins-miner-s-scale",
+ "date": "2026-12-17T19:17:16+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Discover how a small home-mining device outperformed larger rigs, finding Bitcoin block 980,373.",
+ "image": "assets/img/solo-mining-bitaxe-beats-braiins-miner-s-scale.webp",
+ "image_alt": "Solo mining: Bitaxe beats Braiins Miner's scale",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "Bitcoin Magazine",
+ "tags": [
+  "Solo mining",
+  "Bitaxe",
+  "Braiins Miner",
+  "Bitcoin blocks",
+  "hashrate"
+ ],
+ "keywords": [
+  "Solo mining",
+  "Bitaxe",
+  "Braiins Miner",
+  "Bitcoin blocks",
+  "hashrate"
+ ],
+ "summary_heading": "Summary of key findings",
+ "summary": "<p>A solo miner using Bitaxe's home mining device found Bitcoin block 980,373 through a Public Pool at 12:56 a.m., winning an impressive $141,000 payout. This outperformed larger rigs like the Braiins Miner, highlighting the growing efficiency of smaller devices in finding significant blocks.</p>",
+ "faq": [
+  {
+   "q": "What types of home-mining devices have found Bitcoin blocks and what performance metrics can we expect?",
+   "a": "Other home-mining devices that have found Bitcoin blocks could provide insights into their effectiveness compared to Bitaxe. However, there's uncertainty about which specific devices these are and how they perform in terms of hashrate and block finding."
+  },
+  {
+   "q": "How does the performance of other home-mining devices stack up with Bitaxe?",
+   "a": "Comparisons between different home-mining devices like Bitaxe could reveal whether their performance is consistent or if some outperform others, especially when it comes to larger mining rigs. This information would help in understanding where the market is heading for effective Bitcoin mining hardware."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block"
+  }
+ ],
+ "words": 374,
+ "body": "<p>A solo miner running a Bitaxe home mining device found Bitcoin block 980,373 through Public Pool at 12:56 a.m., winning an impressive 3.1379 BTC payout worth about $141,000, about seven hours after a larger rig using Braiins Solo mined the next major block. <strong>Solo mining</strong> shows that even small rigs can find valuable Bitcoin blocks, beating odds of nearly one in 402 million per block.</p><h2>Braiins Miner's Reward and Rental Details</h2><p>The device's hashrate in this instance was exceptionally strong, as it outperformed larger mining rigs that have been known to find blocks.</p><p>It's akin to a tiny ant outsmarting a giant elephant in a race, this home-mining device with its small footprint managed to find a block that more substantial setups couldn't secure.</p><h2>Comparison Between Bitaxe and Braiins Miner</h2><p>In comparison, Braiins Miner's performance was remarkable in this instance. It outperformed larger mining rigs that have been reported to achieve similar results. Despite the disparity in scale, it underlined the growing efficiency and adaptability of home-based miners like Bitaxe.</p><h2>Insights from Other Block Finds</h2><p>The Bitaxe home mining device found Bitcoin block 980,373 through Public Pool at 12:56 a.m., demonstrating its effectiveness and distinguishing itself from larger rigs that often outperformed it. <strong>BBC reported</strong> that in comparison to other devices like the Braiins Miner, the Bitaxe had an exceptional hashrate in this instance.</p><p>Other notable solo mining block finds have also indicated similar outcomes, with smaller, more efficient devices such as the <strong>Braiins Miner</strong> frequently outpacing traditional large-scale mining operations. These instances highlight the evolving landscape where smaller hardware is increasingly competitive in finding significant Bitcoin blocks, challenging conventional wisdom about mining efficacy.</p><h2>What is Still Not Known?</h2><h3>What types of home-mining devices have found Bitcoin blocks and what performance metrics can we expect?</h3><p>Other home-mining devices that have found Bitcoin blocks could provide insights into their effectiveness compared to Bitaxe. However, there's uncertainty about which specific devices these are and how they perform in terms of hashrate and block finding.</p><h3>How does the performance of other home-mining devices stack up with Bitaxe?</h3><p>Comparisons between different home-mining devices like Bitaxe could reveal whether their performance is consistent or if some outperform others, especially when it comes to larger mining rigs. This information would help in understanding where the market is heading for effective Bitcoin mining hardware.</p>"
+}
