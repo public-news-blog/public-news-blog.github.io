@@ -1,0 +1,51 @@
+{
+ "title": "Google Setstle $1B Over Student Privacy",
+ "slug": "google-setstle-1b-over-student-privacy",
+ "date": "2026-12-17T02:46:30+00:00",
+ "category": "Business",
+ "author": "News Detail Explain Staff",
+ "description": "FTC settlement details student privacy rules for Google search, leaving questions about implementation.",
+ "image": "assets/img/google-setstle-1b-over-student-privacy.webp",
+ "image_alt": "Google Setstle $1B Over Student Privacy",
+ "image_width": 976,
+ "image_height": 548,
+ "image_credit": "BBC News",
+ "tags": [
+  "Google",
+  "FTC Settlement",
+  "Student Privacy",
+  "AI Control",
+  "COPPA"
+ ],
+ "keywords": [
+  "Google",
+  "FTC Settlement",
+  "Student Privacy",
+  "AI Control",
+  "COPPA"
+ ],
+ "summary_heading": "Key Points of Settlement",
+ "summary": "<p>Google agreed to pay $1 billion over allegations it forced children into using its AI tools without parental consent. Schools will have a choice between the original search engine and one without AI features. Details on how this change will be implemented are unclear.</p>",
+ "faq": [
+  {
+   "q": "What specific details about Google's new rules are still not clear to educators and parents?",
+   "a": "The FTC’s settlement with Google includes promises that schools will be able to use its search engine without AI features. However, it's not specified how exactly schools plan to implement these changes or if they'll offer students an alternative interface."
+  },
+  {
+   "q": "How will the modified search engine differ from the original one used by schools?",
+   "a": "Schools are allowed to continue using Google’s services as before, including for search engines, but with a different configuration. It's unclear what alterations have been made and how this new version differs from the current AI-enhanced options that were previously banned."
+  },
+  {
+   "q": "Is there any known disagreement or uncertainty regarding how students will be able to control their data when using the modified Google Search?",
+   "a": "The specifics on student privacy, such as whether they can opt-out of AI features if schools choose to use them, are still not fully defined. This remains a point of concern for those advocating for greater transparency and control over student information in educational settings."
+  }
+ ],
+ "sources": [
+  {
+   "name": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "words": 500,
+ "body": "<p><strong>Student Privacy, AI Control</strong> - Google has agreed to pay $1bn to settle allegations that it forced children to use its AI tools without parental consent, as part of an agreement with the FTC that includes continued controls and notices for parents and schools about student use inside and outside the classroom.</p><h2>FOCUS ON GOOGLE'S NEW RULES FOR STUDENTS</h2><p>We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students, Chris Phillips, Google's vice-president and general manager for education, said on Wednesday. This new settlement with the FTC includes a choice: School administrators and parents will have a choice between the current default version of Google Search and a version that omits Google’s newer AI Overviews, AI Mode, and Lens features. The penalty is the largest ever imposed by the FTC under COPPA.</p><p>This situation is like when your parents suddenly limit what apps you can download on your phone, forcing you to use only those approved by them. With these new rules in place, students won’t be able to access all of Google’s AI tools by default, giving schools and families greater control over which features they allow their students to use.</p><h2>THEFT OF PRIVACY? AN OUTLOOK FROM OTHER OUTLETS</h2><p>The Los Angeles Unified School District has already restricted AI use in its schools, setting a precedent for how other districts might handle the technology. Christopher Mufarrige from the FTC’s Bureau of Consumer Protection called the settlement historic, suggesting it could influence future tech-company interactions with education systems. While Google paid $1 billion to settle allegations that forced children into using its AI tools without consent, some outlets see this as more than just a legal maneuver, they argue it may signal broader changes in how schools use and regulate technology. Whether or not the FTC’s actions establish a new standard remains unclear, leaving room for further debate on tech companies’ involvement with education.</p><h2>WHAT'S NOT KNOWN ABOUT THIS SETTLEMENT AND ITS LONGER IMPACT</h2><h3>What specific details about Google's new rules are still not clear to educators and parents?</h3><p>The FTC’s settlement with Google includes promises that schools will be able to use its search engine without AI features. However, it's not specified how exactly schools plan to implement these changes or if they'll offer students an alternative interface.</p><h3>How will the modified search engine differ from the original one used by schools?</h3><p>Schools are allowed to continue using Google’s services as before, including for search engines, but with a different configuration. It's unclear what alterations have been made and how this new version differs from the current AI-enhanced options that were previously banned.</p><h3>Is there any known disagreement or uncertainty regarding how students will be able to control their data when using the modified Google Search?</h3><p>The specifics on student privacy, such as whether they can opt-out of AI features if schools choose to use them, are still not fully defined. This remains a point of concern for those advocating for greater transparency and control over student information in educational settings.</p>"
+}
