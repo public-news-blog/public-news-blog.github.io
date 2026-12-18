@@ -1,0 +1,51 @@
+{
+ "title": "<strong>Crypto Wallets Eye Security Upgrades Amidst Uncertainty</strong>",
+ "slug": "strong-crypto-wallets-eye-security-upgrades-amidst-uncertainty-strong",
+ "date": "2026-12-18T23:47:49+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Cryptocurrency wallets explore new security options, including hash-based signature schemes, amid quantum computing threats.",
+ "image": "assets/img/strong-crypto-wallets-eye-security-upgrades-amidst-uncertainty-strong.webp",
+ "image_alt": "<strong>Crypto Wallets Eye Security Upgrades Amidst Uncertainty</strong>",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "security upgrades",
+  "wallet policies",
+  "cryptocurrency",
+  "cryptography",
+  "quantum computing"
+ ],
+ "keywords": [
+  "security upgrades",
+  "wallet policies",
+  "cryptocurrency",
+  "cryptography",
+  "quantum computing"
+ ],
+ "summary_heading": "Wallet Policies in Flux",
+ "summary": "<ul><li>Bitcoin wallet developers consider adding hash-based signature schemes for enhanced security against quantum attacks.</li><li>The proposal allows flexibility but remains unclear if all wallets will prioritize backup HBS solutions.</li></ul>",
+ "faq": [
+  {
+   "q": "What will actually happen with these security options under the revised proposal?",
+   "a": "While the proposal allows for wallets to choose between secp256k1 alongside P-521, SHRINCS, or both, it's unclear if all wallet developers will implement HBS backups."
+  },
+  {
+   "q": "How are developers likely to decide which security measures to use with these options?",
+   "a": "Given that the proposal is flexible regarding the inclusion of HBS backups alongside other schemes like SHA-based methods, it remains uncertain how developers will prioritize different security options across various wallets."
+  },
+  {
+   "q": "Are there any known disagreements or unknowns about which security measure might be preferred by all wallet makers?",
+   "a": "While some acknowledge flexibility in the proposal, there's still a lack of consensus on whether HBS backups will be widely adopted alongside other security measures."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/"
+  }
+ ],
+ "words": 433,
+ "body": "<p>A subset of signing policies under review use both SHA-based and hash-based signature schemes to enhance Bitcoin wallet security against quantum computing attacks, while others plan to strengthen with P-521 elliptic curve encryption or backup methods like SHRINCS.</p><h2>What Is a Hash-Based Signature Scheme?</h2><p>Hash-based signature schemes are like adding a new layer of protection to an old building; they offer additional safety but don't entirely replace the existing infrastructure. Liam Wright, a reporter from CryptoSlate, explains that hash-based signature schemes (HBS) operate by hashing input data with a cryptographic function and then signing it using a private key. This ensures data integrity without exposing sensitive information.</p><p>Gino Matos, who has six years of experience in the crypto industry and is also Editor-in-Chief at CryptoSlate, notes that this method might be more resilient against quantum computing attacks, which can potentially break traditional signature schemes based on hash functions like SHA-256. Matos cites a draft address specification mentioning \"Pay-to-Merkle-Root (P2MR)\" as an innovative approach to enhance security.</p><h2>How Bitcoin Wallets Are Considering Different Security Options</h2><p>The illustration shows a subset of the signing policies described in the Dec. 17 proposal, highlighting how combining hash-based signature schemes (HBS) with existing elliptic curve signatures can bolster Bitcoin wallet security against quantum computing threats.</p><p>While Pieter Wuille's proposal offers considerable flexibility in choosing between HBS and other schemes, it remains unclear whether all wallet developers will prioritize backup HBS solutions over other measures such as hardware wallets or multi-signature setups. This disagreement underscores the need for consensus on quantum-resistant strategies within the broader crypto community.</p><h2>The Dec. 17 Proposal and its Significance</h2><p>Pieter Wuille’s proposal on December 17th includes options for wallets to choose whether to include HBS backups alongside elliptic curve signatures, offering flexibility in implementation while maintaining security.</p><p>While the proposal is flexible, it remains unclear if all wallet developers will prioritize HBS backups over other security measures.</p><h2>What We Know and What's Not Yet Confirmed</h2><h3>What will actually happen with these security options under the revised proposal?</h3><p>While the proposal allows for wallets to choose between secp256k1 alongside P-521, SHRINCS, or both, it's unclear if all wallet developers will implement HBS backups.</p><h3>How are developers likely to decide which security measures to use with these options?</h3><p>Given that the proposal is flexible regarding the inclusion of HBS backups alongside other schemes like SHA-based methods, it remains uncertain how developers will prioritize different security options across various wallets.</p><h3>Are there any known disagreements or unknowns about which security measure might be preferred by all wallet makers?</h3><p>While some acknowledge flexibility in the proposal, there's still a lack of consensus on whether HBS backups will be widely adopted alongside other security measures.</p>"
+}
