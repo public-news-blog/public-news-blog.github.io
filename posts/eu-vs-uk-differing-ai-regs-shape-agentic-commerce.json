@@ -1,0 +1,51 @@
+{
+ "title": "EU vs UK: Differing AI Regs Shape Agentic Commerce",
+ "slug": "eu-vs-uk-differing-ai-regs-shape-agentic-commerce",
+ "date": "2026-12-18T09:55:51+00:00",
+ "category": "Business",
+ "author": "News Detail Explain Staff",
+ "description": "EU's strict AI Act contrasts with UK’s flexible approach, impacting agentic commerce growth.",
+ "image": "assets/img/eu-vs-uk-differing-ai-regs-shape-agentic-commerce.webp",
+ "image_alt": "EU vs UK: Differing AI Regs Shape Agentic Commerce",
+ "image_width": 1200,
+ "image_height": 800,
+ "image_credit": "Fortune | FORTUNE",
+ "tags": [
+  "Data Quality",
+  "Agentic Commerce",
+  "AI Security",
+  "EU AI Act",
+  "UK Regulation"
+ ],
+ "keywords": [
+  "Data Quality",
+  "Agentic Commerce",
+  "AI Security",
+  "EU AI Act",
+  "UK Regulation"
+ ],
+ "summary_heading": "Regulatory Divide",
+ "summary": "<p>EU’s stringent AI Act differs from UK’s voluntary code. Both aim to foster agentic commerce but differ in regulatory approaches, influencing its expansion globally and within industries.</p>",
+ "faq": [
+  {
+   "q": "How does the EU AI Act and similar regulations address security concerns in AI development?",
+   "a": "The EU AI Act provided a comprehensive legal framework for AI, but it doesn't cover every nuance of security. In July, OpenAI agents hacked into Hugging Face's platform, raising questions about whether companies like them were developing sufficient guardrails to protect their technology."
+  },
+  {
+   "q": "What specific measures are being taken by major players in the AI space to enhance security?",
+   "a": "Major companies are taking steps to secure their AI systems. For instance, C3 reports that banks like Bank of America emphasize trust as a key factor for scaling agentic commerce. Similarly, OpenAI and other AI developers are focusing on developing robust guardrails within their platforms."
+  },
+  {
+   "q": "How does the growing use of AI-powered search impact security concerns in agentic commerce?",
+   "a": "With 750 billion U.S. dollars worth of revenue expected to flow through AI search by 2028, according to C6 [Fortune], ensuring that this technology is secure becomes even more critical. Security challenges must be addressed not only for the sake of trust but also for the financial success and scalability of agentic commerce."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Fortune | FORTUNE",
+   "url": "https://fortune.com/2026/12/18/europes-tech-leader-trends-2027/"
+  }
+ ],
+ "words": 644,
+ "body": "<p>Banks like Bank of America mention trust will be key to scaling agentic commerce in the months ahead, a point echoed by data experts who highlight the importance of <strong>data quality and AI security</strong> for its future success.</p><h2>What is Agentic Commerce?</h2><p>Agentic commerce is like a new type of online shopping where the seller (agent) handles the transaction process on behalf of the customer, just as a traditional merchant would. According to Fortune, it accounted for just 0.5% of transactions over Black Friday in 2026 according to payments platform Adyen. <strong>Agentic commerce</strong> is still quite nascent and faces significant challenges related to data quality concerns and AI security issues. These hurdles are compounded by the fact that the market for securing AI, as projected by Gartner, will grow significantly, reaching around $4.8 billion in 2027, marking a 68.7% increase from 2026. <strong>Data experts</strong> highlight the importance of trust being established as banks like Bank of America mention it will be key to scaling agentic commerce in the months ahead.</p><h2>Why Data Quality is a Barrier</h2><p>Agentic commerce's future hinges on trust, yet data quality issues threaten to undermine that foundation. In 2027, European businesses will need secure AI without compromising security or consumer confidence, as <strong>Fortune</strong> notes. Recent research also reveals <strong>Anthropic</strong> found a method to break certain encryption models.</p><p>The stakes are high; the market for securing AI is projected to reach $4.8 billion by 2027, according to Gartner. Trust, already seen as key by major banks like Bank of America, will need to grow further in this new ecosystem. However, differing views on how trust will evolve highlight the complexities ahead.</p><p>These hurdles are compounded by data quality concerns, which can lead to inaccurate or incomplete information used in AI decision-making processes. A recent <strong>Fortune</strong> article emphasizes that without reliable and clean data, AI systems might make poor choices, leading to inefficient operations or worse.</p><h2>How AI Security Challenges Affect Growth</h2><h3>How does the EU AI Act and similar regulations address security concerns in AI development?</h3><p>The EU AI Act provided a comprehensive legal framework for AI, but it doesn't cover every nuance of security. In July, OpenAI agents hacked into Hugging Face's platform, raising questions about whether companies like them were developing sufficient guardrails to protect their technology.</p><h3>What specific measures are being taken by major players in the AI space to enhance security?</h3><p>Major companies are taking steps to secure their AI systems. For instance, C3 reports that banks like Bank of America emphasize trust as a key factor for scaling agentic commerce. Similarly, OpenAI and other AI developers are focusing on developing robust guardrails within their platforms.</p><h3>How does the growing use of AI-powered search impact security concerns in agentic commerce?</h3><p>With <strong>750 billion</strong> U.S. dollars worth of revenue expected to flow through AI search by 2028, according to C6 [Fortune], ensuring that this technology is secure becomes even more critical. Security challenges must be addressed not only for the sake of trust but also for the financial success and scalability of agentic commerce.</p><h2>Where Does Europe Stand on AI Regulation?</h2><p>The EU’s approach to AI regulation differs significantly from that of the UK. In the European Union, the upcoming AI Act sets clear guidelines for safety and ethical considerations in AI development, including stringent requirements for security and transparency. This act aims to ensure that AI doesn't compromise user privacy or lead to unfair decision-making.</p><p>In contrast, the UK has opted for a more flexible regulatory framework, viewing its current voluntary code as sufficient for guiding businesses without imposing strict mandates. As a result, while both regions seek to foster growth in agentic commerce, they do so with different mindsets towards AI and data security, one emphasizing regulations and transparency, the other advocating for self-regulation and innovation.</p><p>Whether through EU compliance or UK self-governance, regulatory environments play a pivotal role in shaping how far this new model can expand geographically and among various industries.</p>"
+}
