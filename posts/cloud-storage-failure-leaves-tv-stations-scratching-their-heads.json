@@ -1,0 +1,45 @@
+{
+ "title": "Cloud Storage Failure Leaves TV Stations Scratching Their Heads",
+ "slug": "cloud-storage-failure-leaves-tv-stations-scratching-their-heads",
+ "date": "2026-12-19T16:09:03+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "How a cloud storage mishap affected TV station archives, highlighting the need for robust backup systems.",
+ "image": "assets/img/cloud-storage-failure-leaves-tv-stations-scratching-their-heads.webp",
+ "image_alt": "Cloud Storage Failure Leaves TV Stations Scratching Their Heads",
+ "image_width": 1024,
+ "image_height": 648,
+ "image_credit": "Ars Technica",
+ "tags": [
+  "Cloud Storage Failure & TV Archives",
+  "Backup Systems",
+  "Data Loss",
+  "Preservation Guidelines"
+ ],
+ "keywords": [
+  "Cloud Storage Failure & TV Archives",
+  "Backup Systems",
+  "Data Loss",
+  "Preservation Guidelines"
+ ],
+ "summary_heading": "The Quick Version",
+ "summary": "<p>A cloud storage failure left archival materials inaccessible to TV stations, emphasizing the importance of having multiple backups and adhering to preservation guidelines like 3-2-1.</p>",
+ "faq": [
+  {
+   "q": "What new policies or regulations will emerge as a result of this case?",
+   "a": "The failure of OSS, which stored the archival materials until delinquent with state authorities, could lead to stricter data storage and retrieval guidelines for cloud providers."
+  },
+  {
+   "q": "How can TV stations and cloud storage providers better protect their customers' data moving forward?",
+   "a": "Since OSS was no longer operational due to its financial issues, TV stations may need to explore alternate storage solutions that ensure data safety and compliance with current regulations. Cloud storage providers might also enhance their security protocols and transparency measures to reassure their clients about data protection."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+  }
+ ],
+ "words": 367,
+ "body": "<p>The discovery of 50TB of archival materials dating back to the Great Flood of 1993 had been stored with Iron Mountain Data Centers by a cloud storage provider, led Nine PBS into a lengthy legal battle over access to their TV archives. Cloud Storage Failure &amp; TV Archives.</p><h2>Louis Affiliate’s Legal Battle</h2><p>C3 [Ars Technica; single outlet] Ars learned today that Nine PBS got its archival materials, which include the station’s coverage of things like “The Great Flood of 1993” and East St. Louis events, from Iron Mountain Data Centers.</p><p><strong>Louis Affiliate’s Legal Battle</strong></p><p>In August, a judge ruled that Iron Mountain must give PBS Nine any devices containing the data and that the TV station must find a third party to help retrieve the data without corrupting the data of other OSS clients.</p><h2>Recovery Process &amp; Its Significance</h2><p>The TV station had to find a third party and pay overdue storage fees to recover the materials, highlighting the importance of having backups and adhering to 3-2-1 rules.</p><p>BBC reported that Iron Mountain must give PBS Nine any devices connected to the archival media. This underscores the necessity of using multiple backup systems, specifically, the 3-2-1 rule, where three copies are kept in two different locations, one of which is off-site, to safeguard against data loss or corruption and ensure accessibility when primary sources fail.</p><p>C9 stated that they’re grateful for the Court’s role in making this possible and look forward to continuing to preserve and share these important stories. It emphasizes the significance of maintaining multiple secure backups and adhering to established preservation guidelines like 3-2-1 rules to protect such invaluable historical records.</p><h2>What is Still Unknown?</h2><h3>What new policies or regulations will emerge as a result of this case?</h3><p>The failure of OSS, which stored the archival materials until delinquent with state authorities, could lead to stricter data storage and retrieval guidelines for cloud providers.</p><h3>How can TV stations and cloud storage providers better protect their customers' data moving forward?</h3><p>Since OSS was no longer operational due to its financial issues, TV stations may need to explore alternate storage solutions that ensure data safety and compliance with current regulations. Cloud storage providers might also enhance their security protocols and transparency measures to reassure their clients about data protection.</p>"
+}
