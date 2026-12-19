@@ -1,0 +1,36 @@
+{
+ "title": "EFF vs. Google fights over AI summaries",
+ "slug": "eff-vs-google-fights-over-ai-summaries",
+ "date": "2026-12-19T01:43:19+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "Tech users clash with Google on AI integration, EFF pushes for user control.",
+ "image": "assets/img/eff-vs-google-fights-over-ai-summaries.webp",
+ "image_alt": "EFF vs. Google fights over AI summaries",
+ "image_width": 1200,
+ "image_height": 644,
+ "image_credit": "TechCrunch",
+ "tags": [
+  "EFF vs. Google",
+  "Search",
+  "Transparency",
+  "User Control"
+ ],
+ "keywords": [
+  "EFF vs. Google",
+  "Search",
+  "Transparency",
+  "User Control"
+ ],
+ "summary_heading": "The Debate Over AI in Search",
+ "summary": "<p>EFF continues to push for user control over AI features in Google’s search engine while the digital rights nonprofit argues for greater transparency and options. Users can now opt-out of AI-generated summaries through browser extensions like Just the Links and EFF's tool, but Google insists disabling these features would compromise access to search.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+  }
+ ],
+ "words": 477,
+ "body": "<p>School kids are getting to skip Google’s AI summaries, but what happens next for everyone else? <strong>EFF vs. Google</strong> continues as tech users clash with Google over the search giant's push to integrate AI into Search, while the digital rights nonprofit pushes for more transparency and user control options.</p><h2>The EFF's Call for Control Over AI in Search</h2><p>The Electronic Frontier Foundation continues to push for user control over AI features in Google’s search engine, arguing that users should have more say in how their data is processed and analyzed by AI systems. While Google insists it can't disable these features without compromising Search access, EFF officials argue for greater transparency and options allowing users to opt out or choose specific settings related to AI summarization and personalization.</p><p>The relationship between a tech giant like Google and its users is akin to a landlord managing shared spaces, with both needing to find a balance that respects individual choices while maintaining overall structure. This tension highlights the ongoing negotiation over how much control tech companies should have in shaping user experiences through advanced technologies. | C6</p><h2>Google's Response and Efforts to Keep Ecosystems Accessible</h2><p>While Google previously stated that AI and Search were \"deeply integrated\" making it impossible to disable AI features while maintaining Search access, the company is also working on additional solutions to enhance user control over their data. <strong>Google announced</strong> its plans to introduce more transparency options for users, allowing them to see how their data is used in search results and potentially opt-out of certain AI-driven enhancements if they choose to do so. The goal is to balance innovation with consumer protection, ensuring that the company continues to innovate within the constraints set by user preferences.</p><h2>Tools Users Can Use to Control AI Features</h2><p>C5 [TechCrunch] introduced Just the Links , a browser extension that allows users to turn off AI summaries on both Google and Bing. This tool gives tech enthusiasts more control over their online experience.</p><p>C9 [TechCrunch] also released a free browser extension from the Electronic Frontier Foundation, aiming to remove AI-generated summaries entirely from Google and Bing search results. <strong>These tools</strong> offer users greater autonomy in managing how they interact with AI features within popular search engines.</p><h2>The Debate and Potential Future Directions</h2><p>While Google previously stated that AI and Search were \"deeply integrated\" making it impossible to disable AI features without losing access to search, the debate continues. The EFF has continued to push for more transparency and user control over these integrations.</p><p>This follows earlier efforts like <strong>C5 [TechCrunch]</strong> introducing Just the Links, a tool that allows users to turn off AI features like summaries on both Google Chrome and Safari browsers.</p><p>Google's stance remains that they can't disable AI features without compromising search access. The EFF continues to raise awareness about user rights in this space, advocating for more control options as AI integration in search engines evolves further.</p>"
+}
