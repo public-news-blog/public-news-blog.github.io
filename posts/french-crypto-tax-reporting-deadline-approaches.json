@@ -1,0 +1,43 @@
+{
+ "title": "French Crypto Tax Reporting Deadline Approaches",
+ "slug": "french-crypto-tax-reporting-deadline-approaches",
+ "date": "2026-12-20T22:42:22+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Understand France's crypto tax rules for new & existing customers by Dec 20, 2026.",
+ "image": "assets/img/french-crypto-tax-reporting-deadline-approaches.webp",
+ "image_alt": "French Crypto Tax Reporting Deadline Approaches",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "French Crypto Tax Reporting",
+  "Crypto Providers",
+  "Tax Residency Declarations"
+ ],
+ "keywords": [
+  "French Crypto Tax Reporting",
+  "Crypto Providers",
+  "Tax Residency Declarations"
+ ],
+ "summary_heading": "Key Facts",
+ "summary": "<p>Crypto providers must collect tax-residency declarations from existing customers by Jan 1, 2027. Missing deadlines can result in service suspension.</p>",
+ "faq": [
+  {
+   "q": "Are all crypto exchanges required to comply with France’s tax-reporting rules?",
+   "a": "There's no clear indication from sources whether all crypto exchanges operating in France are required to comply with these rules under Article 15 of the French decree."
+  },
+  {
+   "q": "What happens if a new customer can't provide their tax residency status immediately upon account opening?",
+   "a": "The rules indicate that new customers must provide their tax residency status upon first opening an account, without a grace period. However, it remains unclear whether all providers are required to comply with these deadlines and regulations."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/"
+  }
+ ],
+ "words": 507,
+ "body": "<p>A December 20, 2026 deadline looms for crypto providers to collect tax-residency declarations from existing customers by January 1, 2027. How does France's French Crypto Tax Reporting rule impact new and existing customers differently?</p><h2>Understanding the French Crypto Reporting Deadline</h2><p>Under Article 15 of France’s decree implementing the EU's DAC8 crypto tax-reporting rules, providers must obtain a declaration from new individual customers when they open an account, akin to a school registration where students provide details before the start of classes. A customer who receives that request in the final days of December will still have most of the 60-day period ahead when January begins.</p><p>The deadline for crypto providers to collect tax-residency declarations from existing customers by January 1, 2027, is approaching, which is like a school registration before the start of the academic year. Missing this deadline can result in being barred from providing services until all required information is provided, much like not having submitted necessary documents for enrollment could prevent students from attending classes.</p><h2>The Impact on Existing vs. New Customers</h2><p>For those who are already registered with a French exchange by January 1, 2027, they must provide their tax residency status within thirty days of receiving a request from their provider. This deadline applies to all activities in the year preceding it, meaning anyone using an account at least until December 31, 2026 is affected.</p><p>For new customers, the rule kicks in after initial registration and only if both French conditions and the EU's DAC8 Annex VI are fulfilled. They have more flexibility because they must wait for their provider to request a tax-residency declaration based on transactions within one year of account opening. This allows time to open and close multiple accounts before reporting is needed, but missing this deadline can still result in being barred from services.</p><h2>The Timeline of the Reporting Process</h2><p>The timeline of the reporting process is as follows: After the initial submission period closes on December 20, crypto service providers can issue up to two reminders to customers missing required information. If details are still incomplete after these second notifications and at least 60 days have elapsed since the last reminder, <strong>providers must block reportable transactions</strong>. This includes Bitcoin trades and withdrawals.</p><p>This allows time for existing customers to open and close multiple accounts before reporting is needed, but if they miss this deadline, their services can be temporarily suspended until they comply. New customers, however, are required to provide their tax residency status upon first opening an account; there's no grace period for them.</p><h2>What is Still Unknown?</h2><h3>Are all crypto exchanges required to comply with France’s tax-reporting rules?</h3><p>There's no clear indication from sources whether all crypto exchanges operating in France are required to comply with these rules under Article 15 of the French decree.</p><h3>What happens if a new customer can't provide their tax residency status immediately upon account opening?</h3><p>The rules indicate that new customers must provide their tax residency status upon first opening an account, without a grace period. However, it remains unclear whether all providers are required to comply with these deadlines and regulations.</p>"
+}
