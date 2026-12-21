@@ -1,0 +1,45 @@
+{
+ "title": "Bitcoin Developers Near Quantum Security Deadline",
+ "slug": "bitcoin-developers-near-quantum-security-deadline",
+ "date": "2026-12-21T19:06:18+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "News about Bitcoin developers working on quantum security upgrade by January 2027.",
+ "image": "assets/img/bitcoin-developers-near-quantum-security-deadline.webp",
+ "image_alt": "Bitcoin Developers Near Quantum Security Deadline",
+ "image_width": 750,
+ "image_height": 422,
+ "image_credit": "NewsBTC",
+ "tags": [
+  "Quantum Security Upgrade",
+  "Bitcoin Developers",
+  "Cold Wallets",
+  "SHA-3 Algorithm"
+ ],
+ "keywords": [
+  "Quantum Security Upgrade",
+  "Bitcoin Developers",
+  "Cold Wallets",
+  "SHA-3 Algorithm"
+ ],
+ "summary_heading": "Overview of Quantum Security Progress",
+ "summary": "<p>Bitcoin developers are nearing a January 2027 deadline for a quantum security upgrade. They finalized SHA-3 algorithm updates and are debating how to implement the plan while accommodating different wallet needs.</p>",
+ "faq": [
+  {
+   "q": "What specific technical details are still unclear within the Bitcoin quantum security plan?",
+   "a": "There's ongoing debate about how these specifics will impact wallet implementations and exchanges, especially when it comes to reducing the size of signatures without compromising security."
+  },
+  {
+   "q": "How might different implementation strategies affect users and the overall ecosystem during and after the upgrade?",
+   "a": "Developers have already made significant progress with hashing algorithms. But there are still questions about whether other methods could be more efficient or secure in practice."
+  }
+ ],
+ "sources": [
+  {
+   "name": "NewsBTC",
+   "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-security-plan-waystone/"
+  }
+ ],
+ "words": 469,
+ "body": "<p>The deadline looms as developers gear up for a significant overhaul of Bitcoin’s quantum security plan by January 2027, just months after Coinbase's cold wallet migration aims to fortify users' data.</p><h2>What is the Plan?</h2><p>In December 17, developer Pieter Wuille laid out several options for wallets in the Waystone proposal. By the end of January, developers aim to finish the full specifications according to a Grayscale report from December 21. The exchange plans to complete its first round of infrastructure changes by January 31 and move eligible cold wallets to fresh addresses by March's end.</p><p><strong>The quantum security upgrade</strong> is akin to updating an old smartphone’s operating system without breaking backward compatibility, ensuring the software remains secure against new threats while still supporting previous versions smoothly.</p><h2>What is Quantum Security?</h2><p>Quantum security is about preparing Bitcoin wallets and exchanges to protect transactions against quantum computing attacks, which could potentially break encryption used today. If developers succeed, it means even if you open your wallet on February 1, it will still have all the same features as now. Nine developers are working on proposals for public review, aiming to draft them by January, just months before a deadline set for January 2027.</p><p>A major concern is how Bitcoin addresses and private keys will be handled in light of quantum computing’s capability to break current encryption methods used for securing transactions. Some suggest using P-521 alone might not suffice for security. This highlights the complexity involved, as an exchange could maintain all current options but face potential vulnerabilities if it sticks solely with one address type.</p><h2>What Developers Have Done So Far?</h2><p>Developers are still debating how to best implement the Quantum Security Plan while accommodating different wallet and exchange needs. No significant disagreements have been reported by other sources as of December 21, 2026. However, there's ongoing debate within the Bitcoin community about specific technical details and implementation strategies.</p><h2>What Is Still Unknown?</h2><h3>What specific technical details are still unclear within the Bitcoin quantum security plan?</h3><p>There's ongoing debate about how these specifics will impact wallet implementations and exchanges, especially when it comes to reducing the size of signatures without compromising security.</p><h3>How might different implementation strategies affect users and the overall ecosystem during and after the upgrade?</h3><p>Developers have already made significant progress with hashing algorithms. But there are still questions about whether other methods could be more efficient or secure in practice.</p><h2>What Happens Next?</h2><p>The deadline for Bitcoin’s quantum security overhaul is quickly approaching, and developers are still navigating the intricacies of their plan. <strong>In December 17</strong>, Pieter Wuille detailed several options in his Waystone proposal, setting the stage for what needs to be done before January 2027. While some technical details remain unclear, there’s agreement that saving bytes by finalizing the SHA-3 algorithm is a significant step forward.</p><p>This ongoing debate underscores the complexity of ensuring quantum security for Bitcoin transactions.</p>"
+}
