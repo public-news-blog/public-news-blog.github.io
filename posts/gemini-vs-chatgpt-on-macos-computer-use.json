@@ -1,0 +1,38 @@
+{
+ "title": "Gemini vs. ChatGPT on macOS Computer Use",
+ "slug": "gemini-vs-chatgpt-on-macos-computer-use",
+ "date": "2026-12-22T09:34:58+00:00",
+ "category": "Lifestyle",
+ "author": "News Detail Explain Staff",
+ "description": "Compare Gemini's free macOS feature with ChatGPT Plus for AI control.",
+ "image": "assets/img/gemini-vs-chatgpt-on-macos-computer-use.webp",
+ "image_alt": "Gemini vs. ChatGPT on macOS Computer Use",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "Lifehacker",
+ "tags": [
+  "Gemini",
+  "ChatGPT",
+  "macOS",
+  "Computer Use",
+  "AI productivity"
+ ],
+ "keywords": [
+  "Gemini",
+  "ChatGPT",
+  "macOS",
+  "Computer Use",
+  "AI productivity"
+ ],
+ "summary_heading": "How They Stack Up",
+ "summary": "<p>Gemini offers free computer use features on macOS that rival ChatGPT Plus' $20/month subscription. Testing revealed Gemini's capabilities in file management and repetitive work tasks, while Plus provides more extensive control.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "Lifehacker",
+   "url": "https://lifehacker.com/tech/gemini-can-now-control-your-mac-for-free?utm_medium=RSS"
+  }
+ ],
+ "words": 472,
+ "body": "<p>Lifehacker walked me through setting up Gemini on my Mac to create simple automation tasks like enabling Don't Disturb and starting timers, essentially turning it into a personal productivity assistant alongside ChatGPT, which has been making waves in the AI-controlled productivity space lately.</p><h2>How to Enable Computer Use Feature on macOS</h2><p>To enable the Computer Use feature on your macOS and prepare for Gemini's control over your Mac, follow these steps provided by Lifehacker:</p><p>Navigate to <strong>System Preferences</strong>, then select <strong>Security &amp; Privacy</strong>. In the sidebar on the left, find the <strong>Firewall</strong> option and click it. From there, you’ll see an option labeled <strong>Allow apps from anywhere</strong>, which is unchecked by default. Uncheck this box, as enabling Computer Use will require that you allow all apps access to your system.</p><p>Next, switch back to <strong>Security &amp; Privacy</strong>, click on <strong>Privacy</strong> under the sidebar menu. Here, find and activate the <strong>Firewall</strong> permission for each app where applicable. Lifehacker mentions it’s important for <strong>Computer Use</strong> features that you grant every application on your Mac permission, so do this for all applications listed here.</p><p>Once you've granted all necessary permissions, go back to <strong>System Preferences</strong>, click on <strong>Security &amp; Privacy</strong>, and find the <strong>Firewall</strong> option once more. Change its setting from <strong>Allow apps from anywhere</strong> to <strong>Custom</strong>. Lifehacker also points out that while it's important to allow all applications access for Computer Use features, this step ensures your Mac remains protected.</p><p>With these settings in place, you’re ready to set up the <strong>Computer Use</strong> feature on macOS, which will allow Gemini and other similar productivity tools to take control of your device.</p><h2>Comparing Gemini's Free Offerings with ChatGPT Plus</h2><p>Just like with Gemini’s Tasks AI agent, Google has now made Computer Use free.</p><p>How does Gemini’s free offering stack up against ChatGPT Plus’ $20/month Plus subscription?</p><p>With the <strong>Computer Use</strong> feature enabled on your macOS, you’re ready to set up another aspect of Gemini that allows it to control your Mac. Lifehacker also mentioned how Google has now made Computer Use available for free, so comparing this with ChatGPT’s paid Plus plan is intriguing.</p><p>ChatGPT Plus includes additional tools and features not found in its $20/month Free option. While both allow AI agents like Gemini to take over system functions on your Mac, the Plus subscription seems to offer more robust control over various aspects of your device.</p><h2>Testing Gemini’s Capabilities for File Management and Repetitive Work</h2><p>To test how Gemini managed files, I asked it to compress screenshots taken with CleanShot app over the last 20 days. This required an Apple Silicon Mac running macOS Sequoia or newer.</p><p>Gemini created a playlist of songs based on a list I provided, following instructions similar to those for ChatGPT but tailored for Gemini’s environment and features.</p><p>While both allow AI agents like Gemini to control system functions, the Plus subscription gives more extensive control over various aspects according to Lifehacker's coverage.</p>"
+}
