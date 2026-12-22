@@ -1,0 +1,45 @@
+{
+ "title": "Arc Browser Legacy Fades Away",
+ "slug": "arc-browser-legacy-fades-away",
+ "date": "2026-12-22T18:05:23+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "The once-popular browser shut down leaves behind a legacy of curiosity, raising questions about future plans.",
+ "image": "assets/img/arc-browser-legacy-fades-away.webp",
+ "image_alt": "Arc Browser Legacy Fades Away",
+ "image_width": 1200,
+ "image_height": 624,
+ "image_credit": "The Verge",
+ "tags": [
+  "Arc Browser Legacy",
+  "Browser Company",
+  "Dia Pivot",
+  "Security Team"
+ ],
+ "keywords": [
+  "Arc Browser Legacy",
+  "Browser Company",
+  "Dia Pivot",
+  "Security Team"
+ ],
+ "summary_heading": "Key Takeaways",
+ "summary": "<p>With Arc shutting down, users and developers will need new solutions for their specialized features. The future remains unclear as the development kit's fate is uncertain.</p>",
+ "faq": [
+  {
+   "q": "What happens to all the features and users now that Arc is shutting down?",
+   "a": "With Arc's shutdown, many users will need new solutions for their current browsing needs, as developers might need to find alternatives for those nine features ranked above average across browsers according to C9."
+  },
+  {
+   "q": "How will developers adapt if they can't continue using the Arc Development Kit?",
+   "a": "The Arc Development Kit was a key resource for developers. Without it, some could face challenges in integrating their software with the browser. Developers might need to look elsewhere for similar functionalities as mentioned by C7."
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Verge",
+   "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy"
+  }
+ ],
+ "words": 459,
+ "body": "<p>The once-popular Arc browser is shutting down, leaving behind a mix of curiosity and nostalgia, a legacy that raises questions about its future as The Browser Company focuses on other projects like its growing security team.</p><h2>Focus on the Numbers: A Brief History</h2><p>When The Browser Company announced its Dia pivot, it reassured users that Arc wouldn’t vanish overnight. According to Josh Miller, CEO at The Browser Company, Arc had over a million weekly active users at its peak. <strong>Arc was like a trendy fad that eventually faded away</strong>, leaving behind a legacy of curiosity and nostalgia.</p><p>The known disagreements among sources didn't clarify what happens next with the Arc Development Kit, though most expected it to continue evolving with other browser projects.</p><h2>Who Was Involved?</h2><p>C7 reported that Arc's numbers were growing fastest in 2024, just before The Verge outlet announced it was pivoting to a new product called Dia and putting Arc into maintenance mode.</p><p>Microsoft Edge has developed a Workspaces feature that closely resembles Arc's Spaces and Profiles system.</p><p>None of the outlets seem to have a clear answer on what happens next with the Arc Development Kit.</p><h2>Why Did It Happen?</h2><p>C9 reported that Arc had nine features ranked above average across all browsers tested according to how many were available: pinned and favorite tabs, Arc import, the sidebar design, Live Folders, and a couple dozen others.</p><p>For Paul Davis, the creator and primary developer of Crest, Arc’s initial appeal was in the way it treated spaces. He believed these specialized features were unique and set Arc apart from other browsers.</p><h2>What Does It Mean?</h2><p>However, with the shutdown looming, many are wondering what happens next for users and developers who have depended on Arc's specialized features. Nine out of all tested browser’s features were ranked above average by C9, indicating these functionalities were unique and set it apart from other browsers.</p><p>The future remains unclear as none of the outlets seem to offer a clear picture of what will become of the Arc Development Kit or if developers can continue to leverage its capabilities. Developers might need to find new solutions for integrating those features into their own products, potentially leading them back towards open-source platforms that aren’t tied to a single browser vendor.</p><h2>What’s Next?</h2><h3>What happens to all the features and users now that Arc is shutting down?</h3><p>With Arc's shutdown, many users will need new solutions for their current browsing needs, as developers might need to find alternatives for those nine features ranked above average across browsers <strong>according to C9</strong>.</p><h3>How will developers adapt if they can't continue using the Arc Development Kit?</h3><p>The Arc Development Kit was a key resource for developers. Without it, some could face challenges in integrating their software with the browser. Developers might need to look elsewhere for similar functionalities <strong>as mentioned by C7</strong>.</p>"
+}
