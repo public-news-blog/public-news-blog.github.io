@@ -1,0 +1,38 @@
+{
+ "title": "Cross-Chain Attacks Reach $10M Loss",
+ "slug": "cross-chain-attacks-reach-10m-loss",
+ "date": "2026-12-22T03:49:35+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "News explainer on recent bridge attacks affecting TON-TAC, doge.gay, & unsecured wallets.",
+ "image": "assets/img/cross-chain-attacks-reach-10m-loss.webp",
+ "image_alt": "Cross-Chain Attacks Reach $10M Loss",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Cross-Chain Attacks",
+  "Crypto Security",
+  "Bridge Breaches",
+  "Bounties",
+  "Unsecured Wallets"
+ ],
+ "keywords": [
+  "Cross-Chain Attacks",
+  "Crypto Security",
+  "Bridge Breaches",
+  "Bounties",
+  "Unsecured Wallets"
+ ],
+ "summary_heading": "Key Insights",
+ "summary": "<p>Cross-chain bridge attacks in Dec. 20 and 21 resulted in nearly $10M loss. TON-TAC breach drained funds from users' wallets to unsecured addresses. Developers seek bounties for securing cross-chain transactions.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days/"
+  }
+ ],
+ "words": 506,
+ "body": "<p>In a matter of days, two separate cross-chain bridge attacks caused nearly $10 million in estimated losses on Dec. 20 and 21, according to SlowMist's incident register, <strong>reinforcing</strong> the urgency to understand how these security lapses impact the broader crypto ecosystem.</p><h2>Focus on the Dec. 20 &amp; 21 Cross-Chain Bridge Attacks</h2><p>C3 reported that outflows from the TON-TAC breach began late on Dec. 20 UTC and continued into Dec. 21, according to StalkChain's transaction analysis.</p><p>C4 mentioned a Dec. 20 attack on doge.gay, which drained assets from markets trading its wrapped tokens, suggesting that funds backing those tokens were compromised.</p><p><strong>TAC announced</strong> a bounty of about 69.8 ETH if the controller of the funds returns at least 628.3 ETH and the remaining TAC by noon UTC on Dec. 23.</p><p>These attacks are like a cyber-robbery where the criminals take money directly from customers' pockets, bypassing traditional banking systems and leaving victims with nothing.</p><h2>Cross-Chain Bridge Losses Overview</h2><p>In a matter of days, nearly $10 million was lost through cross-chain bridge attacks on Dec. 20 and 21, according to CryptoSlate analysis. The breaches saw outflows from 22:46 UTC to 00:31 UTC, covering just before midnight. Approximately <strong>$2.9 million</strong> came from the first day’s sales of unbacked tokens in ETH (Ethereum) and BNB (Binance Chain), while about <strong>$2 million</strong> appeared to come from the bridge's Dogecoin reserves.</p><h2>The Doge.gay Attack Details</h2><p>Liam Wright, CryptoSlate's Editor-in-Chief, detailed the doge.gay attack on Dec. 20, revealing a significant portion of funds flowed from TON-TAC bridge into an unsecured wallet in BNB and ETH. The security firm put the total estimated losses at nearly $10 million.</p><p>Wright described how bad actors exploited vulnerabilities to move funds illicitly, highlighting the need for tighter security protocols across bridges to prevent similar losses.</p><p>The impact extended beyond just financial damage; it underscored the risks of using unsecured wallets and the necessity for developers to secure cross-chain transfers more effectively in future transactions.</p><h2>A Bounty for TON-TAC Bridge Funds</h2><p>In a matter of hours on Dec. 20 UTC, funds began to flow out from the TON-TAC bridge breach, according to C3. By the next day, losses were estimated at nearly $8 million, <strong>cross-chain bridge attacks</strong> revealed CryptoSlate's Liam Wright. This quick escalation underscored the urgency in securing such transactions and reinforced lessons learned after previous incidents.</p><p>Developers scrambled to address vulnerabilities within TON-TAC, with some calling for a bounty program to incentivize developers who could help secure these critical connections against future breaches. The goal of such a program would be to reward those who contribute to bolstering security measures and improving cross-chain bridge operations. This move reflects the growing awareness that addressing security gaps requires not only quick action but also proactive solutions to prevent similar losses in the future.</p><h2>Unbacked Token Sales Impact</h2><p>Liam Wright, CryptoSlate's Editor-in-Chief, detailed the doge.gay attack on Dec. 20, revealing a significant portion of the funds stolen from users' wallets and sent to an unknown address. The incident underscored the need for robust security measures not just at the level of individual wallets but also throughout cross-chain bridge systems that facilitate transactions between different blockchains.</p>"
+}
