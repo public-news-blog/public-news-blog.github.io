@@ -1,0 +1,55 @@
+{
+ "title": "Google Shifts on AI Impact on Search Engines",
+ "slug": "google-shifts-on-ai-impact-on-search-engines",
+ "date": "2026-12-23T05:18:47+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "News Explainer Article on Google's Changing Stance on AI and Search Engine Contracts, affecting publishers.",
+ "image": "assets/img/google-shifts-on-ai-impact-on-search-engines.webp",
+ "image_alt": "Google Shifts on AI Impact on Search Engines",
+ "image_width": 1200,
+ "image_height": 674,
+ "image_credit": "Engadget - Technology News & Expert Reviews",
+ "tags": [
+  "Search Engine Contracts",
+  "AI Impact",
+  "Google Cloud",
+  "Search Engine Roundtable",
+  "Engadget"
+ ],
+ "keywords": [
+  "Search Engine Contracts",
+  "AI Impact",
+  "Google Cloud",
+  "Search Engine Roundtable",
+  "Engadget"
+ ],
+ "summary_heading": "Key Changes in Search Engine Policies",
+ "summary": "<p>Google now acknowledges that its AI-powered search features are diminishing traffic to publishers. This shift contradicts previous defenses and raises questions for content creators adapting to new search engine contracts.</p>",
+ "faq": [
+  {
+   "q": "How do search engines like Google now handle and summarize content?",
+   "a": "Search Engine Roundtable reported that Google ingests page content directly and provides users with a single answer. This means they're not just linking to multiple sources but are incorporating entire web pages into their results."
+  },
+  {
+   "q": "What happens when search engine contracts change, particularly for publishers?",
+   "a": "A blog post published by Google in December 15th on Google Cloud mentioned that the contract between websites and crawlers was \"redefined\" or broken. This shift raises questions about how content creators are now expected to adapt and what their role will be moving forward."
+  },
+  {
+   "q": "Is there still uncertainty around how search engines like Google use artificial intelligence?",
+   "a": "There's confusion about whether AI has a significant impact on publishers as they've previously stated, according to TechCrunch, even though Google is trying to shift the blame. This ambiguity leaves content creators unsure of their future in digital ecosystems dominated by tech giants."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Engadget - Technology News & Expert Reviews",
+   "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/"
+  },
+  {
+   "name": "The Verge",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+  }
+ ],
+ "words": 642,
+ "body": "<p>In a now-deleted Google Cloud blog post published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen revealed that “far fewer people” are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario. This news comes just months after Engadget confirmed that the company acknowledged a similar issue in its blog post, adding further weight to the concerns about how AI search features impact traditional content discovery.</p><h2>Focus on Search Engine Contracts</h2><p>The post \"appeared to contradict Google's repeated defence of the impact of AI Overviews on publishers\" was published by Engadget and confirmed by another outlet. It mentioned how AI answer engines and LLM-powered assistants now play a significant role in directing people toward information, but they don't crawl to create an index of links as traditional search engines do.</p><p><strong>Google removed the post due to editorial concerns</strong>, adding that it had been written for a specific use case by Google's Cloud Networking team. Engadget confirmed in a later update that Google acknowledged an issue similar to this one in its blog post, further highlighting the need for clarification and adjustment among content creators who rely on search engines.</p><p>This news comes just months after Engadget noted another issue in its blog post regarding how AI interacts with publishers and search results.</p><h2>Why Did This Happen?</h2><p>In the now-deleted Google Cloud blog post published on December 15th and spotted by Search Engine Roundtable, Google representatives contradicted their repeated defense of AI Overviews' impact on publishers.</p><p>The backtracking seems linked to a potential lawsuit from Penske Media Corporation. Google has denied the legitimacy of Google Zero, a concept where AI tools replace click-through traffic currently used by websites. The tech giant initially claimed that such replacements weren't feasible, which now appears inconsistent with its actions and statements.</p><p>Google also deleted this post in response to confusion it faced, likely due to years of telling us otherwise on similar issues. This shift underscores the evolving stance Google is taking regarding AI's role in search engines and content creation, affecting publishers who rely on these traffic metrics.</p><h2>What Does This Mean for Publishers?</h2><p>This came as a surprise to many content creators who relied on search engines for traffic. WHEN: A now-deleted Google Cloud blog post from December 15th also highlighted the challenges of content visibility in search results. When users' pages couldn't be parsed by these crawlers, the content didn't show up.</p><p>WHEN: Engadget reported this as a \"duh\" moment for anyone who uses the internet regularly. Content creators are now facing questions about their ability to reach audiences through Google's search engine algorithms.</p><h2>What Is Still Unknown?</h2><h3>How do search engines like Google now handle and summarize content?</h3><p>Search Engine Roundtable reported that Google ingests page content directly and provides users with a single answer. This means they're not just linking to multiple sources but are incorporating entire web pages into their results.</p><h3>What happens when search engine contracts change, particularly for publishers?</h3><p>A blog post published by Google in December 15th on Google Cloud mentioned that the contract between websites and crawlers was \"redefined\" or broken. This shift raises questions about how content creators are now expected to adapt and what their role will be moving forward.</p><h3>Is there still uncertainty around how search engines like Google use artificial intelligence?</h3><p>There's confusion about whether AI has a significant impact on publishers as they've previously stated, according to TechCrunch, even though Google is trying to shift the blame. This ambiguity leaves content creators unsure of their future in digital ecosystems dominated by tech giants.</p><h2>Disagreements</h2><p>Google has acknowledged that AI search features are actively reducing traffic to publishers and websites they're sourcing information from, according to The Verge. This directly contradicts claims Google had previously made about its impact on content creators, as seen in a now-deleted blog post shared by Search Engine Roundtable.</p>"
+}
