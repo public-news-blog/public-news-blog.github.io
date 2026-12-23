@@ -1,0 +1,38 @@
+{
+ "title": "Sunshield Delay Threatens Mercury Mission",
+ "slug": "sunshield-delay-threatens-mercury-mission",
+ "date": "2026-12-23T19:32:30+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "Europe's BepiColombo mission faces delays due to a sunshield issue, affecting scientific operations.",
+ "image": "assets/img/sunshield-delay-threatens-mercury-mission.webp",
+ "image_alt": "Sunshield Delay Threatens Mercury Mission",
+ "image_width": 1152,
+ "image_height": 648,
+ "image_credit": "Ars Technica",
+ "tags": [
+  "BepiColombo",
+  "Sunshield Controversy",
+  "Mercury Mission",
+  "Space Exploration",
+  "Science Operations"
+ ],
+ "keywords": [
+  "BepiColombo",
+  "Sunshield Controversy",
+  "Mercury Mission",
+  "Space Exploration",
+  "Science Operations"
+ ],
+ "summary_heading": "Sunshield Snag",
+ "summary": "<p>Sunshield deployment delay threatens full science operations on Europe's BepiColombo mission to Mercury. Without proper cooling, crucial instruments could malfunction due to intense solar radiation.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+  }
+ ],
+ "words": 474,
+ "body": "<p>The European orbiter of the BepiColombo mission, known as MPO, is set to conduct more thruster burns early next year to settle into a science orbit ranging between 300 miles (480 kilometers) and 930 miles (1,500 kilometers) above Mercury. <strong>Sunshield Controversy</strong> surrounds the orbiter's deployment: its 10-foot-wide (3-meter) sunshield partially obstructs the detectors for BepiColombo’s Solar Intensity X-ray and particle Spectrometer (SIXS), designed to measure X-rays and particles from the Sun to help calibrate maps of Mercury’s elemental composition.</p><h2>Sunshield Unfolding Delays</h2><p>The space agency reported that BepiColombo is “safe and ready to proceed with the next planned steps of the Mercury arrival sequence.” Those steps include the solar conjunction, which reaches its greatest alignment January 1.</p><p>Meanwhile, the sunshield unfolding remains an intriguing yet challenging part of BepiColombo’s mission. If this crucial step doesn’t go smoothly, it could delay the entire mission.</p><h2>Sunshield Deployment Timeline</h2><p>The last major event was supposed to happen December 16, when the European orbiter was to jettison a conical sunshield that protected the Japanese probe from heat and solar radiation while the two were traveling together during the trip to Mercury.</p><p><strong>Mercury’s extreme heat</strong> adds another hardship, with BepiColombo armored to withstand temperatures up to 840 degrees Fahrenheit (450 degrees Celsius).</p><h2>Sunshield Deployment and Its Impact on Science Operations</h2><p>The last major event was supposed to happen December 16, when the European orbiter was to jettison a conical sunshield that protected the Japanese probe from harsh sunlight and kept sensitive instruments cool. However, the deployment has been delayed, raising significant concerns about whether BepiColombo can continue with full scientific operations.</p><p>Mercury is unlike any other planet in our solar system, <strong>4.5 times as massive</strong> with an uncompressed density significantly greater than any other planet. The sunshield’s obstruction of SIXS raises questions about how much radiation could reach the probe, which operates at <strong>half the distance from the Sun compared to Earth-bound telescopes</strong>. Without proper cooling and protection, crucial instruments might not function correctly. This delay means that science operations may be compromised for some time until BepiColombo can establish a stable orbit around Mercury, ensuring it has full sunlight access for ongoing observations.</p><h2>Sunshield Deployment Status and Next Steps</h2><p>The European orbiter of BepiColombo was supposed to jettison its conical sunshield on December 16, but that didn't happen as planned. Sunshield deployment delays have compromised science operations for now. The space agency has stated that the mission is \"safe and ready to proceed with the next planned steps.\" This delay means that science operations may be compromised until BepiColombo can establish a stable orbit around Mercury, ensuring it has full sunlight exposure.</p><p>If successful, these maneuvers will settle the European orbiter into its designated science position. However, any complications with the sunshield could further disrupt mission plans and delay progress toward Mercury’s orbit insertion, which is critical for both the scientific exploration of this planet and future communication link reliability.</p>"
+}
