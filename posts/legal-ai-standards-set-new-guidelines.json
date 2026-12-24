@@ -1,0 +1,51 @@
+{
+ "title": "Legal AI Standards Set New Guidelines",
+ "slug": "legal-ai-standards-set-new-guidelines",
+ "date": "2026-12-24T06:51:38+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "Meta description about new legal AI standards set by Ars Technica for tech journalists.",
+ "image": "assets/img/legal-ai-standards-set-new-guidelines.webp",
+ "image_alt": "Legal AI Standards Set New Guidelines",
+ "image_width": 1152,
+ "image_height": 648,
+ "image_credit": "Ars Technica",
+ "tags": [
+  "Legal AI Standards",
+  "Ars Technica",
+  "AI in Law",
+  "Journalist Guidelines",
+  "Legal Research"
+ ],
+ "keywords": [
+  "Legal AI Standards",
+  "Ars Technica",
+  "AI in Law",
+  "Journalist Guidelines",
+  "Legal Research"
+ ],
+ "summary_heading": "Key Points",
+ "summary": "<p>New guidelines from Ars Technica urge tech writers to avoid Americanisms and use reliable legal sources. They stress avoiding assumptions judges might make based on how submissions are described.</p>",
+ "faq": [
+  {
+   "q": "Why is it important to avoid judges making assumptions based on how submissions are described?",
+   "a": "Judges sometimes make quick judgments about the validity or strength of a claim just by looking at how a legal submission is written using AI. By adhering to guidelines, tech journalists and legal experts can ensure that their work stands on its merits rather than relying on superficial descriptions."
+  },
+  {
+   "q": "How do these new standards help prevent judges from misinterpreting the content based on description?",
+   "a": "The new guidelines emphasize that submissions should provide thorough research and valid evidence. This way, when a judge examines the submission, they will be looking at solid facts and reasoned arguments rather than just how it looks or sounds."
+  },
+  {
+   "q": "What does sticking with reliable resources for AI use in legal submissions prevent judges from doing based on description alone?",
+   "a": "Sticking to reliable sources prevents judges from simply judging the credibility of claims based solely on how a submission is described, whether through language or structure. Instead, they will see carefully researched and substantiated content that stands up independently of its presentation."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+  }
+ ],
+ "words": 624,
+ "body": "<p><strong>Legal AI Standards</strong> have set new guidelines for tech journalists and legal experts using AI in their submissions, urging them to avoid Americanisms, keep answers short, and always remind themselves that AI can make mistakes, essential reminders as courts debate how strictly these instructions will be enforced across different jurisdictions.</p><h2>Focus on the Standing Instructions for Legal AI</h2><p>Legal AI guidelines at Ars Technica set forth specific rules for tech journalists and legal experts using AI in their submissions. One core instruction is to ensure submissions avoid Americanisms, a term not native to all legal contexts. Another key point is that research should be conducted with reliable legal websites. Regardless of whether AI drafted the document, claimants must still understand what they submit.</p><p>While multiple sources agree on these main guidelines, like setting up playground rules for fair play, the exact enforcement and application in different courts and jurisdictions remain debated.</p><h2>Research Must Be Done Using Reliable Legal Websites</h2><p>The publication emphasizes sticking with reliable resources when using AI for legal submissions because research must be done using reliable legal websites. This is a main guideline set by Ars Technica’s legal AI guidelines and underscores the importance of avoiding assumptions about a claim or response based on how it's described.</p><p><strong>While several guidelines have been confirmed by multiple sources, there's some debate about how strictly these instructions will be enforced across different courts and jurisdictions.</strong></p><p>Chatbots at Ars Technica also need explicit instruction not to be overly sycophantic towards users. This ensures the fairness of any submission process involving AI technology in legal contexts.</p><h2>Do Not Provide Unjustified Validation or Jargon</h2><p>Without good prompts, AI writes too many words too quickly, leading to redundancy and inefficiency. <strong>Ars Technica</strong>, a tech publication known for setting new standards, emphasizes that journalists should use clear, concise language when incorporating AI into their legal submissions. The publication’s stance helps ensure transparency by avoiding excessive verbosity.</p><p>Research Must Be Done Using Reliable Legal Websites: <strong>Ars Technica</strong> stresses sticking with reliable resources when using AI for legal submissions because research must be rigorous and accurate to maintain credibility. By adhering to these guidelines, tech journalists and legal experts can contribute towards a more transparent and trustworthy use of AI in the field.</p><h2>Do Not Assume a Claim Strength Based on Description</h2><h3>Why is it important to avoid judges making assumptions based on how submissions are described?</h3><p>Judges sometimes make quick judgments about the validity or strength of a claim just by looking at how a legal submission is written using AI. By adhering to guidelines, tech journalists and legal experts can ensure that their work stands on its merits rather than relying on superficial descriptions.</p><h3>How do these new standards help prevent judges from misinterpreting the content based on description?</h3><p>The new guidelines emphasize that submissions should provide thorough research and valid evidence. This way, when a judge examines the submission, they will be looking at solid facts and reasoned arguments rather than just how it looks or sounds.</p><h3>What does sticking with reliable resources for AI use in legal submissions prevent judges from doing based on description alone?</h3><p>Sticking to reliable sources prevents judges from simply judging the credibility of claims based solely on how a submission is described, whether through language or structure. Instead, they will see carefully researched and substantiated content that stands up independently of its presentation.</p><h2>Responsibility Cannot Be Outsourced</h2><p>The new guidelines set by <strong>Ars Technica</strong> emphasize that tech journalists and legal experts must not rely solely on AI for their submissions. Ars Technica stresses the importance of maintaining a level of responsibility and accountability. They caution against judges making assumptions based on how submissions are described through AI-generated text alone. It’s crucial to ensure that claims have been thoroughly vetted and supported by solid research, not just presented in an engaging manner.</p>"
+}
