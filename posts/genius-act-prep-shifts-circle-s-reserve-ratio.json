@@ -1,0 +1,45 @@
+{
+ "title": "GENIUS Act Prep Shifts Circle's Reserve Ratio",
+ "slug": "genius-act-prep-shifts-circle-s-reserve-ratio",
+ "date": "2026-12-24T16:08:50+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "How Circle's stablecoin strategy adapts to new reserve ratio rules ahead of GENIUS Act implementation.",
+ "image": "assets/img/genius-act-prep-shifts-circle-s-reserve-ratio.webp",
+ "image_alt": "GENIUS Act Prep Shifts Circle's Reserve Ratio",
+ "image_width": 750,
+ "image_height": 422,
+ "image_credit": "NewsBTC",
+ "tags": [
+  "GENIUS Act Preparation",
+  "Stablecoins",
+  "Reserve Allocation",
+  "OCC Guidelines"
+ ],
+ "keywords": [
+  "GENIUS Act Preparation",
+  "Stablecoins",
+  "Reserve Allocation",
+  "OCC Guidelines"
+ ],
+ "summary_heading": "Quick Guide to GENIUS Act Changes",
+ "summary": "<p>Circle adjusted its reserve ratio from 4.15% to 3.54%, opting for a $100 to $95 allocation strategy. This change allows issuers like Circle more flexibility in managing reserves before the GENIUS Act takes effect, while still adhering to stricter regulatory oversight.</p>",
+ "faq": [
+  {
+   "q": "What exactly does the GENIUS Act's reserve ratio change mean for US stablecoin issuers?",
+   "a": "The GENIUS Act allows US stablecoin issuers to allocate reserves at a 100 to 95 ratio, which is different from their current strategy of keeping more than a year’s worth of expenses aside before January 18. Under this new ratio, how will it affect the financial management and transparency required by the GENIUS Act? A: The GENIUS Act introduces stricter regulations which impact how US stablecoin issuers manage their reserves. With a 100 to 95 ratio, what specific changes will Circle implement in its operations and communication strategies to comply with these new requirements without losing ma"
+  }
+ ],
+ "sources": [
+  {
+   "name": "NewsBTC",
+   "url": "https://www.newsbtc.com/news/genius-act-stablecoin-buffer-review/"
+  },
+  {
+   "name": "Cointelegraph.com News",
+   "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  }
+ ],
+ "words": 545,
+ "body": "<p>In a surprising move, Circle announced a significant shift in their reserve allocation strategy, revealing a new ratio of $100 to $95 to business partners ahead of the GENIUS Act preparation deadline for January 18. An issuer could earn $100 on the assets backing its coins and hand $95 to a business partner, as per the OCC’s December 22 notice.</p><h2>The GENIUS Act's Impact on Reserve Allocation</h2><p>US stablecoin issuers can now set aside less than a year's worth of expenses before January 18, when the GENIUS Act goes into effect. This change is a significant shift from previous guidelines issued in December by the OCC, which initially required reserves to cover an entire fiscal year.</p><p>In its final stablecoin rule, the regulator estimated annual expenses at about <strong>0.48% of outstanding coins</strong>. Given Circle’s reported circulation of <strong>$73.3 billion</strong> in USDC during the third quarter of 2026, these estimates mean that issuers can potentially manage reserve requirements more flexibly.</p><p>This flexibility is akin to a new traffic rule allowing drivers some discretion within certain parameters. This adjustment will affect how US stablecoin issuers allocate their reserves, potentially easing financial pressure while maintaining regulatory oversight.</p><h2>The OCC's Role and Flexibility</h2><p>The OCC's recent decision to permit stablecoin issuers like Circle to allocate reserves at a 100 to 95 ratio has allowed them to buffer their operations differently from before. That one payment allows for <strong>$9.5 million</strong> to be added to the reserve, which is 19 times the amount that issuers keep aside today.</p><p>With this adjustment, US stablecoin issuers can allocate less than a year’s worth of expenses into reserves before January 18, when the GENIUS Act takes effect. <strong>That works out to roughly $1.3 billion</strong> across 22 expected issuers. This will impact how they manage their finances under stricter regulatory oversight but with more flexibility in reserve allocation.</p><h2>The New Reserve Ratio Explained</h2><p>The GENIUS Act's impact on reserve allocation has business partners like Circle wrestling with new regulations and strategic choices. In a surprising move, Circle announced a significant shift: they chose a $100 to $95 ratio for their reserves, returning from 4.15% to just 3.54%. This news is part of an October announcement without any further updates in December.</p><p><strong>The OCC's Role and Flexibility:</strong> The Office of the Comptroller of the Currency (OCC), which plays a crucial role in these matters, has permitted stablecoin issuers like Circle to allocate reserves at this ratio. Under stricter regulatory oversight due to the GENIUS Act, this allocation gives them more flexibility but also requires them to manage their finances with greater scrutiny and foresight.</p><h2>What Is Not Yet Known About the GENIUS Act?</h2><h3>What exactly does the GENIUS Act's reserve ratio change mean for US stablecoin issuers?</h3><p>The GENIUS Act allows US stablecoin issuers to allocate reserves at a 100 to 95 ratio, which is different from their current strategy of keeping more than a year’s worth of expenses aside before January 18. Under this new ratio, how will it affect the financial management and transparency required by the GENIUS Act? A: The GENIUS Act introduces stricter regulations which impact how US stablecoin issuers manage their reserves. With a 100 to 95 ratio, what specific changes will Circle implement in its operations and communication strategies to comply with these new requirements without losing market trust or satisfying investor expectations?</p>"
+}
