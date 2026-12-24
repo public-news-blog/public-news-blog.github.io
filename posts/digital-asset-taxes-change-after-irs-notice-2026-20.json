@@ -1,0 +1,38 @@
+{
+ "title": "Digital Asset Taxes Change After IRS Notice 2026-20",
+ "slug": "digital-asset-taxes-change-after-irs-notice-2026-20",
+ "date": "2026-12-24T20:46:23+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Understand new tax rules for crypto sales as US investors prepare for major changes.",
+ "image": "assets/img/digital-asset-taxes-change-after-irs-notice-2026-20.webp",
+ "image_alt": "Digital Asset Taxes Change After IRS Notice 2026-20",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Digital Asset Taxes",
+  "IRS Notice 2026-20",
+  "Capital Gains",
+  "Tax Lot",
+  "Bitcoin"
+ ],
+ "keywords": [
+  "Digital Asset Taxes",
+  "IRS Notice 2026-20",
+  "Capital Gains",
+  "Tax Lot",
+  "Bitcoin"
+ ],
+ "summary_heading": "Key Points",
+ "summary": "<p>Digital Asset Taxes Change After IRS Notice 2026-20 means US crypto investors must identify and report their digital asset purchases for tax purposes, starting in 2027. Sellers can use a temporary basis of $0 until January 1st, impacting the calculation of gains or losses from sales.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/"
+  }
+ ],
+ "words": 723,
+ "body": "<p>How much Bitcoin did you buy at $30,000 if you sold it now for $50,000? Digital Asset Taxes are about to change with new IRS requirements as the crypto market remains volatile, Selling 1 BTC for $50,000 could mean a big tax bill based on where and when you bought it, <strong>before fees and other adjustments</strong>.</p><h2>What Is IRS Notice 2026-20?</h2><p>IRS Notice 2026-20 covers digital assets held by a broker and sold, transferred, or otherwise disposed of from Jan. 1, 2025, through Dec. 31, 2026. <strong>This notice</strong> is significant because it means that starting in 2027, US crypto investors will need to identify which Bitcoin purchases they are selling through their brokers, and this information must be accurately reported on their tax returns.</p><p>Anyone relying on the safe harbor in Revenue Procedure 2024-28 must first satisfy its applicable conditions. This notice comes as the crypto market remains volatile, meaning that understanding your digital asset holdings and transactions will be crucial to ensuring you don't miss any deadlines or make costly mistakes when filing taxes.</p><h2>Temporarily Safe Harbor Expires in January 2027</h2><p>Sellers can add it in Tax Center or proceed, in which case Coinbase may temporarily use a basis of $0. This means that when you sell your Bitcoin on Coinbase for $50,000 now, the IRS will consider its cost basis as $0 for tax purposes.</p><p>The expiration of this relief makes broker tax lot settings critical to determining taxable Bitcoin gains and losses in 2027. <strong>Tax lot</strong> refers to how many units were sold at what price within a specific time period, which is crucial for calculating capital gains or losses accurately.</p><h2>How Do Brokers Handle Tax Lot Settings?</h2><p>How do brokers handle tax lot settings based on IRS's new requirements? For 2026, a valid choice in those records can govern federal tax treatment even if the broker reports a different basis. This is important given that the expiration of the temporary safe harbor makes broker tax lot settings critical for determining taxable gains and losses in 2027. The <strong>Tax lot</strong> refers to how many units were bought at what cost.</p><ul><li>In this scenario, Bitcoin buyers would choose which transaction represents their purchase.</li><li>They might opt for a date-based or price-based tax-lot method to simplify compliance.</li><li>Brokers have flexibility; they could set the first purchase’s basis based on IRS Notice 2026-20, using $30,000 as an example.</li><li>Alternatively, brokers can use their discretion by setting the <strong>basis</strong> at $0 for temporarily safe harbor periods.</li><li>They might choose a different basis if a specific Bitcoin transaction seems more accurate.</li></ul><h2>How Does a $50,000 Sale Impact Gains or Losses?</h2><p>How much you bought Bitcoin at $30,000 and how much you sold it for now doesn’t directly impact your gains or losses from a tax standpoint. The critical factor here is the <strong>Tax lot</strong> you choose.</p><p>When you sell digital assets like Bitcoin, you can report different transactions as the ‘tax lot’ that represents your purchase price. For example, if you bought Bitcoin at $30,000 and sold it for $50,000 now, you could pick whichever transaction best suits your tax strategy.</p><p>By selecting the correct <strong>Tax lot</strong>, you ensure you report the right cost basis, which is essential because gains are calculated by subtracting this purchase price from the selling price. Losses can be claimed if they exceed certain thresholds or offsets other types of income, like capital gains.</p><h2>How Do You Report Your Transactions to Brokers?</h2><p>If you bought Bitcoin at $30,000 and now sold it for $50,000, that difference will be reported as a gain by your broker based on the <strong>temporarily safe harbor</strong> established by IRS Notice 2026-20. This means they'll use a basis of $0.</p><p>If you're unsure about where to find your tax lot settings, whether it's on your digital wallet, trading app, or through a broker, you need to understand that brokers now have specific rules for reporting these transactions accurately. If you aren’t sure what a \"tax lot\" is, think of it as the specific portion of your investment in a particular asset at any given time.</p><p>This year’s <strong>temporary safe harbor</strong> will expire on January 1st, so if you're selling digital assets held by a broker and have any questions about reporting or basis calculations, you should check with the IRS's Tax Center. Coinbase might temporarily use a basis of $0 until then, but it's wise to be proactive in ensuring your records are up-to-date for tax season.</p>"
+}
