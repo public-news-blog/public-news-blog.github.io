@@ -1,0 +1,45 @@
+{
+ "title": "Self-Custodial Apps Face SEC Scrutiny",
+ "slug": "self-custodial-apps-face-sec-scrutiny",
+ "date": "2026-12-25T10:05:49+00:00",
+ "category": "Business",
+ "author": "News Detail Explain Staff",
+ "description": "Exploring self-custodial trading apps like Ulys under SEC rules, highlighting risks and responses.",
+ "image": "assets/img/self-custodial-apps-face-sec-scrutiny.webp",
+ "image_alt": "Self-Custodial Apps Face SEC Scrutiny",
+ "image_width": 1200,
+ "image_height": 800,
+ "image_credit": "Fortune | FORTUNE",
+ "tags": [
+  "Self-Custodial Apps & SEC Rules",
+  "Ulys",
+  "SEC Staff Statement",
+  "SIFMA"
+ ],
+ "keywords": [
+  "Self-Custodial Apps & SEC Rules",
+  "Ulys",
+  "SEC Staff Statement",
+  "SIFMA"
+ ],
+ "summary_heading": "Key Insights",
+ "summary": "<ul><li>Self-custodial apps like Ulys face heightened scrutiny from the SEC due to autonomous operation without human validation.</li><li>Without oversight, user funds security is a major concern, as mistakes or hacks might go unnoticed until after the fact.</li></ul>",
+ "faq": [
+  {
+   "q": "Does Ulys's self-custodial approach make it more susceptible to fraud compared to traditional brokerage platforms?",
+   "a": "Yes, if Ulys operates autonomously without human validation, as suggested by SEC regulations, then users could be at a higher risk of financial loss or theft through fraudulent activities. This is because the app wouldn't have a second pair of eyes checking transactions."
+  },
+  {
+   "q": "How does the absence of human intervention affect user funds security in self-custodial apps like Ulys?",
+   "a": "Without human oversight, user funds security becomes a significant concern. If a mistake occurs or a hacker gains access, users might not immediately notice or rectify it due to the app's autonomous nature. This could lead to substantial financial losses without proper oversight to catch any issues promptly."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Fortune | FORTUNE",
+   "url": "https://fortune.com/2026/12/25/ai-investing-apps-losses-coinbase-robinhood-ulys/"
+  }
+ ],
+ "words": 515,
+ "body": "<p>Robinhood's agent accounts rose to over 150,000 by September, as Fortune reported, highlighting the growing interest in self-custodial apps amid SEC regulations, which <strong>Self-Custodial Apps &amp; SEC Rules</strong> now affect a significant portion of its customer base.</p><h2>Ulys: A New Wave of Self-Custodial Trading Platforms</h2><p>The launch of Ulys app on November 10th marked a new era for self-custodial trading platforms. Unlike Robinhood's agent accounts, which shift risk to users, Ulys keeps control in the hands of individual traders through its basket-building feature. <strong>Ulys</strong> allows users to manage every trade themselves, ensuring they take full responsibility for their investments.</p><p>This innovation comes as SEC regulations continue to evolve, with a notable case like the 2024 federal court ruling against Coinbase rejecting arguments that a wallet service could be considered a broker. Such precedents highlight the unsettled nature of self-custodial models under regulatory scrutiny.</p><h2>SEC Staff Statement and Its Implications</h2><p>It states that self-custodial apps like Ulys may act autonomously without human validation and approval, a risk highlighted by the SEC staff statement. Ulys responded by telling users they decide what to buy or sell, though its example baskets feature a disclaimer stating not as a recommendation. The comment came in line with Commissioner Hester Peirce's April 13th statement praising the clarity of the staff statement and affirming people’s creativity in developing crypto wallets.</p><h2>Industry Response to Self-Custodial Apps</h2><p>SIFMA’s June 16 statement highlighted concerns about self-custodial apps like Ulys, arguing that these platforms would remain unregistered and outside existing surveillance frameworks. Without monitoring, SIFMA warned it might be challenging to identify any actions detrimental to investors or markets until after the fact.</p><p>This position aligns with Commissioner Hester Peirce’s April 13th statement, which praised the clarity of the SEC staff statement while affirming people’s creativity in innovating and self-custodial apps. The comment came in line with Peirce's stance, reinforcing the need for clearer guidelines to ensure investor protection without stifling industry growth.</p><h2>Ulys' Position in Crypto Wallets</h2><p>Ulys stands out among popular crypto wallets like MetaMask and Phantom with its self-custodial approach. Unlike these platforms which require human oversight for transactions, Ulys allows users to manage their own keys directly, giving them full control over funds at all times.</p><p>This autonomy raises concerns under SEC regulations, as it could make the app less subject to human validation, something that SIFMA has noted is necessary to protect investors from fraudulent or erroneous actions.</p><h2>What is Still Unknown in Self-Custodial Trading</h2><h3>Does Ulys's self-custodial approach make it more susceptible to fraud compared to traditional brokerage platforms?</h3><p>Yes, if Ulys operates autonomously without human validation, as suggested by SEC regulations, then users could be at a higher risk of financial loss or theft through fraudulent activities. This is because the app wouldn't have a second pair of eyes checking transactions.</p><h3>How does the absence of human intervention affect user funds security in self-custodial apps like Ulys?</h3><p>Without human oversight, <strong>user funds security</strong> becomes a significant concern. If a mistake occurs or a hacker gains access, users might not immediately notice or rectify it due to the app's autonomous nature. This could lead to substantial financial losses without proper oversight to catch any issues promptly.</p>"
+}
