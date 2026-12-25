@@ -1,0 +1,51 @@
+{
+ "title": "Crypto Exchanges Face $85M Theft Estimate",
+ "slug": "crypto-exchanges-face-85m-theft-estimate",
+ "date": "2026-12-25T21:11:19+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "News Explainer on crypto thefts at Coinbase, focusing on scale and loss impact.",
+ "image": "assets/img/crypto-exchanges-face-85m-theft-estimate.webp",
+ "image_alt": "Crypto Exchanges Face $85M Theft Estimate",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Crypto Exchanges",
+  "Theft",
+  "Losses",
+  "Blockchain Security",
+  "PeckShield"
+ ],
+ "keywords": [
+  "Crypto Exchanges",
+  "Theft",
+  "Losses",
+  "Blockchain Security",
+  "PeckShield"
+ ],
+ "summary_heading": "Key Insights",
+ "summary": "<p>Critics scrutinized Coinbase's use of \"corporate cash\" terminology, highlighting vulnerabilities and the need for improved security measures moving forward.</p>",
+ "faq": [
+  {
+   "q": "How do different sources arrive at such varying estimates for crypto thefts?",
+   "a": "Different methodologies and data availability can lead to discrepancies in estimating the scale of these incidents."
+  },
+  {
+   "q": "What steps are being taken to prevent similar losses on platforms like Coinbase moving forward?",
+   "a": "There's a need to understand where things went wrong to mitigate future risks, but specific preventive measures depend on ongoing investigations into these thefts."
+  },
+  {
+   "q": "Have there been any significant changes in how exchanges secure user funds since the incidents were reported?",
+   "a": "While it's clear that security lapses occurred, understanding what can be done differently moving forward will require further analysis and implementation of new safeguards."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+  }
+ ],
+ "words": 393,
+ "body": "<h2>Focus on the Scale of Crypto Theft</h2><p>Blockchain security firm PeckShield traced approximately $80 million in withdrawals from Coinbase over several hours, most of which involved the USDC stablecoin and smaller amounts of Coinbase Wrapped Bitcoin.</p><p>Chainalysis reported that in 2026, more than <strong>$8.96 billion</strong> had been stolen from crypto exchanges and services, with the Coinbase incident accounting for a significant portion. Looking at how this stacks up: Lookonchain estimated the loss to be about 1% of Coinbase’s cash and cash equivalents, which were $8.6 billion as of September's end.</p><p>Different estimates for some incidents can arise due to varying methodologies or data availability, but they all point to a consistent theme - significant losses that underscore vulnerabilities within the industry's core financial operations.</p><h2>Where Things Went Wrong</h2><p>Chainalysis reported that losses for 2026 through Dec. 25 and full-year totals for 2021 to 2025 reached around $4 billion. October’s Binance hack, which accounted for roughly 71% of those losses, stole approximately $6.4 billion, making it the largest cryptocurrency theft on record.</p><p>Coinbase's characterization of stolen assets as corporate cash drew scrutiny from Nick Neuman, CEO of Bitcoin custody provider Casa, highlighting the complexity and potential misuse of such terminology.</p><h2>The Year in Crypto Crime</h2><p>Chainalysis’s annual crypto crime report revealed over 350 incidents targeting crypto services in 2026, up nearly threefold from the previous year's count. Nearly $332.9 million in adjusted earnings before interest, taxes, depreciation and amortization was lost through these thefts at Coinbase during Q3 alone.</p><p>Coinbase’s characterization of stolen assets as corporate cash sparked debate, with Nick Neuman, CEO of Bitcoin custody provider Casa, raising concerns about the financial implications. These incidents not only highlight the scale of crypto crime but also underscore how such events can dramatically impact financial services like exchanges.</p><h2>What Is Not Yet Known?</h2><h3>How do different sources arrive at such varying estimates for crypto thefts?</h3><p>Different methodologies and data availability can lead to discrepancies in estimating the scale of these incidents.</p><h3>What steps are being taken to prevent similar losses on platforms like Coinbase moving forward?</h3><p>There's a need to understand where things went wrong to mitigate future risks, but specific preventive measures depend on ongoing investigations into these thefts.</p><h3>Have there been any significant changes in how exchanges secure user funds since the incidents were reported?</h3><p>While it's clear that security lapses occurred, understanding what can be done differently moving forward will require further analysis and implementation of new safeguards.</p>"
+}
