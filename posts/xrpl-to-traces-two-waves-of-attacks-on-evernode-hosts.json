@@ -1,0 +1,51 @@
+{
+ "title": "XRPL.to Traces Two Waves of Attacks on Evernode Hosts",
+ "slug": "xrpl-to-traces-two-waves-of-attacks-on-evernode-hosts",
+ "date": "2026-12-26T17:46:49+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "News explainer on XRPL.to's investigation into two waves of attacks targeting Evernode hosts, revealing asset valuations and fee calculations.",
+ "image": "assets/img/xrpl-to-traces-two-waves-of-attacks-on-evernode-hosts.webp",
+ "image_alt": "XRPL.to Traces Two Waves of Attacks on Evernode Hosts",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "XRPL.to Attacks & Fees",
+  "Evernode",
+  "XRPL.to",
+  "XRP/XAH",
+  "XRP/EVR"
+ ],
+ "keywords": [
+  "XRPL.to Attacks & Fees",
+  "Evernode",
+  "XRPL.to",
+  "XRP/XAH",
+  "XRP/EVR"
+ ],
+ "summary_heading": "Key Findings",
+ "summary": "<p>XRPL.to traced two distinct waves of attacks on Evernode hosts managing XRP/XAH and XRP/EVR pools. The first wave led to asset valuations dipping due to misconfigurations or inadequate security. By Dec. 26, attackers shifted focus, taking control of the XRP/EVR pool with EVR's value surging. XRPL.to found GateHub’s EVR tokens held just 0.61% of liquidity at the time, raising questions about ownership distribution and potential manipulation.</p>",
+ "faq": [
+  {
+   "q": "How much did Evernode hosts lose due to these attacks?",
+   "a": "XRPL.to’s investigation revealed significant losses for Evernode hosts, but pinpointing exact amounts remains unclear as multiple outlets haven't provided specific figures."
+  },
+  {
+   "q": "What can be inferred about the ownership distribution from the Dec. 26 asset valuations?",
+   "a": "The Dec. 26 asset valuations suggest that GateHub’s EVR tokens held just a fraction of liquidity provider tokens, raising questions about who actually controlled these funds and how they were used in attacks."
+  },
+  {
+   "q": "Are there any insights into why XRPL.to traced two waves of attacks targeting Evernode hosts?",
+   "a": "While tracing efforts have illuminated recent attack patterns, the motivations behind the dual-wave attacks remain speculative. Officially sourced information hasn't provided concrete answers about who was responsible or what led to these distinct phases."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/"
+  }
+ ],
+ "words": 434,
+ "body": "<p>Two waves of attacks on Evernode hosts traced by XRPL.to since Dec. 21, culminating in Dec. 26 asset valuations and fee calculations, XRPL.to Attacks &amp; Fees.</p><h2>Focus on Attacks Timeline</h2><p>In the weeks leading up to Dec. 26, XRPL.to traced two distinct waves of attacks targeting Evernode hosts managing XRP/XAH and XRP/EVR pools. The first wave saw asset valuations dip, revealing attackers exploiting misconfigurations or inadequate security measures.</p><p>The rise in EVR's value could be compared to small, volatile companies experiencing unexpected fluctuations, investors uncertain about their future direction and market prices. XRPL.to’s analysis indicates that these actions likely aimed at destabilizing financial markets through manipulation, affecting trading fees and pool balances accordingly.</p><h2>Focus on Fees &amp; Pool Dynamics</h2><p>Someone redeeming 1% of the outstanding liquidity provider tokens for both assets would receive roughly 68.8 XRP and 6,404 EVR. Together that comes to 24.92 XRP equivalent, 53.1% less than the 53.11 XRP equivalent held separately.</p><p>The discrepancy in fee structures observed by XRPL.to suggests potential imbalances intended to favor attackers or disrupt normal market operations.</p><h2>Focus on Value &amp; Redemption</h2><p>C9 stated that XRPL.to found GateHub’s EVR tokens held just 0.61% of those pools’ liquidity at the time of the Dec. 26 snapshot.</p><p>This percentage highlights how scarce these providers' positions were in the ecosystem, suggesting their tokens could be valuable targets or early signs of attempts to manipulate market perception. GateHub's token was trading at 0.010859 XRP after a significant rebound that day.</p><p>The value fluctuation points toward potential redemptions by attackers seeking quick gains from market dynamics, further complicating the situation and underscoring the need for caution when interpreting current market conditions.</p><h2>Focus on Market Reactions &amp; Ownership Distribution</h2><p>XRPL.to also found that GateHub’s EVR tokens held just 0.61% of those pools’ liquidity at the time of the Dec. 26 spike in market valuations, highlighting a significant concentration issue within these financial arrangements.</p><h2>Focus on What Is Still Unknown or Confirmed by Multiple Outlets?</h2><h3>How much did Evernode hosts lose due to these attacks?</h3><p>XRPL.to’s investigation revealed significant losses for Evernode hosts, but pinpointing exact amounts remains unclear as multiple outlets haven't provided specific figures.</p><h3>What can be inferred about the ownership distribution from the Dec. 26 asset valuations?</h3><p>The Dec. 26 asset valuations suggest that GateHub’s EVR tokens held just a fraction of liquidity provider tokens, raising questions about who actually controlled these funds and how they were used in attacks.</p><h3>Are there any insights into why XRPL.to traced two waves of attacks targeting Evernode hosts?</h3><p>While tracing efforts have illuminated recent attack patterns, the motivations behind the dual-wave attacks remain speculative. Officially sourced information hasn't provided concrete answers about who was responsible or what led to these distinct phases.</p>"
+}
