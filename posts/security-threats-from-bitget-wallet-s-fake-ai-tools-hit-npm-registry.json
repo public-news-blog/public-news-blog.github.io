@@ -1,0 +1,51 @@
+{
+ "title": "Security Threats from Bitget Wallet’s Fake AI Tools Hit npm Registry",
+ "slug": "security-threats-from-bitget-wallet-s-fake-ai-tools-hit-npm-registry",
+ "date": "2026-12-28T21:36:29+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "New security threats hit Bitget Wallet's AI tools on npm registry, targeting users' private keys.",
+ "image": "assets/img/security-threats-from-bitget-wallet-s-fake-ai-tools-hit-npm-registry.webp",
+ "image_alt": "Security Threats from Bitget Wallet’s Fake AI Tools Hit npm Registry",
+ "image_width": 750,
+ "image_height": 422,
+ "image_credit": "NewsBTC",
+ "tags": [
+  "Security Threats",
+  "Bitget Wallet",
+  "npm Registry"
+ ],
+ "keywords": [
+  "Security Threats",
+  "Bitget Wallet",
+  "npm Registry"
+ ],
+ "summary_heading": "Quick Summary",
+ "summary": "<p>Three malicious versions of Bitget Wallet’s AI tools, designed to steal private keys, now circulate on npm registry. Users face security risks without a working version available for comparison or testing.</p>",
+ "faq": [
+  {
+   "q": "What specific security vulnerabilities do these malicious versions of Bitget Wallet’s AI tools expose users to?",
+   "a": "BBC reported that these malicious versions are designed to steal private keys and could compromise user data."
+  },
+  {
+   "q": "How does npm registry fail to adequately vet or remove these malicious packages from its repository?",
+   "a": "The fact that the three malicious versions (1.0.0, 1.0.1, and 1.0.2) have been circulating for some time suggests potential gaps in the monitoring and removal processes by npm registry."
+  },
+  {
+   "q": "What are the implications of Bitget Wallet not having a functioning version available alongside these malicious ones?",
+   "a": "Since only a documentation-less stage package (0.0.0-stage) was released, users have no functional example to compare against or test with these malicious versions, leaving them uncertain about their actual impact and effectiveness."
+  }
+ ],
+ "sources": [
+  {
+   "name": "NewsBTC",
+   "url": "https://www.newsbtc.com/crypto-news/bitget-wallet-fake-pypi-packages/"
+  },
+  {
+   "name": "Cointelegraph.com News",
+   "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  }
+ ],
+ "words": 372,
+ "body": "<p>On Christmas Day, malicious clones of Bitget Wallet’s AI tools were uploaded on npm registry and GitHub, targeting users’ private keys and attempting to redirect crypto transfers. Security Threats, Bitget Wallet, npm Registry, an unauthorized JavaScript listing was also found on npm registry on Christmas Eve and Day.</p><h2>What Is Happening?</h2><p>Bitget Wallet faced renewed security threats after malicious clones of its AI tools were uploaded to npm and GitHub. On December 28 at 16:39 UTC, <strong>npm registry</strong> removed an unauthorized JavaScript listing with the same name, bitget-wallet-skill, and reserved it. These fake releases appeared within just a few minutes on December 25 from 02:31:34 to 02:45:59 UTC, targeting users' private keys and other sensitive data.</p><p>This incident follows another breach of Bitget Wallet's security where attackers, by copying AI tools without breaking into the app or servers, were able to trick <strong>npm</strong> into listing fake releases. The six malicious Python releases appeared in just 14 minutes and 25 seconds. Although Bitget Wallet stated it never broke into its app, servers, or official GitHub projects, these new developments highlight ongoing security concerns with their AI tools.</p><h2>What Does It Mean for Users?</h2><p>Three malicious versions of Bitget Wallet’s AI tools, numbered 1.0.0, 1.0.1 and 1.0.2, are circulating on npm registry and GitHub, posing a new security risk for users who rely on these bots to manage their cryptocurrency.</p><p>The only earlier version available was the 0.0.0-stage package, which came with documentation but no functionality listed by Bitget Wallet in its <strong>renewed security threats</strong> announcement.</p><h2>What Is Still Unknown?</h2><h3>What specific security vulnerabilities do these malicious versions of Bitget Wallet’s AI tools expose users to?</h3><p>BBC reported that these malicious versions are designed to steal private keys and could compromise user data.</p><h3>How does npm registry fail to adequately vet or remove these malicious packages from its repository?</h3><p>The fact that the three malicious versions (1.0.0, 1.0.1, and 1.0.2) have been circulating for some time suggests potential gaps in the monitoring and removal processes by npm registry.</p><h3>What are the implications of Bitget Wallet not having a functioning version available alongside these malicious ones?</h3><p>Since only a documentation-less stage package (0.0.0-stage) was released, users have no functional example to compare against or test with these malicious versions, leaving them uncertain about their actual impact and effectiveness.</p>"
+}
