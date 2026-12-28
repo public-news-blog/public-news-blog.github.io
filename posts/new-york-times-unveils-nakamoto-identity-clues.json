@@ -1,0 +1,38 @@
+{
+ "title": "New York Times Unveils Nakamoto Identity Clues",
+ "slug": "new-york-times-unveils-nakamoto-identity-clues",
+ "date": "2026-12-28T13:45:20+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Insight into Bitcoin's creator mystery through wallet analysis.",
+ "image": "assets/img/new-york-times-unveils-nakamoto-identity-clues.webp",
+ "image_alt": "New York Times Unveils Nakamoto Identity Clues",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Bitcoin",
+  "Nakamoto Identity",
+  "Craig Wright",
+  "Adam Back",
+  "Peter Todd"
+ ],
+ "keywords": [
+  "Bitcoin",
+  "Nakamoto Identity",
+  "Craig Wright",
+  "Adam Back",
+  "Peter Todd"
+ ],
+ "summary_heading": "Nakamoto Identity Leads",
+ "summary": "<p>The documents reveal evidence suggesting Craig Wright as the creator behind Bitcoin's foundation.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/bitcoins-53-billion-mystery-deepens-as-hidden-whitepaper-fingerprints-reveal-no-trace-of-satoshi-nakamoto/"
+  }
+ ],
+ "words": 443,
+ "body": "<p>On December 28, 2026, the second document dated Nov. 11, 2008, which British solicitor Nicholas Bohm downloaded in January 2009, took center stage as a new piece of evidence emerged pointing to the creator's identity, <strong>Nakamoto Identity</strong>.</p><h2>Nakamoto Identity and Evidence</h2><p>An April 2026 New York Times investigation presented circumstantial evidence pointing to Back, whose Hashcash proof-of-work system preceded Bitcoin. A 2024 HBO documentary, Money Electric: The Bitcoin Mystery , suggested Todd was Nakamoto. Attempts to establish Nakamoto’s identity have generated competing theories involving several prominent figures in the technology and cryptocurrency industries, including Block co-founder Jack Dorsey, British cryptographer Adam Back, and Bitcoin developer Peter Todd.</p><p>The mystery surrounding Bitcoin's creator is akin to solving a historical puzzle with pieces that are both intriguingly obscure and powerfully significant. While several theories have emerged, the identity of Nakamoto remains elusive. Various individuals have been proposed as candidates for this role, including Jack Dorsey, Adam Back, and Peter Todd.</p><h2>The April 2026 New York Times Investigation</h2><p>A recent investigation by The New York Times has added another layer to the Bitcoin mystery. Three documents, dated March 24, 2009, and Nov. 11, 2008, each recorded timestamps consistent with a Windows XP system clock. One of these documents is the whitepaper currently hosted on Bitcoin.org. These findings, along with previous clues pointing to Peter Todd as Nakamoto, raise further speculation about who might be behind the creation of Bitcoin.</p><h2>Pseudonymous Wallets and Their Worth</h2><p>C9 [CryptoSlate] presented evidence linking the pseudonymous wallets to Bitcoin’s creator, Craig Wright, through OpenOffice 2.4, which generated a digital fingerprint for each document exported as a PDF. <strong>The worth</strong> of these pseudonymous wallets was approximately 1.094 million BTC, currently valued at $52.8 billion.</p><p>Grogan's investigation showed that the software used to create early Bitcoin whitepapers had this feature. This wealth makes identifying the true creator even more critical due to financial implications.</p><h2>A Historical Perspective on Bitcoin's Development</h2><p>In October 2008, an anonymous message on a cryptography mailing list introduced Bitcoin, proposing a peer-to-peer electronic cash system. This document was followed by a whitepaper released on March 24, 2009, at Bitcoin.org, which outlined the concept and implementation of this revolutionary digital currency.</p><p>A year later, in April 2026, The New York Times investigation raised eyebrows with its claims suggesting Craig Wright as the true creator behind Bitcoin. This recent inquiry has added another dimension to unraveling who exactly created Bitcoin.</p><h2>The Persistence of Controversy</h2><p>The persistence of controversy underscores the complexity and intrigue surrounding Bitcoin’s creator. Despite multiple attempts to identify Nakamoto, several prominent figures remain in contention for the title. This ongoing debate further highlights the unique challenge of attributing a digital currency’s founding to an individual, whose identity remains shrouded in obscurity.</p>"
+}
