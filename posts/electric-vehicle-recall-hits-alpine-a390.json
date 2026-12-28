@@ -1,0 +1,47 @@
+{
+ "title": "Electric Vehicle Recall hits Alpine A390",
+ "slug": "electric-vehicle-recall-hits-alpine-a390",
+ "date": "2026-12-28T08:28:12+00:00",
+ "category": "Automotive",
+ "author": "News Detail Explain Staff",
+ "description": "Renault recalls 2,200 electric sedans due to overheating issue affecting up to 1% of global production.",
+ "image": "assets/img/electric-vehicle-recall-hits-alpine-a390.webp",
+ "image_alt": "Electric Vehicle Recall hits Alpine A390",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "Motor1.com - Articles",
+ "tags": [
+  "Electric Vehicle Recall",
+  "Renault",
+  "Alpine A390",
+  "recall",
+  "safety issues"
+ ],
+ "keywords": [
+  "Electric Vehicle Recall",
+  "Renault",
+  "Alpine A390",
+  "recall",
+  "safety issues"
+ ],
+ "summary_heading": "The quick version",
+ "summary": "<p>Renault recalled 2,200 Alpine A390 electric sedans over a rear motor inverter overheating issue. Owners are instructed to park and have their inverters inspected for potential red STOP warning lights. This highlights challenges in ensuring safety across different models.</p>",
+ "faq": [
+  {
+   "q": "What specific changes does Renault plan to implement in its future electric vehicle designs to prevent similar issues from arising?",
+   "a": "The company is exploring ways to enhance the reliability of their electric vehicles."
+  },
+  {
+   "q": "How effective will the over-the-air fix be for Lucid's Air sedan if it follows a similar path as Renault’s A390 recall?",
+   "a": "Some uncertainties remain about whether the same over-the-air fix implemented by Renault for the Alpine A390 will work equally well on other electric vehicle models, like Lucid's Air. This is an important consideration as more vehicles are connected to ensure continuous safety improvements."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Motor1.com - Articles",
+   "url": "https://www.motor1.com/news/820118/renault-alpine-a390-inverter-recall/"
+  }
+ ],
+ "words": 384,
+ "body": "<p><strong>Electric Vehicle Recall</strong> arrives as another setback for Renault, whose Alpine A390 electric sedan faces a serious safety issue affecting up to 2,200 vehicles worldwide, with owners told to park immediately while technicians inspect rear inverters that could overheat and disable the car.</p><h2>What is the issue with the Alpine A390?</h2><p>This involves an overheating problem with the rear-motor inverter, which can trigger a red STOP warning light on the dashboard. According to Motor1.com articles from French coverage and official statements, those owners were contacted around December 26 regarding this recall. Lucid Air sedan received an over-the-air fix that better detects inverter faults and prevents sudden loss of drive power. Renault's parent company, Alpine’s parent company, claims the fault was identified through its own monitoring system.</p><h2>Why did Renault issue this recall now?</h2><p>Renault identified the fault through its own monitoring system and has been building out its battery-electric lineup, making recalls more frequent. The company claims the issue was spotted via their internal checks. There are no significant disagreements among sources on the specifics of the recall or affected vehicles. Some questions remain about the effectiveness of the over-the-air fix for other electric sedans like Lucid's Air.</p><h2>How will owners be affected by this recall?</h2><p>Some 2,200 Alpine A390 electric sedans worldwide are affected by this recall. Renault instructed owners to park their vehicles while technicians inspect and repair the rear inverters that could cause overheating, leading to a red STOP warning light. This issue underscores concerns about reliability in electric vehicle technology and raises questions about how effectively fixes can be implemented over-the-air for such complex systems.</p><p>While Renault's measures are aimed at safeguarding its customers, the recall highlights ongoing challenges in ensuring safety across different models and technologies.</p><h2>What is not yet known about this issue?</h2><h3>What specific changes does Renault plan to implement in its future electric vehicle designs to prevent similar issues from arising?</h3><p>The company is exploring ways to enhance the reliability of their electric vehicles.</p><h3>How effective will the over-the-air fix be for Lucid's Air sedan if it follows a similar path as Renault’s A390 recall?</h3><p>Some uncertainties remain about whether the same over-the-air fix implemented by Renault for the Alpine A390 will work equally well on other electric vehicle models, like Lucid's Air. This is an important consideration as more vehicles are connected to ensure continuous safety improvements.</p>"
+}
