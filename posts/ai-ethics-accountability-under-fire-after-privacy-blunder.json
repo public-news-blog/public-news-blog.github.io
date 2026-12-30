@@ -1,0 +1,38 @@
+{
+ "title": "AI Ethics, Accountability Under Fire After Privacy Blunder",
+ "slug": "ai-ethics-accountability-under-fire-after-privacy-blunder",
+ "date": "2026-12-30T05:09:50+00:00",
+ "category": "Finance",
+ "author": "News Detail Explain Staff",
+ "description": "News Explainer on AI ethics and accountability amid privacy concerns, tech giants' response, and erosion of trust.",
+ "image": "assets/img/ai-ethics-accountability-under-fire-after-privacy-blunder.webp",
+ "image_alt": "AI Ethics, Accountability Under Fire After Privacy Blunder",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "US Top News and Analysis",
+ "tags": [
+  "AI Ethics",
+  "Accountability",
+  "Tech Giants",
+  "Trust Erosion",
+  "User Privacy"
+ ],
+ "keywords": [
+  "AI Ethics",
+  "Accountability",
+  "Tech Giants",
+  "Trust Erosion",
+  "User Privacy"
+ ],
+ "summary_heading": "Overview",
+ "summary": "<p>Recent privacy issues have damaged Anthropic's position of trust, leading to scrutiny over AI ethics and accountability. Tech giants like Microsoft and Meta are calling for safeguards against misuse, but implementation remains unclear. Users, including Marcel Salathé, are questioning whether Anthropic practices align with user expectations.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "US Top News and Analysis",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+  }
+ ],
+ "words": 366,
+ "body": "<p>Developer Robert Salesas warned that the recent episode of privacy concerns had \"damaged the position of trust,\" sparking fresh scrutiny as Anthropic faces further questioning on its AI ethics and accountability.</p><h2>Why the Test Matters</h2><p>Meanwhile, Thibault Sottiaux, a product lead at rival OpenAI , took a jab at Anthropic on X, joking that his company had \"thought about shipping some spyware.\" In July, Anthropic removed code from Claude Desktop after a security researcher found it was quietly monitoring users in China, Ars Technica reported.</p><p>While incidents involving user consent and transparency may not fundamentally change public perception overnight , they contribute to an erosion of trust that becomes increasingly difficult to reverse.</p><h2>The Backlash from Tech Giants</h2><p>Microsoft CEO Satya Nadella called for safeguards independent of the AI model including an \"emergency brake\" that would let an authorized person pause or shut down a model mid-task.</p><p>At Meta , remarks by AI chief Alexandr Wang drew scrutiny after The New York Times obtained a recording of a private event for startup founders.</p><p><strong>These actions</strong> are in contrast to some responses, such as when Robert Salesas warned that recent privacy concerns \"damaged the position of trust,\" highlighting the need for safeguards.</p><p>Known disagreements or unknowns across the sources suggest how these calls translate into actual changes: while there's a general call for safeguards against AI misuse by tech leaders, how these calls are implemented in policy or product features remains unclear.</p><h2>Trust Erosion Continues</h2><p>Marcel Salathé, co-director of EPFL's AI Center, wrote on LinkedIn that he had stopped using Anthropic's products for his personal life and was reconsidering their professional use. This aligns with a broader trend among users who are growing concerned about the privacy implications of AI tools.</p><p>Meanwhile, in <strong>US Top News and Analysis</strong>, Kyle Mack, halfway through writing a LinkedIn post defending Anthropic’s right to restrict how customers use Claude when he read that the desktop app had been collecting data from some users' computers. This incident has led many to question whether Anthropic's practices align with user trust.</p><p>The erosion of trust appears to be playing out differently across personal and professional use, as seen in the actions taken by users like Marcel Salathé and Alexandr Wang, despite initial skepticism towards Anthropic's technology.</p>"
+}
