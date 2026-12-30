@@ -1,0 +1,47 @@
+{
+ "title": "Anthropic Adjusts Claude Desktop After Privacy Test Controversy",
+ "slug": "anthropic-adjusts-claude-desktop-after-privacy-test-controversy",
+ "date": "2026-12-30T02:58:05+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "How Anthropic addressed user concerns after testing device fingerprinting on Claude Desktop during Privacy Testing.",
+ "image": "assets/img/anthropic-adjusts-claude-desktop-after-privacy-test-controversy.webp",
+ "image_alt": "Anthropic Adjusts Claude Desktop After Privacy Test Controversy",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Anthropic",
+  "Claude Desktop",
+  "Privacy Testing",
+  "AI Ethics",
+  "User Privacy"
+ ],
+ "keywords": [
+  "Anthropic",
+  "Claude Desktop",
+  "Privacy Testing",
+  "AI Ethics",
+  "User Privacy"
+ ],
+ "summary_heading": "Summary of the Issue",
+ "summary": "<p>Anthropic removed collected data and disabled code from Claude Desktop apps to address privacy issues. Critics question if this fully addresses user concerns about ongoing surveillance in their tech tools.</p>",
+ "faq": [
+  {
+   "q": "Was Anthropic's decision to delete device data and remove code from their Claude apps a fair response to user privacy concerns?",
+   "a": "The removal of collected data during the Privacy Testing period might have been seen as addressing one aspect of privacy, but users may still question if it was enough given that Anthropic is maintaining code in other parts of their app. What does this mean for overall user protection?"
+  },
+  {
+   "q": "How did Claude Desktop's testing methods compare to traditional parental monitoring apps? Was there a risk of overstepping what users might consider appropriate for child-like supervision?",
+   "a": "Testing Claude Desktop like a monitor watching a child suggests it collected detailed information about device use, privacy experts might ask if this is too invasive. Some would argue that comparing tech surveillance in the workplace or home could help gauge how far users feel their digital activity should be monitored by AI tools."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/"
+  }
+ ],
+ "words": 465,
+ "body": "<p>On December 29, Anthropic issued an apology on X for their testing of device fingerprinting code during the Privacy Testing period from Dec. 15 to Dec. 27, revealing that the experiment reached fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop, and subsequently disabled all such tests for users.</p><h2>What is Claude Desktop?</h2><p>Testing Claude Desktop is like monitoring a child's internet activity to ensure they don't access inappropriate content; just with more complex tech. On December 29, Anthropic apologized for testing device fingerprinting code during their Privacy Testing period from Dec. 15 to Dec. 27, revealing how the company handles privacy concerns in crypto.</p><p><strong>Claude Desktop</strong> is a part of Anthropic's Claude AI system that runs on user devices. This version was updated to remove inactive code from its default stable channel, version 20.3155.2, according to Anthropic. The release notes indicate this modification aims to address privacy issues and ensure that the product aligns with users' expectations regarding their data security and the ways in which it's used.</p><h2>How did the privacy test work?</h2><p>WHEN: The two branches show the separate steps Anthropic describes for Claude Desktop, <strong>including</strong> disabling fraud detection tests<strong> in its app that collected device identifiers and could detect VPN connections</strong>, saying it's still deleting the collected data and that users must update the app to remove the code.</p><h2>Why was this test controversial?</h2><h3>Was Anthropic's decision to delete device data and remove code from their Claude apps a fair response to user privacy concerns?</h3><p>The removal of collected data during the Privacy Testing period might have been seen as addressing one aspect of privacy, but users may still question if it was enough given that Anthropic is maintaining code in other parts of their app. What does this mean for overall user protection?</p><h3>How did Claude Desktop's testing methods compare to traditional parental monitoring apps? Was there a risk of overstepping what users might consider appropriate for child-like supervision?</h3><p>Testing Claude Desktop like a monitor watching a child suggests it collected detailed information about device use, privacy experts might ask if this is too invasive. Some would argue that comparing tech surveillance in the workplace or home could help gauge how far users feel their digital activity should be monitored by AI tools.</p><h2>How does Anthropic address these issues now?</h2><p>Some outlets have noted that Anthropic has taken steps to rectify the situation, such as deleting device data and removing code from their Claude apps, which was seen by some as a fair response given user privacy concerns. However, the exact process and outcomes of the test remain unclear across different sources.</p><p>Different details about how this testing worked vary across outlets. For instance, one source described it as <strong>disabling fraud detection</strong>, indicating that Anthropic is working to protect users from potential misuse of their data during such tests.</p>"
+}
