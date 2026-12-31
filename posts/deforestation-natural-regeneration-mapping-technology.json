@@ -1,0 +1,47 @@
+{
+ "title": "Deforestation | Natural Regeneration | Mapping Technology",
+ "slug": "deforestation-natural-regeneration-mapping-technology",
+ "date": "2026-12-31T20:39:32+00:00",
+ "category": "Environment",
+ "author": "News Detail Explain Staff",
+ "description": "Tracking global tree cover loss & recovery with modern mapping tech.",
+ "image": "assets/img/deforestation-natural-regeneration-mapping-technology.webp",
+ "image_alt": "Deforestation | Natural Regeneration | Mapping Technology",
+ "image_width": 768,
+ "image_height": 512,
+ "image_credit": "Conservation news",
+ "tags": [
+  "Deforestation",
+  "Natural Regeneration",
+  "Mapping Technology"
+ ],
+ "keywords": [
+  "Deforestation",
+  "Natural Regeneration",
+  "Mapping Technology"
+ ],
+ "summary_heading": "The Forest Puzzle",
+ "summary": "<p>Modern maps reveal 38% of recent tree cover loss is due to deforestation, but natural regeneration accounts for nearly half. Debate continues on accuracy and full extent of human vs nature's role in forest recovery.</p>",
+ "faq": [
+  {
+   "q": "How do we know if the percentage of global tree cover loss attributed to deforestation is accurate?",
+   "a": "Some outlets are questioning the accuracy of how much of that loss was due specifically to deforestation, not natural regeneration or other factors like climate change."
+  },
+  {
+   "q": "Can we trust the map showing where forests have recovered?",
+   "a": "There's debate about whether the recent map from Global Nature Watch can be trusted for depicting both the extent of deforestation and natural forest recovery accurately."
+  },
+  {
+   "q": "What percentage of global tree cover loss is definitely due to human activities, not nature or climate change?",
+   "a": "While 38% of global tree cover loss between 2021 and 2025 was attributed to deforestation by one analysis, there's still uncertainty about how much of that loss could be a result of natural regeneration rather than deliberate cutting."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Conservation news",
+   "url": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/"
+  }
+ ],
+ "words": 602,
+ "body": "<p>A closer look at a recent map revealing the extent of tree cover loss between 2021 and 2025, with specific emphasis on primary forests, <strong>demonstrates</strong> how modern mapping technology helps us understand both deforestation and natural regeneration processes across vast landscapes.</p><h2>Focus on Mapping Technology</h2><p>And as Global Nature Watch notes, “Shaded agroforestry systems, such as cacao or coffee grown under a native canopy, may be mapped as natural forest in some regions.” The choice of 2020 as the year to map is the cutoff under the European Union’s deforestation regulation that comes into force at the end of 2026. Of the land that had tree cover in 2020 but none in 2000, 72% was occupied by naturally regenerating forest.</p><p>The map released by Global Nature Watch has been used to look at changes in the world’s tree cover over the past quarter-century. If true, these figures on natural regeneration and deforestation rates might be subject to debate among different outlets. For instance, some have questioned whether these numbers can be trusted. The complex web of forests revealed by this map is like a detailed puzzle showing how pieces fit together.</p><h2>Why Does It Matter?</h2><p>An analysis published by Mongabay Founder’s Briefs highlights 38% of global tree cover loss between 2021 and 2025 was attributed to primary forests, leaving us with many more questions about these ecosystems. A recent map from Global Nature Watch in October paints a clearer picture, though outlets are debating the accuracy of its depiction.</p><p><strong>BBC reported</strong> that some question if these numbers can be trusted, adding layers of complexity to our understanding of deforestation and natural regeneration.</p><h2>How Was It Created?</h2><p>To produce it, the researchers trained a deep-learning model on some 1.7 million sample images. This allowed them to recognize and classify various types of tree cover changes across the globe with remarkable precision, down to just 10 meters of resolution.</p><p>Natural regeneration also accounted for 73% of regrowth in areas where tree cover had been disturbed during those two decades. These findings highlight the significant role natural processes play in forest recovery despite human-induced disturbances.</p><h2>What Does It Show Us?</h2><p>A recent map from Global Nature Watch offers unprecedented clarity on where and how forests have recovered over the past two decades. <strong>It shows</strong> natural regeneration accounted for 73% of regrowth in disturbed areas, but primary forests still contribute significantly to this process, though their exact share remains unclear.</p><p>The new data also reveals a significant proportion, 38%, of global tree cover loss between 2021 and 2025 was due to human activities. Researchers trained a deep-learning model on over 1.7 million sample images to create this map, highlighting the power of modern mapping technology in tracking changes across vast areas.</p><p>However, there's debate about whether these numbers can be trusted, with some outlets questioning the accuracy of how deforestation and regeneration are depicted on the map.</p><h2>What Is Still Unknown?</h2><h3>How do we know if the percentage of global tree cover loss attributed to deforestation is accurate?</h3><p>Some outlets are questioning the accuracy of how much of that loss was due specifically to deforestation, not natural regeneration or other factors like climate change.</p><h3>Can we trust the map showing where forests have recovered?</h3><p>There's debate about whether the recent map from Global Nature Watch can be trusted for depicting both the extent of deforestation and natural forest recovery accurately.</p><h3>What percentage of global tree cover loss is definitely due to human activities, not nature or climate change?</h3><p>While 38% of global tree cover loss between 2021 and 2025 was attributed to deforestation by one analysis, there's still uncertainty about how much of that loss could be a result of natural regeneration rather than deliberate cutting.</p>"
+}
