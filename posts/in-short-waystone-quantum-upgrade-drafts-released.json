@@ -1,0 +1,36 @@
+{
+ "title": "<In short>: Waystone Quantum Upgrade Drafts Released",
+ "slug": "in-short-waystone-quantum-upgrade-drafts-released",
+ "date": "2026-12-31T20:27:37+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Bitcoin wallets preparing for quantum resistance upgrade.",
+ "image": "assets/img/in-short-waystone-quantum-upgrade-drafts-released.webp",
+ "image_alt": "<In short>: Waystone Quantum Upgrade Drafts Released",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Waystone Quantum Upgrade",
+  "Bitcoin Improvement Proposals",
+  "Wallet Updates",
+  "Cryptocurrency Security"
+ ],
+ "keywords": [
+  "Waystone Quantum Upgrade",
+  "Bitcoin Improvement Proposals",
+  "Wallet Updates",
+  "Cryptocurrency Security"
+ ],
+ "summary_heading": "Summary of Waystone Quantum Upgrade News",
+ "summary": "<p>Major cryptocurrency wallets are planning to update their addresses as part of the Waystone quantum resistance proposal. This move aims to prepare for a future Bitcoin upgrade making the currency more resistant to powerful attacks from quantum computing. While some developers are excited, others remain skeptical due to concerns about compatibility and timeline.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/"
+  }
+ ],
+ "words": 453,
+ "body": "<p>On Dec. 31, three draft Bitcoin Improvement Proposals were released along with a Polymarket contract predicting a quantum-resistant upgrade by June 30, 2027, <strong>Waystone Quantum Upgrade</strong>. Matthew Sigel, head of digital assets research at VanEck, noted the release and its implications for the cryptocurrency's future security enhancements.</p><h2>Focus on Waystone Quantum Upgrade</h2><p>The Waystone quantum resistance proposal outlines an upgrade that could make Bitcoin more resilient against powerful new computing techniques like quantum cryptography. Matt Corallo from CryptoSlate explained that the developers behind Waystone believe they can get broader support for making stronger encryption available, though they didn’t think they could secure a requirement that all users on Waystone switch away from the elliptic curve secp256k1.</p><p>The Dec. 30 revision to Waystone complicates interpretation of its terms, yet it remains a significant step towards quantum-resistant Bitcoin upgrades.</p><h2>The Dec. 31 Bitcoin Improvement Proposals</h2><p>One proposal is called Waystone and focuses on making Bitcoin more resilient against powerful new attacks. <strong>Waystone</strong> outlines an upgrade that could make Bitcoin more secure from these threats. Another proposal, not named in the facts provided, doesn't require signatures across all of its holdings as Coinbase suggests the revised <strong>Waystone</strong> proposal would do. Polymarket’s contract is predicting a quantum-resistant update based on one of the three draft proposals released on December 31st.</p><h2>The Dec. 4 BTC Wallet Transfer</h2><p>On Dec. 4, CryptoSlate reported that major cryptocurrency wallets planned to move their balance to new addresses as part of the Waystone quantum resistance proposal. The goal is to prepare for a future Bitcoin upgrade making the currency more resistant to powerful attacks. Several industry experts are skeptical but agree it's an important step towards security.</p><h2>Quantum Security Concerns and Wallet Updates</h2><p>As of Dec. 31, Trezor’s guidance stated there was no quantum-related update to Trezor Suite or its firmware available for customers to install.</p><p>Even if Bitcoin activates Waystone in 2027, updating your wallet wouldn't alter the spending rules on the Bitcoin you already own.</p><p>While some developers like Matt Corrado are excited about the Waystone proposal, others remain skeptical due to concerns about compatibility and the timeline for activation.</p><h2>Quantum Security and Bitcoin Wallets</h2><p>The Waystone upgrade aims to make Bitcoin more secure against powerful new attacks that could exploit quantum computing. However, as of Dec. 31, there's no quantum-related update available for Trezor Suite or its firmware, which means users might be at risk from potential vulnerabilities if the proposal goes forward without adjustments.</p><p>Quantum computers have the potential to break many cryptographic algorithms used in digital transactions today. Wallets like Trezor, which handle private keys crucial to Bitcoin's security, need updates to ensure their users aren't left vulnerable. The Waystone update could mitigate these risks but also might introduce issues if it doesn't align with existing wallet protocols and user preferences.</p>"
+}
