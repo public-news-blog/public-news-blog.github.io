@@ -1,0 +1,51 @@
+{
+ "title": "How Funding Rates Vary Across Exchanges?",
+ "slug": "how-funding-rates-vary-across-exchanges",
+ "date": "2026-12-31T12:11:38+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Explore the differences in Binance BTCUSDT funding rates, from positive 0.0064% to 0.01%, highlighting their impact on traders.",
+ "image": "assets/img/how-funding-rates-vary-across-exchanges.webp",
+ "image_alt": "How Funding Rates Vary Across Exchanges?",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Funding Rates",
+  "BTCUSDT",
+  "Derivatives Markets",
+  "Exchange Differences",
+  "Trading Strategies"
+ ],
+ "keywords": [
+  "Funding Rates",
+  "BTCUSDT",
+  "Derivatives Markets",
+  "Exchange Differences",
+  "Trading Strategies"
+ ],
+ "summary_heading": "Key Insights",
+ "summary": "<p>Funding rates for Binance’s BTCUSDT contract varied from positive 0.0064% to slightly below 0.01%, showing significant differences across exchanges. These discrepancies highlight the complexity in setting accurate funding rates and their potential impact on trading strategies.</p>",
+ "faq": [
+  {
+   "q": "How do funding rates differ across different exchanges, and which exchange typically sets them more accurately?",
+   "a": "Funding rates vary between exchanges as they are adjusted daily to balance supply and demand. Binance’s BTCUSDT funding at positive 0.0064% on Dec. 31 shows how it operates."
+  },
+  {
+   "q": "What specific factors influence the accuracy of funding rate calculations in derivatives markets, and do these differences affect trading strategies?",
+   "a": "Funding rates are influenced by supply and demand dynamics, but specifics like historical data or market conditions that impact these can vary across exchanges. If they differ significantly, traders might need to adapt their strategies to account for potential discrepancies."
+  },
+  {
+   "q": "Which exchange typically sets the most accurate funding rates, based on available information, and how does this affect traders?",
+   "a": "The accuracy of funding rate setting varies among exchanges, as highlighted by differences in rates reported by different sources like Structure Lens, Fibonomy, and CryptoSlate. This uncertainty can impact trading strategies and expectations for profitability in derivatives markets."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/"
+  }
+ ],
+ "words": 496,
+ "body": "<p>At 00:00 UTC on Dec. 31, Structure Lens reported Binance BTCUSDT funding at positive 0.0064%, or $6.40 on a $100,000 long position. A few days earlier, Fibonomy noted that the same scenario would have owed $6.10 regardless of entry price.</p><h2>What is Funding Rates?</h2><p>Funding rates are akin to interest rates on loans, adjusting daily to balance supply and demand in derivatives markets.</p><p>It's evident that such daily adjustments can have significant impacts on traders' positions. For context, in another report, FundingVest suggested Binance’s Bitcoin perpetual price was about $25 below spot for immediate delivery at the same time. This gap highlights how funding rates influence perceived value and can cause fluctuations even within a single contract type.</p><p>The discrepancies seen across different reports underscore the complexity of setting accurate funding rates. While Fibonomy consistently reported lower values, CryptoSlate showed slightly higher ones, indicating that not all exchanges may use exactly the same method to calculate these daily adjustments.</p><h2>Binance BTCUSDT Funding Rates on Dec. 31</h2><p>Fibonomy listed slightly lower rates of 0.01% and 0.0097% for the next two settlements on Dec. 30. <strong>Binance BTCUSDT funding</strong> at midnight was reported by CryptoSlate to be positive 0.0064%, or $6.40 per contract, consistent with Structure Lens’s report. Officially, Binance’s own method of calculating these rates hasn't been disclosed publicly. However, according to Fibonomy, a settlement rate as low as <strong>0.0061%</strong> for the next day is possible, which would equate to $6.10 per contract on a $100,000 long position using the method cited in C8. Which exchange or contract type has the most accurate way of setting these rates remains uncertain.</p><h2>Historical Context</h2><p>The previous part ended with Binance BTCUSDT funding at positive 0.0064%, or $6.40, which was reported by Structure Lens on Dec. 31. While Fibonomy provided slightly different figures of 0.01% and 0.0097% for the following settlements, these estimates don't match the exact rates given earlier. The discrepancies highlight the complexity in setting accurate funding rates across exchanges, as noted by CryptoSlate’s Liam Wright, who mentioned a $25 to $30 gap without specifying hour or contract symbol.</p><h2>What is still Unknown?</h2><h3>How do funding rates differ across different exchanges, and which exchange typically sets them more accurately?</h3><p>Funding rates vary between exchanges as they are adjusted daily to balance supply and demand. Binance’s BTCUSDT funding at positive 0.0064% on Dec. 31 shows how it operates.</p><h3>What specific factors influence the accuracy of funding rate calculations in derivatives markets, and do these differences affect trading strategies?</h3><p>Funding rates are influenced by supply and demand dynamics, but specifics like historical data or market conditions that impact these can vary across exchanges. If they differ significantly, traders might need to adapt their strategies to account for potential discrepancies.</p><h3>Which exchange typically sets the most accurate funding rates, based on available information, and how does this affect traders?</h3><p>The accuracy of funding rate setting varies among exchanges, as highlighted by differences in rates reported by different sources like Structure Lens, Fibonomy, and CryptoSlate. This uncertainty can impact trading strategies and expectations for profitability in derivatives markets.</p>"
+}
