@@ -1,0 +1,38 @@
+{
+ "title": "NSA Post-Quantum Cryptography Deadline Approaches",
+ "slug": "nsa-post-quantum-cryptography-deadline-approaches",
+ "date": "2026-12-31T01:54:47+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "Federal deadline for moving away from elliptic curves to post-quantum cryptography looms.",
+ "image": "assets/img/nsa-post-quantum-cryptography-deadline-approaches.webp",
+ "image_alt": "NSA Post-Quantum Cryptography Deadline Approaches",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "Bitcoin Magazine",
+ "tags": [
+  "NSA",
+  "Post-Quantum Cryptography",
+  "Elliptic Curves",
+  "Bitcoin",
+  "NIST"
+ ],
+ "keywords": [
+  "NSA",
+  "Post-Quantum Cryptography",
+  "Elliptic Curves",
+  "Bitcoin",
+  "NIST"
+ ],
+ "summary_heading": "Transition Uncertainty",
+ "summary": "<p>The NSA’s mandate to transition to post-quantum cryptography by 2027 puts pressure on Bitcoin developers to switch from elliptic curves, leading to uncertainty about how to proceed.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
+  }
+ ],
+ "words": 430,
+ "body": "<p>NIST’s transition plan, backed by the NSA and other U.S. government offices, mandates deprecation of P-384 and larger curves after 2028. Bitcoin developers are exploring alternatives like the Waystone proposal to stay within the scope of current elliptic curve standards while complying with the NSA's push for post-quantum cryptography.</p><h2>What is Post-Quantum Cryptography?</h2><p>Post-Quantum Cryptography is about updating how we secure messages and transactions to keep them safe even if someone discovers a superfast computer called a quantum computer. The NSA, which is like a big guard watching over America’s secrets, recently warned companies that they need to switch from their current lock on messages to new locks by 2027. They named four types of these new locks as the ones people should use right away.</p><p>The NSA and other important government offices said this because they want all businesses across the country to have much stronger security against potential bad guys who might want to break into private communications or transactions. This is especially relevant for Bitcoin, a special kind of digital money that uses something called elliptic curves for signing messages, which ensures people are really supposed to be sending the coins and not pretending to own them.</p><p>While some developers are thinking about ways to keep using elliptic curves in their Bitcoin systems until they can make new locks work properly, it's clear that they will need to adapt soon. In essence, this shift is like changing from an old model of your home security system, which might have holes people could exploit, to a modern one with much tougher defenses against break-ins.</p><h2>Why Does the NSA Want to Replace Elliptic Curves?</h2><p>Later federal deadlines come from Executive Order 14412 signed by President Donald Trump in June. NIST will disallow P-384 and larger curves after Dec. 31, 2027, except for limited legacy uses such as verifying existing signatures. While the NSA's move aims for all companies to adopt post-quantum cryptography by 2027, some developers are exploring ways to keep using Bitcoin’s current elliptic curves. The four categories of algorithms named by the NSA that should be replaced first include symmetric-key cryptography, hash functions, digital signatures, and key agreement protocols.</p><h2>What Happens Next with Bitcoin’s Elliptic Curve Standards?</h2><p>National security systems should switch to the NSA’s Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), or use CNSA 1.0 until then. Bitcoin authorizes transactions with ECDSA signatures and with Schnorr signatures added in the 2021 Taproot upgrade, both on the secp256k1 curve.</p><p>This is leading to disagreement within the industry about how to handle NIST’s transition plan that deprecates P-384 and larger elliptic curves after December 31, 2028.</p>"
+}
