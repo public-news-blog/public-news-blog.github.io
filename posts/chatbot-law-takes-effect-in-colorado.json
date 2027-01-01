@@ -1,0 +1,51 @@
+{
+ "title": "Chatbot law takes effect in Colorado",
+ "slug": "chatbot-law-takes-effect-in-colorado",
+ "date": "2027-01-01T21:29:44+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "New regulation requires age verification for minors interacting with AI chatbots, ensuring safer digital interactions.",
+ "image": "assets/img/chatbot-law-takes-effect-in-colorado.webp",
+ "image_alt": "Chatbot law takes effect in Colorado",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Chatbot age verification",
+  "Colorado law",
+  "public AI systems",
+  "minors",
+  "privacy controls"
+ ],
+ "keywords": [
+  "Chatbot age verification",
+  "Colorado law",
+  "public AI systems",
+  "minors",
+  "privacy controls"
+ ],
+ "summary_heading": "Key Points",
+ "summary": "<p>Colorado's new chatbot law goes into effect on Jan. 1, requiring operators to verify users under 18 and implement controls against inappropriate content, ensuring safer digital interactions for minors.</p>",
+ "faq": [
+  {
+   "q": "How will Colorado's new chatbot law affect different types of AI systems and their operators?",
+   "a": "Under HB26-1263, public AI systems whose main purpose is to interact primarily with users under 18 years old are covered by the regulation. This includes services like C9 [CryptoSlate], which found that for these protections, an estimate places a user under 18 as knowledge of the user’s age."
+  },
+  {
+   "q": "What options do operators have if they believe they don’t meet the reasonable basis requirement?",
+   "a": "However, the exact interpretation of \"reasonable basis\" remains unclear among different operators, potentially leading to discrepancies."
+  },
+  {
+   "q": "What specific protections will Colorado’s new chatbot law provide for minors?",
+   "a": "While HB26-1263 focuses on ensuring that operators have a reasonable basis to know if users are under 18 and can implement controls over such interactions, it doesn't specify the exact types of measures that need to be taken. This leaves room for interpretation and innovation in how these protections will be implemented by different operators."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/"
+  }
+ ],
+ "words": 467,
+ "body": "<p>On Jan. 1, a new regulation will go into effect in Colorado requiring covered chatbot operators to implement controls over users under 18, marking the start of a new era in <strong>chatbot age verification</strong> across the state’s digital landscape.</p><h2>Focus on the New Regulation</h2><p>The Colorado General Assembly describes the services covered by HB26-1263 as public AI systems whose main purpose is to simulate human conversation and interaction through adaptive text, images or sound. An operator could put a student in an age range of 15 to 17 without knowing their birthday.</p><p>With this regulation taking effect on Jan. 1, operators must implement controls over users under 18 to ensure they aren't interacting with inappropriate content or engaging in harmful activities that could pose a risk to minors. The new rule is akin to a strict traffic rule that mandates drivers must yield at a red light; whether the operator knows for certain someone is underage or not.</p><h2>Privacy and Control Options</h2><p>OpenAI’s data controls guide says people using personal Free, Plus or Pro workspaces can turn off model improvement and keep their chat history. This gives individuals control over how their interactions are used by AI models like ChatGPT. However, another setting, “Improve the model for everyone,” lets OpenAI use conversations to enhance its models, <strong>thus allowing some sharing of user data</strong>. The statute itself sets January 1 as the deadline for these privacy tools to be available for known minors.</p><p>C8 [CryptoSlate; single outlet] specifies this date clearly, ensuring that operators have at least one full year after implementation to comply with the new regulation, giving them time to adjust systems and establish adequate controls. The Colorado General Assembly described the services covered by HB26-1263 as public AI systems whose main purpose is to interact primarily with users under 18 years of age, highlighting the importance placed on children’s privacy in this legislation.</p><h2>What is Known vs. Unknown</h2><h3>How will Colorado's new chatbot law affect different types of AI systems and their operators?</h3><p>Under HB26-1263, public AI systems whose main purpose is to interact primarily with users under 18 years old are covered by the regulation. This includes services like C9 [CryptoSlate], which found that for these protections, an estimate places a user under 18 as knowledge of the user’s age.</p><h3>What options do operators have if they believe they don’t meet the reasonable basis requirement?</h3><p>However, the exact interpretation of \"reasonable basis\" remains unclear among different operators, potentially leading to discrepancies.</p><h3>What specific protections will Colorado’s new chatbot law provide for minors?</h3><p>While HB26-1263 focuses on ensuring that operators have a reasonable basis to know if users are under 18 and can implement controls over such interactions, it doesn't specify the exact types of measures that need to be taken. This leaves room for interpretation and innovation in how these protections will be implemented by different operators.</p>"
+}
