@@ -1,0 +1,47 @@
+{
+ "title": "Tax Deadline Crypto Investors Struggle",
+ "slug": "tax-deadline-crypto-investors-struggle",
+ "date": "2027-01-01T06:01:06+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "US crypto investors face a Dec 31 deadline for missing Bitcoin purchase costs, risking penalties.",
+ "image": "assets/img/tax-deadline-crypto-investors-struggle.webp",
+ "image_alt": "Tax Deadline Crypto Investors Struggle",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Tax Deadline",
+  "Crypto Taxes",
+  "Coinbase",
+  "Bitcoin",
+  "Tax Forms"
+ ],
+ "keywords": [
+  "Tax Deadline",
+  "Crypto Taxes",
+  "Coinbase",
+  "Bitcoin",
+  "Tax Forms"
+ ],
+ "summary_heading": "Quick Guide to Tax Deadlines",
+ "summary": "<p>Coinbase requires explicit proof of all crypto transactions for fair taxation.</p>",
+ "faq": [
+  {
+   "q": "What assets are still considered covered by tax forms?\nQ: How can users determine which Bitcoin transactions are still missing purchase costs?",
+   "a": "Coinbase users have until Dec. 31 to update missing Bitcoin purchase costs manually entered figures won't be included, leaving some transactions unclear if they’re covered or not. What else do users need to know about tax deadlines?"
+  },
+  {
+   "q": "Are there any other tax uncertainties I should be aware of besides the deadline issues?",
+   "a": "The two investors found themselves at a December 31 deadline for Bitcoin purchases, but what questions still remain? There seem to be no detailed comparisons between covered and non-covered assets across all sources."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/"
+  }
+ ],
+ "words": 562,
+ "body": "<p>The two investors, each holding $10,000 in gains, find themselves at the brink of a December 31 deadline. Coinbase has given US customers until Dec. 31 to add missing Bitcoin purchase costs to their 2026 tax documents.</p><h2>Focus on Bitcoin purchases for tax purposes</h2><p>Two curious US investors each bought $40,000 worth of Bitcoin cash in 2026 and sold it on Coinbase for a profit of $10,000 by year-end. They learned from CryptoSlate that to avoid penalties, they needed to enter the full purchase cost of $40,000 into their tax software by December 31.</p><p>Coinbase Taxes reminded them that they could only claim gains on transactions where they had explicit purchase or sale documentation. This process ensures crypto users are taxed fairly by showing all basis information, much like tracking purchases with receipts for any other type of financial transaction.</p><h2>The tax forms and what’s included</h2><p>Bitcoin purchases before 2026 and those transferred into the selling account are common examples of non-covered assets under Form 1099-DA. This distinction applies even if the investor has a receipt for every purchase.</p><p>Coinbase manually includes purchase costs on the customer’s copy of Form 1099-DA but excludes them from the version sent to the IRS, known as \"Akiba.\" Liam Wright at CryptoSlate explains this simplification is done to avoid overwhelming users with too much detailed basis information.</p><h2>Why Bitcoin transfers are problematic</h2><p>Coinbase users have until Dec. 31 to update missing Bitcoin purchase costs, with manually entered figures excluded from IRS copies. Coinbase says US customers can add missing costs by December 31 for their own copy.</p><p>The discrepancy between what's included on the customer’s Form 1099-DA and what goes to the IRS highlights why non-covered assets like Bitcoin require special handling. The tax forms differentiate between what shows up as part of a transaction, typically within the user’s possession, and the version sent to the government for record-keeping purposes. This difference creates challenges for investors who might have entered costs manually rather than having them automatically included. As a result, some users may end up with discrepancies or incomplete information on their tax forms if they don’t update their figures by December 31st.</p><h2>What else users need to know about tax deadlines</h2><p>The tax forms users fill out will show Bitcoin purchases before 2026 and those transferred into the selling account as covered assets, meaning their cost basis is taken from the date they were purchased or moved to the exchange. However, if a user bought Bitcoin in 2026 but didn’t log its purchase on Coinbase by December 31, that transaction becomes an uncovered asset.</p><p>Missing purchase costs can significantly affect how gains and losses are calculated, potentially leading to underpayment or overpayment of taxes. Users need to be proactive in updating their records to avoid such issues.</p><h2>What is still unknown about tax deadlines</h2><h3>What assets are still considered covered by tax forms?\nQ: How can users determine which Bitcoin transactions are still missing purchase costs?</h3><p>Coinbase users have until Dec. 31 to update missing Bitcoin purchase costs manually entered figures won't be included, leaving some transactions unclear if they’re covered or not. What else do users need to know about tax deadlines?</p><h3>Are there any other tax uncertainties I should be aware of besides the deadline issues?</h3><p>The two investors found themselves at a December 31 deadline for Bitcoin purchases, but what questions still remain? There seem to be no detailed comparisons between covered and non-covered assets across all sources.</p>"
+}
