@@ -1,0 +1,51 @@
+{
+ "title": "New York, California Differ on Social Media Rules",
+ "slug": "new-york-california-differ-on-social-media-rules",
+ "date": "2027-01-01T16:29:03+00:00",
+ "category": "Technology",
+ "author": "News Detail Explain Staff",
+ "description": "States enact varying social media rules affecting algorithmic feeds and AI transparency.",
+ "image": "assets/img/new-york-california-differ-on-social-media-rules.webp",
+ "image_alt": "New York, California Differ on Social Media Rules",
+ "image_width": 1200,
+ "image_height": 624,
+ "image_credit": "The Verge",
+ "tags": [
+  "Algorithmic feeds",
+  "Privacy Laws",
+  "Transparency",
+  "Regulations",
+  "Data Analytics Act"
+ ],
+ "keywords": [
+  "Algorithmic feeds",
+  "Privacy Laws",
+  "Transparency",
+  "Regulations",
+  "Data Analytics Act"
+ ],
+ "summary_heading": "Overview of State Rules",
+ "summary": "<p>New York's new social media rules for algorithmic feeds will take effect on January 25th, detailing how companies must disclose information about their models and data usage. California’s stricter AI transparency laws go into effect next week, offering more consumer options if violated. While both aim to protect privacy, there are differing aspects of model definitions and enforcement.</p>",
+ "faq": [
+  {
+   "q": "What specific changes will New York's new social media rules make to algorithmic feeds?",
+   "a": "The New York law on social media algorithms is set to go into effect soon and includes details about how companies must now disclose information about their models and data usage, but it remains unclear what concrete changes this will bring to user experiences."
+  },
+  {
+   "q": "How do California’s stricter AI transparency rules differ from those in New York?",
+   "a": "California’s new legislation aims to offer consumers more options if they disagree with a company's decision regarding their data privacy. While specifics aren’t yet clear, the law is expected to provide additional protections for users by requiring companies to explain how and why they use certain types of AI."
+  },
+  {
+   "q": "Given the recent amendments in New York, what aspects of model definitions remain unclear?",
+   "a": "Despite recent changes narrowing the definition of “frontier models,” there are still many details about these systems that aren’t fully understood."
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Verge",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+  }
+ ],
+ "words": 587,
+ "body": "<p>After a year of anticipation, the new social media rules for algorithmic feeds in New York will take effect on January 25th, while California’s more stringent requirements for AI transparency go live next week.</p><h2>Focus on Algorithmic Feeds &amp; Privacy Laws</h2><p>The new social media rules for algorithmic feeds in New York will take effect on January 25th, significantly less stringent than initially proposed. This law bans \"addictive feeds\" for teens under 18, and state officials have already crafted enforcement guidelines.</p><p>California’s stricter AI transparency rules, set to go live next week, are part of the more comprehensive Transparency in Frontier Artificial Intelligence Act (TFAIA). These laws aim to give users a clearer understanding of how social media algorithms operate, protecting privacy by making data processing transparent.</p><p>While both New York and California are taking steps to regulate social media algorithms and AI transparency, there's disagreement among tech experts about their effectiveness. Some argue that regulations can stifle innovation, while others believe they are necessary for protecting user privacy.</p><h2>The New York Law Details</h2><p>In March 2026, the legislation was further amended, narrowing the definition of “frontier models” and exempting model developers with $500 million or less in annual gross revenue. This means that smaller companies like those developing AI for customer service chatbots won’t be subject to as strict reporting requirements as larger tech giants.</p><p>The much-discussed law requires frontier AI model developers (think OpenAI, Anthropic, Google, Meta, and more) to develop and publish safety frameworks and transparency rules for reporting major safety incidents to the attorney general. This includes details like how algorithms are trained, what data is used, and how decisions are made, giving regulators a clearer picture of these complex systems.</p><h2>California's Stricter AI Transparency Rules</h2><p>The new legislation, SB 26-189, narrows the law’s scope in some ways but offers consumers more options if companies violate it. Officials from California state that these amendments ensure users have clearer information about how algorithms are trained and which data is used to make decisions.</p><p>While New York's regulation focuses on algorithmic feeds by detailing how they operate, California's new rules also dive deeper into the workings of AI systems. This includes specifics like training processes, data usage, and decision-making mechanisms, giving regulators a more comprehensive view of these intricate systems.</p><h2>What Is Not Yet Known?</h2><h3>What specific changes will New York's new social media rules make to algorithmic feeds?</h3><p>The New York law on social media algorithms is set to go into effect soon and includes details about how companies must now disclose information about their models and data usage, but it remains unclear what concrete changes this will bring to user experiences.</p><h3>How do California’s stricter AI transparency rules differ from those in New York?</h3><p>California’s new legislation aims to offer consumers more options if they disagree with a company's decision regarding their data privacy. While specifics aren’t yet clear, the law is expected to provide additional protections for users by requiring companies to explain how and why they use certain types of AI.</p><h3>Given the recent amendments in New York, what aspects of model definitions remain unclear?</h3><p>Despite recent changes narrowing the definition of “frontier models,” there are still many details about these systems that aren’t fully understood.</p><h2>The DAAA’s Impact on Privacy &amp; Data Analytics</h2><p>The <strong>DAAA</strong> (Data Analytics Act) in New York will significantly affect how social media companies present content to users through algorithmic feeds. Although recent amendments have narrowed the definition of “frontier models,” many details about these systems remain unclear. This lack of understanding raises concerns that regulations might not address existing and potential privacy issues effectively.</p>"
+}
