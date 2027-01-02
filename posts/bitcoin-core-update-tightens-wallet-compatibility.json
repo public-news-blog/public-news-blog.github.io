@@ -1,0 +1,38 @@
+{
+ "title": "Bitcoin Core Update Tightens Wallet Compatibility",
+ "slug": "bitcoin-core-update-tightens-wallet-compatibility",
+ "date": "2027-01-02T05:19:49+00:00",
+ "category": "Crypto",
+ "author": "News Detail Explain Staff",
+ "description": "New update from Bitcoin Core improves wallet security but requires PSBTv2 for older wallets.",
+ "image": "assets/img/bitcoin-core-update-tightens-wallet-compatibility.webp",
+ "image_alt": "Bitcoin Core Update Tightens Wallet Compatibility",
+ "image_width": 1200,
+ "image_height": 675,
+ "image_credit": "CryptoSlate",
+ "tags": [
+  "Bitcoin Core",
+  "Wallet Compatibility",
+  "Security Updates",
+  "PSBTv2",
+  "Hardware Wallet Interface"
+ ],
+ "keywords": [
+  "Bitcoin Core",
+  "Wallet Compatibility",
+  "Security Updates",
+  "PSBTv2",
+  "Hardware Wallet Interface"
+ ],
+ "summary_heading": "Key Points",
+ "summary": "<p>Bitcoin Core now mandates version 2.1.0 for HWI to function correctly, addressing a compatibility issue with older software versions that could expose users to security risks. The update introduces PSBTv2, enhancing wallet processing capabilities but also introducing potential vulnerabilities in older wallets.</p>",
+ "faq": [],
+ "sources": [
+  {
+   "name": "CryptoSlate",
+   "url": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/"
+  }
+ ],
+ "words": 502,
+ "body": "<p>In a crucial update, Bitcoin Core now allows version 0 files to be opened by older versions of the software, sparking renewed debate over wallet compatibility and security updates that could potentially expose users to vulnerabilities in their less secure versions.</p><h2>Introduction to the Update</h2><p>For users of Hardware Wallet Interface (HWI), Bitcoin Core now requires version 2.1.0 to function properly. This update ensures that if you use HWI with an older version of Bitcoin Core, it won’t work as intended, forcing a compatibility upgrade.</p><p><strong>Developers have also addressed another concern in this release by enhancing signer software.</strong> Specifically, signing software configured through the -signer option must now understand PSBTv2. This means wallets that rely on this feature need to be updated too for their functionality to remain robust and secure.</p><p>On October 22nd, CryptoSlate reported that developers were focusing on a multisig compatibility fix in version 32.1. Although they didn't specify if the current release (version 32.2) includes this fix, it underscores the ongoing effort to improve Bitcoin Core's user experience and security by addressing potential vulnerabilities or issues that arise from new features or software changes.</p><h2>How does It Impact Wallets?</h2><p>In a major update, Bitcoin Core now allows version 0 files to be opened by older versions, which could impact users of Hardware Wallet Interface (HWI), as it requires version 2.1.0 for proper functionality. A key concern is that wallet software running on v2 might open files from older versions, potentially opening security vulnerabilities given some developers speculate there could be unknown risks in handling version 2 data.</p><p>Bitcoin Core's 32.1 release notes highlight four remote procedure calls (RPCs) that default to version 2, including <strong>createpsbt</strong> and <strong>walletcreatefundedpsbt</strong>, which may affect users of tools like HWI. A contributor from CryptoSlate reported earlier that versions before 32 couldn’t open v2 files, indicating a significant change in how the software manages newer wallet protocols.</p><p>Some developers remain concerned about potential vulnerabilities introduced by allowing older wallets to interact with version 2 files, suggesting a complex landscape of risks and fixes within the Bitcoin ecosystem.</p><h2>The Importance for Hardware Wallets</h2><p>In particular, users of Hardware Wallet Interface (HWI) 2.1.0 are now required to update their software as it's no longer compatible with very old versions of Bitcoin Core.</p><p>The transition raises questions about how secure hardware wallet interfaces have become, especially since version 2.1.0 requires new features and functionality that older wallets might not fully support. This could lead to compatibility issues or potential risks for users who haven't upgraded yet.</p><h2>What is PSBTv2?</h2><p>In Bitcoin Core's latest update, PSBTv2 has emerged as a crucial component. This new version enhances wallet compatibility and security by allowing older versions to process certain files. Previously, version 0 files couldn't be opened by earlier software; however, with PSBTv2, both newer and outdated wallets can now handle these transactions efficiently.</p><p>Some developers have raised concerns about potential security vulnerabilities in the older versions that are suddenly capable of managing higher versions like PSBTv2. This development underscores how even minor changes in software protocols can affect user safety and system stability.</p>"
+}
